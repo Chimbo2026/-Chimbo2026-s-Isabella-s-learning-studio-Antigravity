@@ -236,6 +236,26 @@ h1,h2,h3,.brand-copy strong{font-family:"Fredoka","Nunito",sans-serif}
 .ref-video-card{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:#fcfcff}
 .ref-video-card strong{display:block;font-size:13px;margin-bottom:2px}
 .ref-video-card p{margin:0 0 5px;font-size:12px;color:var(--muted);line-height:1.45}
+.video-filter-row{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 4px}
+.video-filter-btn{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:10px;padding:5px 10px;font-size:12px;font-weight:700}
+.video-filter-btn.active{background:#ede9fe;color:#5b47d6;border-color:#c9bdf9}
+.video-opener-box{background:#fff;border:1px solid #d9efe3;border-radius:11px;padding:10px 12px;font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.video-opener-box strong{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.7px;color:var(--green);margin-bottom:3px}
+.video-custom-form{background:#f7f5ff;border:1px solid #dfd8fb;border-radius:13px;padding:12px;margin:10px 0;display:grid;gap:8px}
+.video-custom-form input,.video-custom-form select{padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:13px}
+.video-script-details{background:#fff;border:1px solid #e2dcfb;border-radius:12px;padding:10px 12px}
+.video-script-details summary{cursor:pointer;font-weight:750;font-size:13px;color:var(--purple);display:flex;justify-content:space-between;align-items:center}
+.video-script-lines{display:grid;gap:7px;margin-top:10px}
+.video-script-line{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start;padding:8px 10px;background:#faf9ff;border-radius:9px;font-size:12.5px;line-height:1.45}
+.video-script-line strong{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--purple);margin-bottom:2px}
+.video-script-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.video-script-editor{display:grid;gap:8px;margin-top:10px}
+.video-script-editor textarea{width:100%;min-height:46px;padding:7px 9px;border:1px solid var(--line);border-radius:8px;font-size:12.5px;resize:vertical}
+.cue-card-modal .modal{max-width:640px}
+.cue-card-list{display:grid;gap:12px;max-height:60vh;overflow-y:auto;margin:12px 0}
+.cue-card-item{padding:14px 16px;border-radius:14px;background:#faf8ff;border:1px solid #e2dcfb}
+.cue-card-item strong{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.7px;color:var(--purple);margin-bottom:4px}
+.cue-card-item p{margin:0;font-size:18px;line-height:1.45;font-weight:650;color:var(--ink)}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
 </head>
@@ -260,7 +280,7 @@ h1,h2,h3,.brand-copy strong{font-family:"Fredoka","Nunito",sans-serif}
 <main class="main"><header class="top"><div class="crumb">Isabella’s Study Planner <span style="margin:0 7px;color:#c6c7d2">/</span><b id="crumb">Today’s Plan</b></div><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><span class="label" style="font-size:11px;padding:5px 10px">Parent Planner · For Isabella (Age 6)</span><div class="avatar" title="Isabella · Age 6">👧🏻</div></div></header>
 <section class="welcome"><div><div class="eyebrow" id="date-label">Parent-managed routine · Isabella (Age 6)</div><h1 id="greeting">Today’s Plan</h1><p id="page-subtitle">Manage Isabella’s daily learning, reading, and weekly schedule.</p></div><div class="welcome-action parent-only"><button class="btn primary" id="journey-header-add-lesson">＋ Add lesson</button><button class="btn primary" id="add-task-open">＋ Add task</button><button class="btn primary" id="world-add-task">＋ Add activity</button></div></section>
 
-<section class="view current" id="view-world"><div class="world-welcome"><img class="world-welcome-art" src="assets/isabella-reading.jpg" alt="Isabella reading"><div><div class="eyebrow" id="world-date-label">Parent Planner · Isabella (Age 6)</div><h2>Isabella’s Plan for Today</h2><p>Track Isabella’s daily reading, 20:00 word cards, and after-school activities in one place.</p></div><img class="world-welcome-art" src="assets/sleeping-cat.jpg" alt="Sleeping kitty on books"></div><section class="card world-week-card parent-only"><div class="cardhead"><div><h2>Week at a glance</h2><div class="sub">Select a day to see its plan and schedule</div></div><span class="sub" id="world-week-label">This week</span></div><div class="world-week" id="world-week" aria-label="Choose a day from the weekly plan"></div></section><span id="video-count" class="hidden" aria-hidden="true">0</span><div class="world-grid"><div class="world-left-stack"><section class="card"><div class="cardhead"><div><h2 id="world-day-title">Today’s plan</h2><div class="sub" id="world-plan-summary">Activities update from Isabella’s saved learning plan.</div></div><button class="btn light small" data-goto="reading-plan">Reading plan</button></div><div class="world-tasks" id="world-tasks"></div><div class="world-next-box" id="world-next-box"></div></section><section class="card parent-only"><div class="cardhead"><div><h2>Saturday video project</h2><div class="sub">Make it together, then watch it back</div></div><span class="label blue">🎬 Family activity</span></div><div class="world-project"><div class="world-project-art" aria-hidden="true">🎹 ♫</div><div><strong id="world-video-ep-title">Ep 1 · High &amp; Low Pitch on the Piano</strong><p id="world-video-ep-cue">Parent cue: “Can you play a bird sound? Now a bear sound? Which one is high?”</p><div class="world-steps"><span>Pick props</span><span>Practice 2 lines</span><span>Record 1–2 min</span><span>Watch together</span></div></div></div><button class="btn light small" data-goto="videos" style="margin-top:9px">Open video studio</button></section></div><aside class="stack"><section class="card"><div class="cardhead"><div><h2 id="world-schedule-title">Today’s schedule</h2><div class="sub" id="world-schedule-date">Today</div></div></div><div id="world-schedule-list" class="world-schedule-list" aria-live="polite"></div></section><section class="card" id="world-cards-routine"><div class="cardhead"><div><h2>🃏 Time to read word cards</h2><div class="sub">Every day · 10–20 min · 20:00 (Evening English)</div></div><button type="button" class="speak-btn" onclick="speakText('Time to read your word cards at 8 PM, Isabella!')" title="Read aloud">🔊</button></div><div class="world-word-card"><div class="eyebrow">Daily Routine · 20:00</div><strong>10–20 minute word cards practice</strong><div id="world-card-steps" style="display:grid;gap:6px;margin:8px 0;font-size:12px"><label style="display:flex;align-items:center;gap:7px;cursor:pointer"><input type="checkbox" data-cstep="0" onchange="toggleWordCardStep(0,this.checked)" style="accent-color:var(--purple)"><span>1. Pick today’s physical word cards</span></label><label style="display:flex;align-items:center;gap:7px;cursor:pointer"><input type="checkbox" data-cstep="1" onchange="toggleWordCardStep(1,this.checked)" style="accent-color:var(--purple)"><span>2. Read each word aloud together</span></label><label style="display:flex;align-items:center;gap:7px;cursor:pointer"><input type="checkbox" data-cstep="2" onchange="toggleWordCardStep(2,this.checked)" style="accent-color:var(--purple)"><span>3. Use 1–2 words in a fun sentence</span></label></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button type="button" class="btn primary small" id="cards-done-btn" onclick="completeWordCardsToday()">✓ Done with cards today</button></div></div></section></aside></div><section class="card parent-only" style="margin-top:16px"><div class="cardhead"><div><h2>📚 Book series</h2><div class="sub">Early chapter books &amp; read-aloud favorites</div></div><button class="btn light small" onclick="switchView('lessons');setLessonSubjectView('English')">See all 6 series</button></div><div class="subject-cards"><article class="subject-content-card"><h3>🦋 Charlie and Lola</h3><p>5 books · Mon–Fri · 10 min</p><button type="button" class="btn light small" onclick="addBookToPlan('bs-charlie')">＋ Add to plan</button></article><article class="subject-content-card"><h3>🎀 Fancy Nancy</h3><p>3 books · Tue &amp; Thu · 10 min</p><button type="button" class="btn light small" onclick="addBookToPlan('bs-fancy')">＋ Add to plan</button></article><article class="subject-content-card"><h3>🐸 Oi Frog! &amp; Friends</h3><p>3 books · Wed &amp; Fri · 10 min</p><button type="button" class="btn light small" onclick="addBookToPlan('bs-oifrog')">＋ Add to plan</button></article></div></section><div class="world-demo-note">Example plan and learning content · not an assessment of Isabella’s ability.</div></section>
+<section class="view current" id="view-world"><div class="world-welcome"><img class="world-welcome-art" src="assets/isabella-reading.jpg" alt="Isabella reading"><div><div class="eyebrow" id="world-date-label">Parent Planner · Isabella (Age 6)</div><h2>Isabella’s Plan for Today</h2><p>Track Isabella’s daily reading, 20:00 word cards, and after-school activities in one place.</p></div><img class="world-welcome-art" src="assets/sleeping-cat.jpg" alt="Sleeping kitty on books"></div><section class="card world-week-card parent-only"><div class="cardhead"><div><h2>Week at a glance</h2><div class="sub">Select a day to see its plan and schedule</div></div><span class="sub" id="world-week-label">This week</span></div><div class="world-week" id="world-week" aria-label="Choose a day from the weekly plan"></div></section><span id="video-count" class="hidden" aria-hidden="true">0</span><div class="world-grid"><div class="world-left-stack"><section class="card"><div class="cardhead"><div><h2 id="world-day-title">Today’s plan</h2><div class="sub" id="world-plan-summary">Activities update from Isabella’s saved learning plan.</div></div><button class="btn light small" data-goto="reading-plan">Reading plan</button></div><div class="world-tasks" id="world-tasks"></div><div class="world-next-box" id="world-next-box"></div></section><section class="card parent-only"><div class="cardhead"><div><h2>Saturday video project</h2><div class="sub">Make it together, then watch it back</div></div><span class="label blue">🎬 Family activity</span></div><div class="world-project"><div class="world-project-art" aria-hidden="true">🎹 ♫</div><div><strong id="world-video-ep-title">Ep 1 · High &amp; Low Pitch on the Piano</strong><p id="world-video-ep-cue">Parent cue: “Can you play a bird sound? Now a bear sound? Which one is high?”</p><div class="world-steps"><span>Pick props</span><span>Practice 2 lines</span><span>Record 1–2 min</span><span>Watch together</span></div></div></div><button class="btn light small" data-goto="videos" style="margin-top:9px">Open video studio</button></section></div><aside class="stack"><section class="card"><div class="cardhead"><div><h2 id="world-schedule-title">Today’s schedule</h2><div class="sub" id="world-schedule-date">Today</div></div></div><div id="world-schedule-list" class="world-schedule-list" aria-live="polite"></div></section><section class="card" id="world-cards-routine"><div class="cardhead"><div><h2>🃏 Time to read word cards</h2><div class="sub">Every day · 10–20 min · 20:00 (Evening English)</div></div><button type="button" class="speak-btn" onclick="speakText('Time to read your word cards at 8 PM, Isabella!')" title="Read aloud">🔊</button></div><div class="world-word-card"><div class="eyebrow">Daily Routine · 20:00</div><strong>10–20 minute word cards practice</strong><div id="world-card-steps" style="display:grid;gap:6px;margin:8px 0;font-size:12px"><label style="display:flex;align-items:center;gap:7px;cursor:pointer"><input type="checkbox" data-cstep="0" onchange="toggleWordCardStep(0,this.checked)" style="accent-color:var(--purple)"><span>1. Pick today’s physical word cards</span></label><label style="display:flex;align-items:center;gap:7px;cursor:pointer"><input type="checkbox" data-cstep="1" onchange="toggleWordCardStep(1,this.checked)" style="accent-color:var(--purple)"><span>2. Read each word aloud together</span></label><label style="display:flex;align-items:center;gap:7px;cursor:pointer"><input type="checkbox" data-cstep="2" onchange="toggleWordCardStep(2,this.checked)" style="accent-color:var(--purple)"><span>3. Use 1–2 words in a fun sentence</span></label></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button type="button" class="btn primary small" id="cards-done-btn" onclick="completeWordCardsToday()">✓ Done with cards today</button></div></div></section></aside></div><section class="card parent-only" style="margin-top:16px"><div class="cardhead"><div><h2>📚 Book series</h2><div class="sub">Early chapter books &amp; read-aloud favorites</div></div><button class="btn light small" onclick="switchView('lessons');setLessonSubjectView('English')">See all 10 series</button></div><div class="subject-cards"><article class="subject-content-card"><h3>🦋 Charlie and Lola</h3><p>5 books · Mon–Fri · 10 min</p><button type="button" class="btn light small" onclick="addBookToPlan('bs-charlie')">＋ Add to plan</button></article><article class="subject-content-card"><h3>🎀 Fancy Nancy</h3><p>3 books · Tue &amp; Thu · 10 min</p><button type="button" class="btn light small" onclick="addBookToPlan('bs-fancy')">＋ Add to plan</button></article><article class="subject-content-card"><h3>🐸 Oi Frog! &amp; Friends</h3><p>3 books · Wed &amp; Fri · 10 min</p><button type="button" class="btn light small" onclick="addBookToPlan('bs-oifrog')">＋ Add to plan</button></article></div></section><div class="world-demo-note">Example plan and learning content · not an assessment of Isabella’s ability.</div></section>
 <section class="view" id="view-calendar"><div class="calendar-layout"><section class="card calendar-card"><div class="cardhead"><div><h2>Isabella’s weekly calendar</h2><div class="sub">School, activities, and reading sessions at a glance</div></div><button class="btn primary small" id="calendar-add">＋ Add activity</button></div><div class="calendar-toolbar"><button class="btn light small" id="calendar-prev">‹ Previous week</button><span class="label blue" id="week-range">This week</span><button class="btn light small" id="calendar-next">Next week ›</button></div><div class="calendar-mode-switch" role="tablist" aria-label="Calendar layout"><button type="button" id="calendar-tab-week" class="active" role="tab" aria-selected="true" aria-controls="calendar-week-panel" data-calendar-mode="week">Week</button><button type="button" id="calendar-tab-month" role="tab" aria-selected="false" aria-controls="calendar-month-panel" data-calendar-mode="month">Month</button><button type="button" id="calendar-tab-agenda" role="tab" aria-selected="false" aria-controls="calendar-agenda-panel" data-calendar-mode="agenda">Agenda</button></div><div id="calendar-week-panel" class="calendar-panel" role="tabpanel" aria-labelledby="calendar-tab-week"><div class="calendar-wrap"><div id="calendar-grid" class="calendar-grid"></div></div></div><div id="calendar-agenda-panel" class="calendar-agenda-panel" role="tabpanel" aria-labelledby="calendar-tab-agenda" hidden><div id="calendar-agenda-list" class="calendar-agenda-list" aria-live="polite"></div></div><div id="calendar-month-panel" class="calendar-panel" role="tabpanel" aria-labelledby="calendar-tab-month" hidden><div id="calendar-month-grid"></div></div></section></div></section>
 
 <section class="view" id="view-tasks"><div class="columns"><section class="card"><div class="cardhead"><div><h2>Isabella’s tasks</h2><div class="sub">A gentle plan for lessons, routines, and weekend projects</div></div><button class="btn primary small" id="add-task-open2">＋ New task</button></div><div class="task-tabs" role="tablist" aria-label="Task views"><button class="task-tab active" data-task-view="today">Today</button><button class="task-tab" data-task-view="week">This week</button><button class="task-tab" data-task-view="routines">Routines</button></div><div class="stats"><div class="stat purple"><strong id="tasks-open">0</strong><span>Still to do</span></div><div class="stat green"><strong id="tasks-done">0</strong><span>Done today</span></div></div><div class="parent-only" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px"><button type="button" class="task-tool" onclick="addPresetTask('cards')">＋ Daily Word Cards (20:00)</button><button type="button" class="task-tool" onclick="addPresetTask('thu-read')">＋ Thursday Reading Night (20:00)</button><button type="button" class="task-tool" onclick="addPresetTask('sat-read')">＋ Saturday Fun &amp; Reading (13:30)</button></div><div id="task-list" class="task-list"></div></section><div class="stack"><section class="card"><div class="cardhead"><div><h2>Flexible activities</h2><div class="sub">Keep favorite activities on the plan</div></div></div><div id="routine-list" class="task-list"></div><div class="privacy-note">Move or skip one date without changing the whole routine.</div></section><section class="card lesson-card"><div class="cardhead"><div class="lesson-badge">🔔</div><span class="label peach">Parent reminders</span></div><h2 class="lesson-title">Friendly reminders</h2><p class="lesson-desc">Choose a reminder when adding a task. Browser notifications are a demo and work only while this page is open; background push needs a notification service.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn light small" id="notify-button">Turn on browser notifications</button><button type="button" class="btn primary small" id="notify-test-btn" onclick="testParentReminder()">🔔 Test reminder</button></div><p class="privacy-note" id="notify-status">Notifications are off. Reminders are for the parent.</p></section></div></div></section>
@@ -270,7 +290,7 @@ h1,h2,h3,.brand-copy strong{font-family:"Fredoka","Nunito",sans-serif}
 <section class="view" id="view-activity-schedule"><div class="cardhead activity-schedule-head"><div><div class="eyebrow">Weekly activity plan</div><h2 id="activity-schedule-title">Activities</h2><div class="sub" id="activity-schedule-subtitle">Piano, tennis, and swimming days and times for Isabella.</div></div><button class="btn light small" data-goto="world">Today’s Plan</button></div><section class="activity-schedule-card"><div id="activity-schedule-list" class="activity-schedule-list" aria-live="polite"></div></section></section>
 
 
-<section class="view" id="view-videos"><div class="columns"><div class="stack"><section class="card"><div class="cardhead"><div><h2>Parent Director · 6-Episode Series</h2><div class="sub">Short 2–4 min co-host videos modeled on Music with Meg · 15–20 min total</div></div><span class="label blue" id="video-series-progress">0 / 6 filmed</span></div><div class="video-ep-tabs" id="video-ep-tabs" role="tablist" aria-label="Choose video episode"></div><div id="video-director-detail"></div></section><section class="card"><div class="cardhead"><div><h2>Upload &amp; clip studio</h2><div class="sub">Save finished clips locally on this device and tag them by episode</div></div><span class="label green">Family project</span></div><div class="video-drop" id="drop-zone"><div class="video-icon">🎬</div><strong>Upload a finished video</strong><p>Choose a clip you recorded together, tag its episode, and add notes.</p><button class="btn primary small" id="choose-video">Choose video</button><input id="video-file" class="hidden" type="file" accept="video/*"></div><div id="video-list" class="video-list"></div><div class="privacy-note">Demo storage: finished clips stay in this browser on this device only. They are not sent to a shared family account.</div></section></div><div class="stack"><section class="card"><div class="cardhead"><div><h2>Reference videos (Watch for inspiration)</h2><div class="sub">Presenter-led age 5–7 videos similar to Music with Meg</div></div></div><div class="ref-video-list" id="ref-video-list"></div></section><section class="card" style="background:#1f2144;color:white;border-color:#1f2144"><div class="cardhead"><div><h2>Video library</h2><div class="sub" style="color:#c6c9e6">Saved family learning clips</div></div><span style="font-size:25px">▶</span></div><p class="text" style="color:#c6c9e6">Build a collection of Isabella’s mini-episodes—music demos, sound experiments, and 2-minute book reviews.</p><strong id="video-library-count">No clips saved yet</strong></section><section class="card"><h2 style="margin-top:0">After filming</h2><p class="text">Watch the clip together right away. Ask Isabella what her favourite part was, celebrate her effort, and mark the episode filmed.</p></section></div></div></section>
+<section class="view" id="view-videos"><div class="columns"><div class="stack"><section class="card"><div class="cardhead"><div><h2>Parent Director · 12-Episode Series</h2><div class="sub">Short 2–4 min co-host videos modeled on Music with Meg · 15–20 min total</div></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="label blue" id="video-series-progress">0 / 12 filmed</span><button type="button" class="btn light small" onclick="toggleCustomEpForm()">＋ Custom episode</button></div></div><form id="video-custom-form" class="video-custom-form hidden" onsubmit="saveCustomEpisode(event)"><div style="display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:8px"><input id="custom-ep-title" required maxlength="80" placeholder="Episode title (e.g., How My Piano Keys Work)"><select id="custom-ep-cat"><option value="music">🎵 Music</option><option value="science">🔬 Science</option><option value="books">📚 Books &amp; Art</option></select></div><input id="custom-ep-props" maxlength="100" placeholder="Props needed (e.g., Piano + stuffed bear)"><input id="custom-ep-cue" maxlength="140" placeholder="Parent off-camera cue (1 question to ask Isabella)"><input id="custom-ep-opener" maxlength="140" placeholder="Isabella’s opening line (optional)"><div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" class="btn light small" onclick="toggleCustomEpForm(false)">Cancel</button><button type="submit" class="btn primary small">Add episode</button></div></form><div class="video-filter-row" id="video-filter-row"></div><div class="video-ep-tabs" id="video-ep-tabs" role="tablist" aria-label="Choose video episode"></div><div id="video-director-detail"></div></section><section class="card"><div class="cardhead"><div><h2>Upload &amp; clip studio</h2><div class="sub">Save finished clips locally on this device and tag them by episode</div></div><span class="label green">Family project</span></div><div class="video-drop" id="drop-zone"><div class="video-icon">🎬</div><strong>Upload a finished video</strong><p>Choose a clip you recorded together, tag its episode, and add notes.</p><button class="btn primary small" id="choose-video">Choose video</button><input id="video-file" class="hidden" type="file" accept="video/*"></div><div id="video-list" class="video-list"></div><div class="privacy-note">Demo storage: finished clips stay in this browser on this device only. They are not sent to a shared family account.</div></section></div><div class="stack"><section class="card"><div class="cardhead"><div><h2>Reference videos (Watch for inspiration)</h2><div class="sub" id="ref-video-sub">Matched to the selected episode</div></div><button type="button" class="btn light small" id="ref-video-toggle" onclick="toggleAllRefVideos()">Show all 7</button></div><div class="ref-video-list" id="ref-video-list"></div></section><section class="card" style="background:#1f2144;color:white;border-color:#1f2144"><div class="cardhead"><div><h2>Video library</h2><div class="sub" style="color:#c6c9e6">Saved family learning clips</div></div><span style="font-size:25px">▶</span></div><p class="text" style="color:#c6c9e6">Build a collection of Isabella’s mini-episodes—music demos, sound experiments, and 2-minute book reviews.</p><strong id="video-library-count">No clips saved yet</strong></section><section class="card"><h2 style="margin-top:0">After filming</h2><p class="text">Watch the clip together right away. Ask Isabella what her favourite part was, celebrate her effort, and mark the episode filmed.</p></section></div></div></section>
 
 
 
@@ -341,7 +361,8 @@ h1,h2,h3,.brand-copy strong{font-family:"Fredoka","Nunito",sans-serif}
 <div class="modalback" id="task-modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="task-modal-title"><h2 id="task-modal-title">Add a task</h2><p>Plan one small, enjoyable activity.</p><form class="form" id="task-form"><div class="field"><label for="task-title-input">Task name</label><input id="task-title-input" maxlength="70" required placeholder="e.g. Read a book together"></div><div class="formrow"><div class="field"><label for="task-date">First date</label><input id="task-date" type="date" required></div><div class="field"><label for="task-repeat">Repeat</label><select id="task-repeat"><option value="once">Just once</option><option value="daily">Every day</option><option value="weekdays">Weekdays (Mon–Fri)</option><option value="weekly">Every week</option><option value="monthly">Every month</option></select></div></div><div class="field"><label for="task-kind">Area</label><select id="task-kind"><option>English</option><option>Video</option><option>Reading</option><option>Swimming</option><option>Piano</option><option>Tennis</option><option>Home routine</option></select></div><div class="formrow"><div class="field"><label for="task-reminder">Parent reminder</label><select id="task-reminder"><option value="off">No reminder</option><option value="day-before">Day before</option><option value="on-day">On the day</option></select></div><div class="field"><label for="task-reminder-time">Reminder time</label><input id="task-reminder-time" type="time" value="09:00"></div></div><div class="field"><label for="task-steps">Optional checklist <span class="sub">One step per line</span></label><textarea id="task-steps" rows="3" placeholder="Choose a topic&#10;Gather what we need&#10;Celebrate what she learned"></textarea></div><div class="actions"><button type="button" class="btn light" data-close="task-modal">Cancel</button><button class="btn primary" type="submit">Save task</button></div></form></section></div><div class="modalback" id="task-move-modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="move-title"><h2 id="move-title">Move this activity</h2><p>Only this date moves. The recurring plan stays the same.</p><form class="form" id="task-move-form"><div class="field"><label for="task-move-date">New date</label><input id="task-move-date" type="date" required></div><div class="actions"><button type="button" class="btn light" data-close="task-move-modal">Cancel</button><button class="btn primary" type="submit">Move activity</button></div></form></section></div>
 
 <div class="modalback" id="activity-modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="activity-modal-title"><h2 id="activity-modal-title">Plan an activity</h2><p>Choose a day and add a small lesson or project.</p><form class="form" id="activity-form"><div class="formrow"><div class="field"><label for="activity-day">Day</label><select id="activity-day"><option>Mon</option><option>Tue</option><option>Wed</option><option>Thu</option><option>Fri</option><option>Sat</option><option>Sun</option></select></div><div class="field"><label for="activity-subject">Subject</label><select id="activity-subject"><option>English</option><option>Video</option><option>Art</option><option>Music</option></select></div></div><div class="field"><label for="activity-title">Activity title</label><input id="activity-title" required maxlength="65" placeholder="e.g. Count toy animals"></div><div class="field"><label for="activity-details">What will she practice?</label><input id="activity-details" required maxlength="120" placeholder="A short game or conversation"></div><div class="actions"><button type="button" class="btn light" data-close="activity-modal">Cancel</button><button class="btn primary" type="submit">Add activity</button></div></form></section></div>
-<div class="modalback" id="video-modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title"><h2 id="video-modal-title">Add a learning video</h2><p id="video-file-label">Video selected</p><form class="form" id="video-form"><div class="field"><label for="video-title">Video title</label><input id="video-title" maxlength="90" placeholder="Give this video a name"></div><div class="field"><label for="video-episode">Episode in series</label><select id="video-episode"><option value="ep1">Ep 1 · High &amp; Low Pitch on the Piano</option><option value="ep2">Ep 2 · Loud &amp; Quiet (Dynamics)</option><option value="ep3">Ep 3 · Fast, Slow &amp; Clap-Along Rhythm</option><option value="ep4">Ep 4 · Dancing Rice — See Sound Waves!</option><option value="ep5">Ep 5 · My 2-Minute Book Show-and-Tell</option><option value="ep6">Ep 6 · Draw &amp; Explain Together</option><option value="bonus">Bonus / Free clip</option></select></div><div class="field"><label for="video-kind">This video is…</label><select id="video-kind"><option value="lesson">A video Isabella and parent made together</option><option value="practice">Isabella practicing a skill</option></select></div><div class="field"><label for="video-notes">Words or notes to remember</label><textarea id="video-notes" maxlength="300" placeholder="Words she said or something she learned"></textarea></div><div class="actions"><button type="button" class="btn light" data-close="video-modal">Cancel</button><button class="btn primary" type="submit">Save video</button></div></form></section></div>
+<div class="modalback cue-card-modal" id="cue-card-modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="cue-card-title"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div><h2 id="cue-card-title" style="margin:0">🎬 Filming Cue Card</h2><div class="sub" id="cue-card-sub">Large-text lines to hold behind the camera</div></div><button type="button" class="btn light small" onclick="readFullEpisodeScript()">▶ Read all aloud</button></div><div class="cue-card-list" id="cue-card-list"></div><div class="actions"><button type="button" class="btn primary" data-close="cue-card-modal">Done</button></div></section></div>
+<div class="modalback" id="video-modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title"><h2 id="video-modal-title">Add a learning video</h2><p id="video-file-label">Video selected</p><form class="form" id="video-form"><div class="field"><label for="video-title">Video title</label><input id="video-title" maxlength="90" placeholder="Give this video a name"></div><div class="field"><label for="video-episode">Episode in series</label><select id="video-episode"><option value="ep1">Ep 1 · High &amp; Low Pitch on the Piano</option><option value="ep2">Ep 2 · Loud &amp; Quiet (Dynamics)</option><option value="ep3">Ep 3 · Fast, Slow &amp; Clap-Along Rhythm</option><option value="ep4">Ep 4 · Dancing Rice — See Sound Waves!</option><option value="ep5">Ep 5 · My 2-Minute Book Show-and-Tell</option><option value="ep6">Ep 6 · Draw &amp; Explain Together</option><option value="ep7">Ep 7 · Piano Finger Warm-Up &amp; 5-Note Song</option><option value="ep8">Ep 8 · Sink or Float? Pool Science</option><option value="ep9">Ep 9 · Story Acting: Make Silly Voices!</option><option value="ep10">Ep 10 · Word Cards Guessing Game</option><option value="ep11">Ep 11 · Build a Homemade Shaker</option><option value="ep12">Ep 12 · Weather Watchers: Rain Cloud Jar</option><option value="bonus">Bonus / Free clip</option></select></div><div class="field"><label for="video-kind">This video is…</label><select id="video-kind"><option value="lesson">A video Isabella and parent made together</option><option value="practice">Isabella practicing a skill</option></select></div><div class="field"><label for="video-notes">Words or notes to remember</label><textarea id="video-notes" maxlength="300" placeholder="Words she said or something she learned"></textarea></div><div class="actions"><button type="button" class="btn light" data-close="video-modal">Cancel</button><button class="btn primary" type="submit">Save video</button></div></form></section></div>
 <div class="modalback" id="lesson-modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="lesson-title-modal"><h2 id="lesson-title-modal">English: Word explorers</h2><p>About 10 minutes · Speaking, listening, and vocabulary</p><div class="goalbox"><div class="goal-emoji">✨</div><div><strong>Today’s little goal</strong><p>Connect a new word to something Isabella enjoys, then try it in a sentence.</p></div></div><ol class="lesson-steps"><li>Draw an idea for a video, picture, or game Isabella would like to make.</li><li>Introduce <em>vision</em>: an idea or picture in your mind of what you hope to create.</li><li>Explain <em>exchange</em>: give one thing and receive another. Act it out by swapping picture cards.</li><li>Invite Isabella to say: “My vision is…” or “Let’s exchange ideas.” Check together whether each word is new, practising, or known.</li></ol><div class="actions"><button class="btn light" data-close="lesson-modal">Close</button><button class="btn primary" id="complete-lesson">Mark activity complete</button></div></section></div>
 <div class="toast" id="toast" role="status"></div>
 <script>
@@ -695,6 +716,48 @@ const bookSeriesAge6 = [
       { id: "pb-1", title: "The Princess in Black" },
       { id: "pb-2", title: "The Princess in Black and the Perfect Princess Party" },
       { id: "pb-3", title: "The Princess in Black Takes a Vacation" }
+    ]
+  },
+  {
+    id: "bs-elephant", title: "Elephant & Piggie", author: "Mo Willems", emoji: "🐘",
+    level: "Expressive dialogue", repeat: "daily", schedule: "Mon–Fri · 10 min",
+    desc: "Two best friends, big feelings, and two-voice read-aloud fun for age 6.",
+    books: [
+      { id: "ep-1", title: "My Friend Is Sad" },
+      { id: "ep-2", title: "Today I Will Fly!" },
+      { id: "ep-3", title: "There Is a Bird on Your Head!" },
+      { id: "ep-4", title: "We Are in a Book!" }
+    ]
+  },
+  {
+    id: "bs-mercy", title: "Mercy Watson", author: "Kate DiCamillo", emoji: "🐷",
+    level: "First chapter book", repeat: "weekly", schedule: "Thu & Sat · 15 min",
+    desc: "A buttered-toast-loving pig and silly neighbourhood adventures in short chapters.",
+    books: [
+      { id: "mw-1", title: "Mercy Watson to the Rescue" },
+      { id: "mw-2", title: "Mercy Watson Goes for a Ride" },
+      { id: "mw-3", title: "Mercy Watson Fights Crime" }
+    ]
+  },
+  {
+    id: "bs-magictree", title: "Magic Tree House", author: "Mary Pope Osborne", emoji: "🌳",
+    level: "Adventure chapter series", repeat: "weekly", schedule: "Weekend · 15 min",
+    desc: "Jack and Annie travel through time to dinosaurs, castles, and space.",
+    books: [
+      { id: "mt-1", title: "Dinosaurs Before Dark" },
+      { id: "mt-2", title: "The Knight at Dawn" },
+      { id: "mt-3", title: "Mummies in the Morning" }
+    ]
+  },
+  {
+    id: "bs-science", title: "Guided Science Readers", author: "Scholastic", emoji: "🦉",
+    level: "Nonfiction discovery", repeat: "weekly", schedule: "Sat · 10 min",
+    desc: "Short real-photo books about animals, weather, space, and nature.",
+    books: [
+      { id: "gs-1", title: "An Owl" },
+      { id: "gs-2", title: "A Dog with Nice Ears" },
+      { id: "gs-3", title: "The Very Hungry Caterpillar" },
+      { id: "gs-4", title: "My First Space Book" }
     ]
   }
 ];
@@ -1313,7 +1376,12 @@ function deleteTask(id) {
 const defaultMyBooks = [
   { id: "mb-1", title: "I Will Not Ever Never Eat a Tomato", series: "Charlie and Lola", reads: 2, fav: true },
   { id: "mb-2", title: "I Am Too Absolutely Small for School", series: "Charlie and Lola", reads: 1, fav: false },
-  { id: "mb-3", title: "My Friend Is Sad", series: "Elephant & Piggie", reads: 1, fav: false }
+  { id: "mb-3", title: "My Friend Is Sad", series: "Elephant & Piggie", reads: 1, fav: false },
+  { id: "mb-4", title: "Today I Will Fly!", series: "Elephant & Piggie", reads: 1, fav: true },
+  { id: "mb-5", title: "Oi Frog!", series: "Oi Frog! & Friends", reads: 2, fav: false },
+  { id: "mb-6", title: "Fancy Nancy", series: "Fancy Nancy", reads: 1, fav: false },
+  { id: "mb-7", title: "The Princess in Black", series: "The Princess in Black", reads: 1, fav: false },
+  { id: "mb-8", title: "Mercy Watson to the Rescue", series: "Mercy Watson", reads: 1, fav: false }
 ];
 let myBooks = JSON.parse(localStorage.getItem("sk-my-books") || "null") || defaultMyBooks;
 let readingLog = JSON.parse(localStorage.getItem("sk-reading-log") || "[]");
@@ -1467,12 +1535,24 @@ renderMyBooks();
 const videoEpisodes = [
   {
     id: "ep1",
+    cat: "music",
     label: "Ep 1 · Pitch",
     title: "Ep 1 · High & Low Pitch on the Piano",
     duration: "2–3 min",
     model: "Music with Meg (Easy Pitch Guide)",
     props: "Piano (or voices) + 2 toy animals (bird = high, bear = low)",
     cue: "“Can you play a bird sound? Now a bear sound? Which one is high and which one is low?”",
+    opener: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and I’m here to introduce you to the wonderful world of music.",
+    script: [
+      { part: "Chapter 1: Introduction to music", line: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and I’m here to introduce you to the wonderful world of music. Everybody follow me—last week we began to learn about rhythm." },
+      { part: "Chapter 2: Understanding pitch", line: "And you all worked really hard! Now this week we’re going to look at pitch. Pitch is the word we use to describe how high or low a sound is. What’s the highest-pitched sound you can make with your voice? And now, what’s the lowest sound you can make? Use your arms—reach up high as you sing a high note, and reach down low as you sing a low note!" },
+      { part: "Chapter 3: Learning glissandos", line: "Now can we go from our lowest note to our highest note without stopping? Follow me—good, and now back down! One more time, here we go… and back down. Musicians call this a glissando. Repeat after me: glis-san-do! Glis-san-do—glissando!" },
+      { part: "Chapter 4: Violin pitch demonstration", line: "Now let’s do some glissandos with my violin: let’s go from low to high… and back down… and a bit faster, one more time! Different instruments have different pitches. Let’s have a listen to the highest note my violin can play… and now let’s listen to its lowest note." },
+      { part: "Chapter 5: Pitch identification quiz", line: "Now have a listen to this note—tell me, is this a high note or a low note? High! And how about this note—is this one high or low? Low! How about this note—tell me, is it high or low? High!" },
+      { part: "Chapter 6: Pitch in voices and music", line: "Just like musical instruments, different people’s voices have different pitches. A soprano singer has a high-pitched voice, and a bass singer has a low-pitched voice. In music, instruments and voices with a higher pitch often have the melody or the tune, while instruments and voices with a lower pitch often play on the beat to help the other musicians keep in time. But it’s not just in music that you can hear different pitches!" },
+      { part: "Chapter 7: Pitch in everyday life", line: "Listen to the world around you—everything has its own pitch. Bigger things tend to have a lower pitch, and smaller things tend to have a higher pitch. For example, a cow has a low pitch, and a bird has a high pitch. A big bell has a low pitch, and a small bell has a high pitch." },
+      { part: "Chapter 8: Recap and conclusion", line: "Let’s recap what we learned today: we learned that pitch is the word we use to describe how high or low a sound is; we learned that when a note slides from low to high it’s called a glissando; and we learned that different instruments and people have different pitches. This week, have a listen to the world around you and see if you can notice different pitches! Thank you so much for watching, everybody—don’t forget to subscribe to my channel so you know when my next video comes. Have a lovely week, and I’ll see you next time. Bye!" }
+    ],
     steps: [
       "Gather the piano and 2 toy animals (bird & bear)",
       "Practice playing 1 high note and 1 low note together",
@@ -1482,12 +1562,23 @@ const videoEpisodes = [
   },
   {
     id: "ep2",
+    cat: "music",
     label: "Ep 2 · Dynamics",
     title: "Ep 2 · Loud & Quiet (Forte & Piano)",
     duration: "2–3 min",
-    model: "Music with Meg (What Are Dynamics?)",
+    model: "Music with Meg · What Are Dynamics?",
     props: "Piano or clapping hands + Happy Birthday song",
     cue: "“Let’s sing Happy Birthday super quietly like a mouse (piano), then loud like a lion (forte)!”",
+    opener: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and today we’re learning about dynamics!",
+    script: [
+      { part: "Chapter 1: Introduction", line: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and today we’re learning about dynamics." },
+      { part: "Chapter 2: Forte and loudness", line: "Dynamics describe how loud or quiet a piece of music is, and musicians use Italian words to describe different levels of sound. The musical word for loud is forte! It’s written as the letter f—so if you see an f in music, play loudly. And the more f’s you see, the louder you need to be: loud (forte), louder (fortissimo), and loudest (fortississimo)!" },
+      { part: "Chapter 3: Piano and softness", line: "The opposite of forte is piano, which means quiet or soft! Piano is written as the letter p—and just like with forte, the more p’s you see, the quieter you need to be: quiet (piano), quieter (pianissimo), and quietest (pianississimo)!" },
+      { part: "Chapter 4: Medium dynamics and scale", line: "If music is not quite loud enough to be forte or not quite quiet enough to be piano, you can add mezzo in front—mezzo means medium! So mezzo forte (mf) means medium loud, and mezzo piano (mp) means medium quiet. Let’s place them on our dynamic scale from top to bottom: ff (fortissimo) at the top, then f (forte), mf (mezzo forte), mp (mezzo piano), p (piano), and pp (pianissimo) at the bottom!" },
+      { part: "Chapter 5: Crescendo practice", line: "Sometimes music starts quiet—like pianissimo—and gets louder and louder. We call this a crescendo! Now let’s practice a crescendo by singing Happy Birthday, starting super quietly and getting louder and louder: Happy Birthday to you, Happy Birthday to you, Happy Birthday, Happy Birthday, Happy Birthday to you!" },
+      { part: "Chapter 6: Diminuendo practice", line: "The opposite of a crescendo is called a diminuendo—when music starts loud and gets quieter bit by bit. Let’s sing Happy Birthday again, starting loud and doing a diminuendo: Happy Birthday to you, Happy Birthday to you, Happy Birthday, Happy Birthday, Happy Birthday to you! Well done everyone!" },
+      { part: "Chapter 7: Review and conclusion", line: "Let’s have a quick recap! We learned the Italian musical terms for loud (forte, f) and quiet (piano, p), medium dynamics (mf and mp), crescendo (quiet to loud), and diminuendo (loud to quiet). Great job today everybody! Ask a grown-up what you’d like to see in next week’s video, don’t forget to subscribe, have a lovely week, and I’ll see you next time. Bye!" }
+    ],
     steps: [
       "Pick a familiar song (Happy Birthday or Twinkle Twinkle)",
       "Try a whisper-quiet round and a big-loud round",
@@ -1497,12 +1588,24 @@ const videoEpisodes = [
   },
   {
     id: "ep3",
+    cat: "music",
     label: "Ep 3 · Rhythm",
     title: "Ep 3 · Fast, Slow & Clap-Along Rhythm",
     duration: "2–3 min",
-    model: "Hoffman Academy & Prodigies",
+    model: "Music with Meg · Introduction to Tempo! & Learning Rhythm",
     props: "Clapping hands or two wooden spoons",
     cue: "“Can you clap a slow turtle beat, then a fast rabbit beat—and make a rhythm for me to copy?”",
+    opener: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and today we’re learning about tempo!",
+    script: [
+      { part: "Chapter 1: Introduction to tempo", line: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and today we’re learning about tempo!" },
+      { part: "Chapter 2: What is tempo?", line: "Tempo is the word we use to describe how fast or slow music is. And you have a tempo too! When you’re walking, your tempo is slow; when you’re running really fast, your tempo is quick!" },
+      { part: "Chapter 3: The role of the conductor", line: "In an orchestra, the conductor keeps all the musicians in tempo using a long stick called a baton—waving it in front to keep everyone in time so they don’t finish at different times!" },
+      { part: "Chapter 4: Italian tempo markings", line: "Most tempo words are written in Italian! From slowest to fastest: Grave (very slow, like not wanting to get out of bed!), Adagio (slow), Andante (walking pace), Allegro (fast, like riding your bike), and Presto (very fast)!" },
+      { part: "Chapter 5: Changing tempo", line: "Can music speed up or slow down? Yes! Speeding up is called accelerando (written accel.), and slowing down is called rallentando or ritardando (written rall. or rit.)—often heard right at the end for a nice finish." },
+      { part: "Chapter 6: Conducting exercise one (Accelerando)", line: "Grab a pencil or baton and conduct in 4 with me: 1-2-3-4 (down, right, left, up)! Let’s start Adagio (slow) and do an accelerando—getting faster and faster and faster!" },
+      { part: "Chapter 7: Conducting exercise two (Rallentando)", line: "Well done! Now let’s start fast and do a rallentando to slow ourselves down again—conduct in time with me and give yourself a big clap!" },
+      { part: "Chapter 8: Summary and review", line: "Let’s recap! Tempo tells us how fast or slow music is (Grave, Adagio, Andante, Allegro, Presto), accelerando means speeding up, and rallentando/ritardando means slowing down. Thanks for watching, don’t forget to subscribe, have a lovely week, and see you next time. Bye!" }
+    ],
     steps: [
       "Grab two wooden spoons or just use clapping hands",
       "Practice slow vs. fast steady beats together",
@@ -1512,12 +1615,21 @@ const videoEpisodes = [
   },
   {
     id: "ep4",
+    cat: "science",
     label: "Ep 4 · Sound Waves",
     title: "Ep 4 · Dancing Rice — See Sound Waves!",
     duration: "3–4 min",
-    model: "Music with Michal (Let’s Make Waves!)",
-    props: "Bowl, plastic wrap, uncooked rice, speaker or drum",
-    cue: "“Look closely at the rice—what happens when the sound gets louder?”",
+    model: "SciShow Kids · What is Sound? & Music with Michal",
+    props: "Empty can + rubber band (or bowl, plastic wrap & rice)",
+    cue: "“Look closely at the rubber band or rice—what happens when the vibration stops?”",
+    opener: "Hi everybody, and welcome to Science Club with Isabelle! I’m Isabelle, and I’m here to introduce you to the wonderful world of science. Everybody follow me!",
+    script: [
+      { part: "Chapter 1: Welcome & What is sound", line: "Hi everybody, and welcome to Science Club with Isabelle! I’m Isabelle, and I’m here to introduce you to the wonderful world of science. Everybody follow me! Cover your eyes for a moment and just listen—what do you hear? Sounds are all around us! Loud, unpleasant sounds like traffic are called noise; sounds from a piano or ukulele are called notes (and lots of notes together make music!); and some words sound like the things themselves—like fireworks going boom, popcorn popping, and bells going ding-a-ling!" },
+      { part: "Chapter 2: Sound and vibration", line: "All sounds are made the same way—through vibrations! When something vibrates, it moves back and forth really fast—so fast our eyes often can’t see it, but our ears can sense it!" },
+      { part: "Chapter 3: How sound travels", line: "The air around us is made of tiny particles that carry sound—just like marbles or dominoes bumping into the next one! When we ring a bell, the metal vibrates and shakes the air particles around it, passing the vibration along in a sound wave." },
+      { part: "Chapter 4: How we hear", line: "Deep inside our ears is a tiny part shaped like the top of a drum! When sound waves reach our ears, they make that drum vibrate, sending a message to our brain that says: ‘Hey, we’re hearing something!’" },
+      { part: "Chapter 5: Making vibrations", line: "Let’s see vibrations ourselves! Stretch a rubber band over an empty coffee can—ta-da, it’s like a guitar! Pluck it gently for a soft sound, pull harder for a louder sound, and grab it to stop the vibration—and the sound stops too! Thanks for learning science with Isabelle, and see you next time!" }
+    ],
     steps: [
       "Stretch plastic wrap tight over a bowl and sprinkle rice",
       "Test humming or playing a loud note near the bowl",
@@ -1527,12 +1639,20 @@ const videoEpisodes = [
   },
   {
     id: "ep5",
+    cat: "books",
     label: "Ep 5 · Book Review",
     title: "Ep 5 · My 2-Minute Book Show-and-Tell",
     duration: "2 min",
     model: "Connects to Books at Home",
     props: "1 favourite storybook from Isabella’s home shelf",
     cue: "“Show us the cover! Who is your favourite character and what funny thing happens?”",
+    opener: "Hi! This is one of my favourite books, and here is my favourite part!",
+    script: [
+      { part: "1. Show the Cover", line: "Hi, I’m Isabella! Today I want to show you one of my favourite books." },
+      { part: "2. Who Is in the Story?", line: "My favourite character in this book is… because…" },
+      { part: "3. Favourite Page", line: "Look at this page! My favourite funny part is when…" },
+      { part: "4. Goodbye", line: "If you like funny stories, you’ll love this book! Thanks for watching, bye!" }
+    ],
     steps: [
       "Let Isabella pick 1 favourite book from Books at Home",
       "Pick 1 favourite page to hold up to the camera",
@@ -1542,17 +1662,163 @@ const videoEpisodes = [
   },
   {
     id: "ep6",
+    cat: "books",
     label: "Ep 6 · Draw & Explain",
     title: "Ep 6 · Draw & Explain Together",
     duration: "3–4 min",
     model: "Art for Kids Hub (Co-host table setup)",
     props: "Blank paper + 2 markers, camera beside the table",
     cue: "“Let’s draw a wavy line and a zigzag line together—what does each line remind you of?”",
+    opener: "Hi! Grab some paper and markers and draw these fun lines with us!",
+    script: [
+      { part: "1. Intro", line: "Hi everybody, I’m Isabella! Grab paper and markers and draw with us today." },
+      { part: "2. Step-by-Step Lines", line: "First let’s draw a wavy ocean line… next a spiky zigzag mountain line!" },
+      { part: "3. Show Your Drawing", line: "Here is my finished picture! This part looks like…" },
+      { part: "4. Goodbye", line: "Show us your drawing too! Thanks for drawing with us, bye!" }
+    ],
     steps: [
       "Set paper and markers on the table side-by-side",
       "Draw 2 simple shapes or lines step-by-step together",
       "Film Isabella naming and showing off her finished drawing",
       "Hang the drawing up and watch the clip together"
+    ]
+  },
+  {
+    id: "ep7",
+    cat: "music",
+    label: "Ep 7 · Piano Warm-Up",
+    title: "Ep 7 · Piano Finger Warm-Up & 5-Note Song",
+    duration: "2–3 min",
+    model: "Music with Meg · Learn the Note Names! & How to Read Music!",
+    props: "Piano + 5-finger C-position sticker/marker",
+    cue: "“Can you show us your spider fingers and play your 5-note tune going up and down?”",
+    opener: "Hi! Watch my spider fingers play five notes going up and down!",
+    script: [
+      { part: "1. Intro", line: "Hi, I’m Isabella! Today I’ll show you my piano finger warm-up." },
+      { part: "2. Spider Fingers", line: "Curve your fingers gently like a little spider on C-D-E-F-G!" },
+      { part: "3. Stepping Up & Down", line: "Listen as we step up 1-2-3-4-5, then step back down 5-4-3-2-1." },
+      { part: "4. Goodbye", line: "Great warm-up! Practice your 5 notes slowly today. Bye!" }
+    ],
+    steps: [
+      "Warm up curved ‘spider’ fingers on C-D-E-F-G",
+      "Practice stepping up and stepping down slowly",
+      "Film Isabella teaching the viewer how to play the 5 notes",
+      "Watch together and celebrate her steady hand shape"
+    ]
+  },
+  {
+    id: "ep8",
+    cat: "science",
+    label: "Ep 8 · Sink or Float",
+    title: "Ep 8 · Sink or Float? Pool Science",
+    duration: "3 min",
+    model: "SciShow Kids (Predict & Test)",
+    props: "Clear bowl/tub of water + 4 small toys (spoon, cork, pebble, Lego)",
+    cue: "“Before we drop it in—do you guess it will sink or float? Why?”",
+    opener: "Hi everybody, and welcome to Science Club with Isabelle! Let’s guess which toys will sink and which ones will float!",
+    script: [
+      { part: "1. Intro", line: "Hi everybody, and welcome to Science Club with Isabelle! I’m Isabelle, and I’m here to introduce you to the wonderful world of science. Everybody follow me—today we’re doing Sink or Float!" },
+      { part: "2. Predict", line: "Before we drop this toy in the water—do you guess it will sink or float?" },
+      { part: "3. Test & Observe", line: "Let’s drop it in! Look—it floated / sank!" },
+      { part: "4. Recap & Goodbye", line: "Light or hollow things often float, and heavy solid things sink. Thanks for guessing with me, bye!" }
+    ],
+    steps: [
+      "Pick 4 small safe household items to test",
+      "Ask Isabella to predict Sink or Float for each one",
+      "Film dropping them in one by one and checking her guesses",
+      "Talk about why the heavy/hollow ones behaved differently"
+    ]
+  },
+  {
+    id: "ep9",
+    cat: "books",
+    label: "Ep 9 · Story Voices",
+    title: "Ep 9 · Story Acting: Make Silly Voices!",
+    duration: "2–3 min",
+    model: "Elephant & Piggie / Charlie and Lola",
+    props: "1 dialogue-rich book (Elephant & Piggie or Oi Frog!)",
+    cue: "“You be Piggie and I’ll be Elephant—show us your happiest and grumpiest reading voices!”",
+    opener: "Hi! Today we’re reading with silly character voices!",
+    script: [
+      { part: "1. Intro", line: "Hi, I’m Isabella! Today we’re acting out a story with silly voices." },
+      { part: "2. Character Voices", line: "Listen to my happy voice… and now my grumpy monster voice!" },
+      { part: "3. Read 2 Pages", line: "(Read 2 dialogue pages together, taking turns on each character!)" },
+      { part: "4. Goodbye", line: "Which voice was the funniest? Try reading with voices tonight, bye!" }
+    ],
+    steps: [
+      "Pick a 2-page dialogue scene from Books at Home",
+      "Practice 2 fun character voices together",
+      "Film reading the 2 pages aloud with big expressions",
+      "Watch the mini-play together and pick a favourite voice"
+    ]
+  },
+  {
+    id: "ep10",
+    cat: "books",
+    label: "Ep 10 · Word Cards",
+    title: "Ep 10 · Word Cards Guessing Game",
+    duration: "2 min",
+    model: "Evening 20:00 Word Cards Routine",
+    props: "3 physical word cards from this week’s stack",
+    cue: "“Don’t show the word yet—act it out or give 2 clues so we can guess!”",
+    opener: "Hi! I’m going to act out three secret words—see if you can guess them!",
+    script: [
+      { part: "1. Intro", line: "Hi, I’m Isabella! Let’s play my word cards guessing game." },
+      { part: "2. Secret Word Clues", line: "I won’t show the card yet! Watch my action and listen to 2 clues…" },
+      { part: "3. Reveal!", line: "Did you guess it? The word is…! Let’s use it in a sentence." },
+      { part: "4. Goodbye", line: "Thanks for playing word cards with me! See you next time, bye!" }
+    ],
+    steps: [
+      "Choose 3 physical word cards Isabella knows well",
+      "Think of 1 action or 1 sentence clue for each word",
+      "Film Isabella giving clues and revealing each card to the camera",
+      "Mark today’s 20:00 word cards routine complete"
+    ]
+  },
+  {
+    id: "ep11",
+    cat: "music",
+    label: "Ep 11 · Shaker Craft",
+    title: "Ep 11 · Build a Homemade Shaker",
+    duration: "3–4 min",
+    model: "Music with Meg · What Are Dynamics? & Rhythm",
+    props: "Small plastic bottle/jar + dry rice or beans + tape",
+    cue: "“Shake it softly like rain, then loudly like thunder—can you keep a steady beat?”",
+    opener: "Hi! Today we made our own music shaker—listen to the rain and thunder!",
+    script: [
+      { part: "1. Intro", line: "Hi everybody, I’m Isabella! Today we built our own shaker instrument." },
+      { part: "2. Soft Rain vs. Loud Thunder", line: "Shake it gently for soft rain… now shake it fast for loud thunder!" },
+      { part: "3. Keep the Beat", line: "Can you shake along to a steady 1-2-3-4 beat with me?" },
+      { part: "4. Goodbye", line: "Try making a shaker with rice or beans at home! Bye!" }
+    ],
+    steps: [
+      "Pour a spoonful of dry rice or beans into a small jar and seal it",
+      "Decorate it with a sticker or ribbon if you like",
+      "Film Isabella demonstrating soft rain vs. loud thunder beats",
+      "Play along with a favourite song and watch the clip"
+    ]
+  },
+  {
+    id: "ep12",
+    cat: "science",
+    label: "Ep 12 · Rain Cloud Jar",
+    title: "Ep 12 · Weather Watchers: Rain Cloud Jar",
+    duration: "3–4 min",
+    model: "SciShow Kids / Guided Science Readers",
+    props: "Clear glass of water, shaving cream ‘cloud’, blue food coloring",
+    cue: "“Watch what happens when the cloud gets too heavy—what does this look like outside?”",
+    opener: "Hi everybody, and welcome to Science Club with Isabelle! Today we’re making a rain cloud in a jar!",
+    script: [
+      { part: "1. Intro", line: "Hi everybody, and welcome to Science Club with Isabelle! I’m Isabelle, and I’m here to introduce you to the wonderful world of science. Everybody follow me—today we’re making a rain cloud in a jar!" },
+      { part: "2. Make the Cloud", line: "The water is the air, and the fluffy shaving cream on top is our cloud." },
+      { part: "3. Watch the Rain", line: "When we drip blue water on top, the cloud gets heavy—and look, it’s raining!" },
+      { part: "4. Goodbye", line: "That’s how real rain clouds work! Thanks for watching, bye!" }
+    ],
+    steps: [
+      "Fill a clear glass 3/4 with water and top with shaving cream",
+      "Drip blue food coloring onto the shaving cream cloud",
+      "Film Isabella explaining what happens as the blue ‘rain’ falls",
+      "Pair with a Guided Science Reader book at bedtime"
     ]
   }
 ];
@@ -1561,6 +1827,8 @@ const referenceVideos = [
   {
     title: "Make Music Come Alive: Easy Pitch Guide for Kids",
     channel: "Music with Meg",
+    forEp: "Best for Ep 1 & Ep 2",
+    epIds: ["ep1", "ep2"],
     tag: "Direct model",
     tagClass: "blue",
     tip: "Shows 1 clear concept (high vs. low pitch) with warm energy and listen-and-guess prompts.",
@@ -1569,61 +1837,223 @@ const referenceVideos = [
   {
     title: "What Are Dynamics? | The Louds and Quiets of Music",
     channel: "Music with Meg",
+    forEp: "Best for Ep 2 & Ep 11",
+    epIds: ["ep2", "ep11"],
     tag: "Music",
     tagClass: "blue",
     tip: "Uses Happy Birthday to demonstrate forte (loud) and piano (quiet) in a playful way.",
-    url: "https://www.youtube.com/@MusicwithMeg"
+    url: "https://www.youtube.com/watch?v=trcJpTErpEo"
+  },
+  {
+    title: "Introduction to Tempo! | Kids Music Lessons",
+    channel: "Music with Meg",
+    forEp: "Best for Ep 3",
+    epIds: ["ep3"],
+    tag: "Tempo",
+    tagClass: "blue",
+    tip: "Teaches slow and fast speeds (Adagio, Andante, Allegro) in a kid-friendly way.",
+    url: "https://www.youtube.com/watch?v=W-x7s-mIXPc"
+  },
+  {
+    title: "Learning Rhythm: Crotchets and Quavers! | Kids Music Lessons",
+    channel: "Music with Meg",
+    forEp: "Best for Ep 3 & Ep 11",
+    epIds: ["ep3", "ep11"],
+    tag: "Rhythm",
+    tagClass: "blue",
+    tip: "Introduces steady beats and simple clapping rhythms for beginners.",
+    url: "https://www.youtube.com/watch?v=WrEROwDoIcg"
+  },
+  {
+    title: "Learn the Note Names! | Kids Music Lessons",
+    channel: "Music with Meg",
+    forEp: "Best for Ep 7",
+    epIds: ["ep7"],
+    tag: "Notes",
+    tagClass: "blue",
+    tip: "Covers the musical alphabet (A–B–C–D–E–F–G) to pair with 5-note piano warm-ups.",
+    url: "https://www.youtube.com/watch?v=zMCTRFs7Qok"
+  },
+  {
+    title: "How to Read Music! | Kids Music Lessons",
+    channel: "Music with Meg",
+    forEp: "Best for Ep 7",
+    epIds: ["ep7"],
+    tag: "Reading Music",
+    tagClass: "blue",
+    tip: "Shows how notes sit on the stave after learning the note names.",
+    url: "https://www.youtube.com/watch?v=f5ckSujlVTo"
   },
   {
     title: "Let’s Make Waves! Sound Wave Science and Music",
     channel: "Music with Michal",
+    forEp: "Best for Ep 4",
+    epIds: ["ep4"],
     tag: "Experiment",
     tagClass: "green",
     tip: "Pairs a friendly presenter with a hands-on sound wave experiment you can copy at home.",
-    url: "https://www.youtube.com/results?search_query=Music+with+Michal+Let%27s+Make+Waves"
+    url: "https://www.youtube.com/watch?v=76h1-xxiHwI"
   },
   {
-    title: "High & Low Pitch / Rhythm Play-Alongs",
+    title: "Learn Music w/ Mr. Rob (Sweet Beets & Solfege)",
     channel: "Prodigies Music Lessons",
+    forEp: "Best for Ep 1 & Ep 3",
+    epIds: ["ep1", "ep3"],
     tag: "Interactive",
     tagClass: "peach",
     tip: "Great hand-sign and colored-note cues for quick copycat rhythm games.",
-    url: "https://www.youtube.com/results?search_query=Prodigies+Music+Lessons+high+low+pitch"
+    url: "https://www.youtube.com/watch?v=qb1n7BDsNo4"
   },
   {
-    title: "Rhythm Challenges & Dynamics (Forte / Piano)",
+    title: "How to Dictate the Rhythm of Hot Cross Buns",
     channel: "Hoffman Academy",
+    forEp: "Best for Ep 3",
+    epIds: ["ep3"],
     tag: "Piano",
     tagClass: "blue",
-    tip: "Kid-friendly piano demos using ta / ti-ti beats that tie directly into Mon/Tue piano.",
-    url: "https://www.youtube.com/results?search_query=Hoffman+Academy+dynamics+rhythm+challenge"
+    tip: "Kid-friendly beat & rhythm lesson using quarter notes, rests, and eighth notes.",
+    url: "https://www.youtube.com/watch?v=SqcJGuLcFyQ"
   },
   {
-    title: "How Does Sound Travel? / Everyday Science",
+    title: "How to Play Chocolate (5-Finger C Position)",
+    channel: "Hoffman Academy",
+    forEp: "Best for Ep 7",
+    epIds: ["ep7"],
+    tag: "Piano",
+    tagClass: "blue",
+    tip: "Introduces 5-finger C-position warm-up and solfège notes (do-re-mi-fa-so).",
+    url: "https://www.youtube.com/watch?v=LvuXIJXNjtQ"
+  },
+  {
+    title: "What is Sound? | Physics for Kids",
     channel: "SciShow Kids",
+    forEp: "Best for Ep 4 & Ep 12",
+    epIds: ["ep4", "ep12"],
     tag: "Science",
     tagClass: "green",
     tip: "Model for asking one curious question and answering it in 3 short visual steps.",
-    url: "https://www.youtube.com/results?search_query=SciShow+Kids+sound+experiments"
+    url: "https://www.youtube.com/watch?v=3-xKZKxXuu0"
   },
   {
-    title: "Parent & Child Draw Together",
+    title: "Sink or Float?",
+    channel: "SciShow Kids",
+    forEp: "Best for Ep 8",
+    epIds: ["ep8"],
+    tag: "Science",
+    tagClass: "green",
+    tip: "Predict-and-test water science experiment ideal for Ep 8.",
+    url: "https://www.youtube.com/watch?v=eQuW8G2QV_Q"
+  },
+  {
+    title: "Easy Step-by-Step Drawing for Kids",
     channel: "Art for Kids Hub",
+    forEp: "Best for Ep 6",
+    epIds: ["ep6", "ep5", "ep9", "ep10"],
     tag: "Co-host",
     tagClass: "peach",
     tip: "Best camera angle & side-by-side parent + child co-host rhythm.",
-    url: "https://www.youtube.com/results?search_query=Art+for+Kids+Hub"
+    url: "https://www.youtube.com/watch?v=1gTJQOChf94"
   }
 ];
 
 let videoPlanState = JSON.parse(localStorage.getItem("sk-video-plan") || "null") || {
   activeId: "ep1",
+  filterCat: "all",
   filmed: {},
-  steps: {}
+  steps: {},
+  customEpisodes: [],
+  customScripts: {}
 };
+if (!videoPlanState.filterCat) videoPlanState.filterCat = "all";
+if (!Array.isArray(videoPlanState.customEpisodes)) videoPlanState.customEpisodes = [];
+if (!videoPlanState.customScripts) videoPlanState.customScripts = {};
+
+let editingScriptId = null;
+let showAllRefVideos = false;
+
+function toggleAllRefVideos() {
+  showAllRefVideos = !showAllRefVideos;
+  renderVideoPlanner();
+}
+
+function getEpisodeScript(ep) {
+  if (videoPlanState.customScripts && Array.isArray(videoPlanState.customScripts[ep.id])) {
+    return videoPlanState.customScripts[ep.id];
+  }
+  return Array.isArray(ep.script) ? ep.script : [];
+}
+
+function toggleEditScript(epId) {
+  editingScriptId = editingScriptId === epId ? null : epId;
+  renderVideoPlanner();
+}
+
+function saveEditedScript(epId) {
+  const ep = getAllVideoEpisodes().find(x => x.id === epId);
+  if (!ep) return;
+  const base = getEpisodeScript(ep);
+  const updated = base.map((item, idx) => {
+    const ta = document.getElementById(`script-edit-${epId}-${idx}`);
+    return { part: item.part, line: ta ? ta.value.trim() || item.line : item.line };
+  });
+  videoPlanState.customScripts[epId] = updated;
+  editingScriptId = null;
+  saveVideoPlan();
+  renderVideoPlanner();
+  toast("✏️ Script saved!");
+}
+
+function resetEditedScript(epId) {
+  if (videoPlanState.customScripts) delete videoPlanState.customScripts[epId];
+  editingScriptId = null;
+  saveVideoPlan();
+  renderVideoPlanner();
+  toast("Restored default script");
+}
+
+function openCueCardModal(epId) {
+  const ep = getAllVideoEpisodes().find(x => x.id === epId);
+  if (!ep) return;
+  const script = getEpisodeScript(ep);
+  const titleEl = document.getElementById("cue-card-title");
+  const subEl = document.getElementById("cue-card-sub");
+  const listEl = document.getElementById("cue-card-list");
+  if (titleEl) titleEl.textContent = `🎬 ${ep.title}`;
+  if (subEl) subEl.textContent = `Hold behind the camera · ${ep.duration}`;
+  if (listEl) {
+    listEl.innerHTML = script.length
+      ? script.map(item => `<div class="cue-card-item"><strong>${esc(item.part)}</strong><p>${esc(item.line)}</p></div>`).join("")
+      : `<div class="cue-card-item"><strong>Parent cue</strong><p>${esc(ep.cue)}</p></div>`;
+  }
+  openModal("cue-card-modal");
+}
+
+function readFullEpisodeScript(epId) {
+  const id = epId || videoPlanState.activeId;
+  const ep = getAllVideoEpisodes().find(x => x.id === id);
+  if (!ep) return;
+  const script = getEpisodeScript(ep);
+  const text = script.length ? script.map(x => x.line).join(" ") : (ep.opener || ep.cue);
+  speakText(text);
+}
+
+function getAllVideoEpisodes() {
+  return [...videoEpisodes, ...videoPlanState.customEpisodes];
+}
 
 function saveVideoPlan() {
   localStorage.setItem("sk-video-plan", JSON.stringify(videoPlanState));
+}
+
+function setVideoCategoryFilter(cat) {
+  videoPlanState.filterCat = cat;
+  const allEps = getAllVideoEpisodes();
+  const filtered = cat === "all" ? allEps : allEps.filter(ep => ep.cat === cat);
+  if (filtered.length && !filtered.some(ep => ep.id === videoPlanState.activeId)) {
+    videoPlanState.activeId = filtered[0].id;
+  }
+  saveVideoPlan();
+  renderVideoPlanner();
 }
 
 function selectVideoEpisode(id) {
@@ -1647,19 +2077,125 @@ function markEpisodeFilmed(epId, forceVal) {
   if (next && typeof forceVal !== "boolean") toast("🎬 Episode marked filmed!");
 }
 
+function toggleCustomEpForm(forceShow) {
+  const form = document.getElementById("video-custom-form");
+  if (!form) return;
+  const show = typeof forceShow === "boolean" ? forceShow : form.classList.contains("hidden");
+  form.classList.toggle("hidden", !show);
+  if (show) document.getElementById("custom-ep-title")?.focus();
+}
+
+function saveCustomEpisode(e) {
+  e.preventDefault();
+  const title = document.getElementById("custom-ep-title").value.trim();
+  if (!title) return;
+  const cat = document.getElementById("custom-ep-cat").value || "music";
+  const props = document.getElementById("custom-ep-props").value.trim() || "Simple props from home";
+  const cue = document.getElementById("custom-ep-cue").value.trim() || "“Can you show us how it works and explain in your own words?”";
+  const opener = document.getElementById("custom-ep-opener").value.trim() || `Hi! Today I’m going to show you ${title}!`;
+  const num = getAllVideoEpisodes().length + 1;
+  const id = "custom-" + Date.now();
+  videoPlanState.customEpisodes.push({
+    id,
+    cat,
+    custom: true,
+    label: `Ep ${num} · ${title.slice(0, 16)}${title.length > 16 ? "…" : ""}`,
+    title: `Ep ${num} · ${title}`,
+    duration: "2–4 min",
+    model: "Parent custom episode",
+    props,
+    cue,
+    opener,
+    steps: [
+      "Gather props together",
+      "Practice Isabella’s opening line once",
+      "Film 1–2 min take using the parent cue",
+      "Watch together and celebrate!"
+    ]
+  });
+  videoPlanState.activeId = id;
+  videoPlanState.filterCat = "all";
+  saveVideoPlan();
+  e.target.reset();
+  toggleCustomEpForm(false);
+  renderVideoPlanner();
+  toast("🎬 Added custom episode!");
+}
+
+function nextSaturdayISO() {
+  const d = new Date();
+  const diff = (6 - d.getDay() + 7) % 7;
+  d.setDate(d.getDate() + diff);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+function scheduleEpisodeForSaturday(epId) {
+  const ep = getAllVideoEpisodes().find(x => x.id === epId);
+  if (!ep) return;
+  const sat = nextSaturdayISO();
+  const title = `🎬 Film ${ep.title}`;
+  if (!tasks.some(t => t.title === title && t.due === sat)) {
+    tasks.push({
+      id: crypto.randomUUID(),
+      title,
+      due: sat,
+      repeat: "once",
+      kind: "Video",
+      done: false,
+      doneDates: [],
+      skippedDates: [],
+      overrides: [],
+      reminder: "on-day",
+      reminderTime: "10:30",
+      steps: ep.steps.map(s => ({ text: s, done: false }))
+    });
+    save("sk-tasks", tasks);
+    renderTasks();
+    renderCalendar();
+    renderDashboard();
+    toast(`📅 Scheduled for Saturday (${sat})!`);
+  } else {
+    toast("Already scheduled for this Saturday!");
+  }
+}
+
 function renderVideoPlanner() {
+  const filterEl = document.getElementById("video-filter-row");
   const tabsEl = document.getElementById("video-ep-tabs");
   const detailEl = document.getElementById("video-director-detail");
   const progEl = document.getElementById("video-series-progress");
   const refEl = document.getElementById("ref-video-list");
   if (!tabsEl || !detailEl) return;
 
-  const filmedCount = videoEpisodes.filter(ep => videoPlanState.filmed[ep.id]).length;
-  if (progEl) progEl.textContent = `${filmedCount} / ${videoEpisodes.length} filmed`;
+  const allEps = getAllVideoEpisodes();
+  const filmedCount = allEps.filter(ep => videoPlanState.filmed[ep.id]).length;
+  if (progEl) progEl.textContent = `${filmedCount} / ${allEps.length} filmed`;
 
-  const active = videoEpisodes.find(ep => ep.id === videoPlanState.activeId) || videoEpisodes[0];
+  if (filterEl) {
+    const counts = {
+      all: allEps.length,
+      music: allEps.filter(e => e.cat === "music").length,
+      science: allEps.filter(e => e.cat === "science").length,
+      books: allEps.filter(e => e.cat === "books").length
+    };
+    const cats = [
+      ["all", `All (${counts.all})`],
+      ["music", `🎵 Music (${counts.music})`],
+      ["science", `🔬 Science (${counts.science})`],
+      ["books", `📚 Books & Art (${counts.books})`]
+    ];
+    filterEl.innerHTML = cats.map(([k, lbl]) =>
+      `<button type="button" class="video-filter-btn ${videoPlanState.filterCat === k ? "active" : ""}" onclick="setVideoCategoryFilter('${k}')">${lbl}</button>`
+    ).join("");
+  }
 
-  tabsEl.innerHTML = videoEpisodes.map(ep => {
+  const visibleEps = videoPlanState.filterCat === "all"
+    ? allEps
+    : allEps.filter(ep => ep.cat === videoPlanState.filterCat);
+
+  const active = visibleEps.find(ep => ep.id === videoPlanState.activeId) || visibleEps[0] || allEps[0];
+
+  tabsEl.innerHTML = visibleEps.map(ep => {
     const isActive = ep.id === active.id;
     const isFilmed = !!videoPlanState.filmed[ep.id];
     return `<button type="button" class="video-ep-pill ${isActive ? "active" : ""} ${isFilmed ? "filmed" : ""}" onclick="selectVideoEpisode('${ep.id}')">${esc(ep.label)}${isFilmed ? " ✓" : ""}</button>`;
@@ -1667,6 +2203,9 @@ function renderVideoPlanner() {
 
   const epSteps = videoPlanState.steps[active.id] || {};
   const isFilmed = !!videoPlanState.filmed[active.id];
+  const epScript = getEpisodeScript(active);
+  const isEditing = editingScriptId === active.id;
+  const hasCustomScript = !!(videoPlanState.customScripts && videoPlanState.customScripts[active.id]);
 
   detailEl.innerHTML = `
     <div class="video-director-box">
@@ -1675,29 +2214,57 @@ function renderVideoPlanner() {
           <strong style="font-size:15px;display:block">${esc(active.title)}</strong>
           <small style="color:var(--muted)">Target: ${esc(active.duration)} · Inspired by ${esc(active.model)}</small>
         </div>
-        <button type="button" class="btn ${isFilmed ? "light" : "primary"} small" onclick="markEpisodeFilmed('${active.id}')">${isFilmed ? "✓ Filmed" : "Mark episode filmed"}</button>
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
+          <button type="button" class="btn light small" onclick="openCueCardModal('${active.id}')">🎬 Cue Card</button>
+          <button type="button" class="btn light small" onclick="scheduleEpisodeForSaturday('${active.id}')">📅 Schedule Saturday</button>
+          <button type="button" class="btn ${isFilmed ? "light" : "primary"} small" onclick="markEpisodeFilmed('${active.id}')">${isFilmed ? "✓ Filmed" : "Mark filmed"}</button>
+        </div>
       </div>
       <div style="font-size:13px"><strong>Props needed:</strong> ${esc(active.props)}</div>
       <div class="video-cue-box">
         <strong>Parent off-camera cue (no script needed)</strong>
         <span>${esc(active.cue)}</span>
       </div>
-      <div class="video-steps-list">
-        ${active.steps.map((s, idx) => {
-          const done = !!epSteps[idx];
-          return `<label class="video-step-check ${done ? "done" : ""}"><input type="checkbox" ${done ? "checked" : ""} onchange="toggleVideoStep('${active.id}', ${idx}, this.checked)"><span><strong>Step ${idx + 1}:</strong> ${esc(s)}</span></label>`;
-        }).join("")}
-      </div>
+      ${active.opener ? `<div class="video-opener-box">
+        <div>
+          <strong>Isabella’s opening line</strong>
+          <span>“${esc(active.opener)}”</span>
+        </div>
+        <button type="button" class="speak-btn" onclick="speakText(this.dataset.s)" data-s="${esc(active.opener)}" title="Read opening line aloud">🔊</button>
+      </div>` : ""}
+      ${epScript.length ? `<details class="video-script-details" ${isEditing ? "open" : ""}>
+        <summary><span>📜 Filming Script · Adapted for Isabella (${epScript.length} parts)${hasCustomScript ? " · Edited" : ""}</span><span style="font-size:11px;color:var(--muted);font-weight:600">Tap to open/collapse</span></summary>
+        <div class="video-script-actions">
+          <button type="button" class="btn light small" onclick="readFullEpisodeScript('${active.id}')">▶ Read all aloud</button>
+          <button type="button" class="btn light small" onclick="toggleEditScript('${active.id}')">${isEditing ? "Cancel edit" : "✏️ Edit script"}</button>
+          ${hasCustomScript ? `<button type="button" class="btn light small" onclick="resetEditedScript('${active.id}')">Reset</button>` : ""}
+        </div>
+        ${isEditing ? `<div class="video-script-editor">
+          ${epScript.map((item, idx) => `<div><label style="font-size:11px;font-weight:700;color:var(--purple);display:block;margin-bottom:3px">${esc(item.part)}</label><textarea id="script-edit-${active.id}-${idx}">${esc(item.line)}</textarea></div>`).join("")}
+          <div style="display:flex;justify-content:flex-end;gap:6px"><button type="button" class="btn primary small" onclick="saveEditedScript('${active.id}')">Save script</button></div>
+        </div>` : `<div class="video-script-lines">
+          ${epScript.map(item => `<div class="video-script-line"><div><strong>${esc(item.part)}</strong><span>${esc(item.line)}</span></div><button type="button" class="speak-btn" onclick="speakText(this.dataset.s)" data-s="${esc(item.line)}" title="Read line aloud">🔊</button></div>`).join("")}
+        </div>`}
+      </details>` : ""}
     </div>
   `;
 
   if (refEl) {
-    refEl.innerHTML = referenceVideos.map(r => `
+    const matched = referenceVideos.filter(r => Array.isArray(r.epIds) && r.epIds.includes(active.id));
+    const listToShow = (showAllRefVideos || !matched.length) ? referenceVideos : matched;
+    const refSub = document.getElementById("ref-video-sub");
+    const refToggle = document.getElementById("ref-video-toggle");
+    if (refSub) refSub.textContent = (!showAllRefVideos && matched.length) ? `Matched for ${active.label} (${matched.length} of ${referenceVideos.length})` : `All ${referenceVideos.length} presenter-led reference videos`;
+    if (refToggle) refToggle.textContent = showAllRefVideos ? "Show matching only" : `Show all ${referenceVideos.length}`;
+    refEl.innerHTML = listToShow.map(r => `
       <div class="ref-video-card">
         <div>
           <strong>${esc(r.title)}</strong>
           <p>${esc(r.channel)} · ${esc(r.tip)}</p>
-          <a class="activity-link" href="${esc(r.url)}" target="_blank" rel="noopener">Watch / search on YouTube ↗</a>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+            <a class="activity-link" href="${esc(r.url)}" target="_blank" rel="noopener">Watch / search on YouTube ↗</a>
+            ${r.forEp ? `<span class="label" style="font-size:10px;padding:2px 7px">${esc(r.forEp)}</span>` : ""}
+          </div>
         </div>
         <span class="label ${esc(r.tagClass)}">${esc(r.tag)}</span>
       </div>
