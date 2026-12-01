@@ -290,7 +290,7 @@ h1,h2,h3,.brand-copy strong{font-family:"Fredoka","Nunito",sans-serif}
 <section class="view" id="view-activity-schedule"><div class="cardhead activity-schedule-head"><div><div class="eyebrow">Weekly activity plan</div><h2 id="activity-schedule-title">Activities</h2><div class="sub" id="activity-schedule-subtitle">Piano, tennis, and swimming days and times for Isabella.</div></div><button class="btn light small" data-goto="world">Today’s Plan</button></div><section class="activity-schedule-card"><div id="activity-schedule-list" class="activity-schedule-list" aria-live="polite"></div></section></section>
 
 
-<section class="view" id="view-videos"><div class="columns"><div class="stack"><section class="card"><div class="cardhead"><div><h2>Parent Director · 12-Episode Series</h2><div class="sub">Short 2–4 min co-host videos modeled on Music with Meg · 15–20 min total</div></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="label blue" id="video-series-progress">0 / 12 filmed</span><button type="button" class="btn light small" onclick="toggleCustomEpForm()">＋ Custom episode</button></div></div><form id="video-custom-form" class="video-custom-form hidden" onsubmit="saveCustomEpisode(event)"><div style="display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:8px"><input id="custom-ep-title" required maxlength="80" placeholder="Episode title (e.g., How My Piano Keys Work)"><select id="custom-ep-cat"><option value="music">🎵 Music</option><option value="science">🔬 Science</option><option value="books">📚 Books &amp; Art</option></select></div><input id="custom-ep-props" maxlength="100" placeholder="Props needed (e.g., Piano + stuffed bear)"><input id="custom-ep-cue" maxlength="140" placeholder="Parent off-camera cue (1 question to ask Isabella)"><input id="custom-ep-opener" maxlength="140" placeholder="Isabella’s opening line (optional)"><div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" class="btn light small" onclick="toggleCustomEpForm(false)">Cancel</button><button type="submit" class="btn primary small">Add episode</button></div></form><div class="video-filter-row" id="video-filter-row"></div><div class="video-ep-tabs" id="video-ep-tabs" role="tablist" aria-label="Choose video episode"></div><div id="video-director-detail"></div></section><section class="card"><div class="cardhead"><div><h2>Upload &amp; clip studio</h2><div class="sub">Save finished clips locally on this device and tag them by episode</div></div><span class="label green">Family project</span></div><div class="video-drop" id="drop-zone"><div class="video-icon">🎬</div><strong>Upload a finished video</strong><p>Choose a clip you recorded together, tag its episode, and add notes.</p><button class="btn primary small" id="choose-video">Choose video</button><input id="video-file" class="hidden" type="file" accept="video/*"></div><div id="video-list" class="video-list"></div><div class="privacy-note">Demo storage: finished clips stay in this browser on this device only. They are not sent to a shared family account.</div></section></div><div class="stack"><section class="card"><div class="cardhead"><div><h2>Reference videos (Watch for inspiration)</h2><div class="sub" id="ref-video-sub">Matched to the selected episode</div></div><button type="button" class="btn light small" id="ref-video-toggle" onclick="toggleAllRefVideos()">Show all 7</button></div><div class="ref-video-list" id="ref-video-list"></div></section><section class="card" style="background:#1f2144;color:white;border-color:#1f2144"><div class="cardhead"><div><h2>Video library</h2><div class="sub" style="color:#c6c9e6">Saved family learning clips</div></div><span style="font-size:25px">▶</span></div><p class="text" style="color:#c6c9e6">Build a collection of Isabella’s mini-episodes—music demos, sound experiments, and 2-minute book reviews.</p><strong id="video-library-count">No clips saved yet</strong></section><section class="card"><h2 style="margin-top:0">After filming</h2><p class="text">Watch the clip together right away. Ask Isabella what her favourite part was, celebrate her effort, and mark the episode filmed.</p></section></div></div></section>
+<section class="view" id="view-videos"><div class="columns"><div class="stack"><section class="card"><div class="cardhead"><div><h2>Parent Director · Music &amp; Science Series</h2><div class="sub">Short 2–4 min co-host videos modeled on Music with Isabelle · 15–20 min total</div></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="label blue" id="video-series-progress">0 / 8 filmed</span><button type="button" class="btn light small" onclick="toggleCustomEpForm()">＋ Custom episode</button></div></div><form id="video-custom-form" class="video-custom-form hidden" onsubmit="saveCustomEpisode(event)"><div style="display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:8px"><input id="custom-ep-title" required maxlength="80" placeholder="Episode title (e.g., How My Piano Keys Work)"><select id="custom-ep-cat"><option value="music">🎵 Music</option><option value="science">🔬 Science</option></select></div><input id="custom-ep-props" maxlength="100" placeholder="Props needed (e.g., Piano + stuffed bear)"><input id="custom-ep-cue" maxlength="140" placeholder="Parent off-camera cue (1 question to ask Isabella)"><input id="custom-ep-opener" maxlength="140" placeholder="Isabella’s opening line (optional)"><div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" class="btn light small" onclick="toggleCustomEpForm(false)">Cancel</button><button type="submit" class="btn primary small">Add episode</button></div></form><div class="video-filter-row" id="video-filter-row"></div><div class="video-ep-tabs" id="video-ep-tabs" role="tablist" aria-label="Choose video episode"></div><div id="video-director-detail"></div></section><section class="card"><div class="cardhead"><div><h2>Upload &amp; clip studio</h2><div class="sub">Save finished clips locally on this device and tag them by episode</div></div><span class="label green">Family project</span></div><div class="video-drop" id="drop-zone"><div class="video-icon">🎬</div><strong>Upload a finished video</strong><p>Choose a clip you recorded together, tag its episode, and add notes.</p><button class="btn primary small" id="choose-video">Choose video</button><input id="video-file" class="hidden" type="file" accept="video/*"></div><div id="video-list" class="video-list"></div><div class="privacy-note">Demo storage: finished clips stay in this browser on this device only. They are not sent to a shared family account.</div></section></div><div class="stack"><section class="card"><div class="cardhead"><div><h2>Reference videos (Watch for inspiration)</h2><div class="sub" id="ref-video-sub">Matched to the selected episode</div></div><button type="button" class="btn light small" id="ref-video-toggle" onclick="toggleAllRefVideos()">Show all 7</button></div><div class="ref-video-list" id="ref-video-list"></div></section><section class="card" style="background:#1f2144;color:white;border-color:#1f2144"><div class="cardhead"><div><h2>Video library</h2><div class="sub" style="color:#c6c9e6">Saved family learning clips</div></div><span style="font-size:25px">▶</span></div><p class="text" style="color:#c6c9e6">Build a collection of Isabella’s mini-episodes—music demos, sound experiments, and 2-minute book reviews.</p><strong id="video-library-count">No clips saved yet</strong></section><section class="card"><h2 style="margin-top:0">After filming</h2><p class="text">Watch the clip together right away. Ask Isabella what her favourite part was, celebrate her effort, and mark the episode filmed.</p></section></div></div></section>
 
 
 
@@ -362,7 +362,7 @@ h1,h2,h3,.brand-copy strong{font-family:"Fredoka","Nunito",sans-serif}
 
 <div class="modalback" id="activity-modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="activity-modal-title"><h2 id="activity-modal-title">Plan an activity</h2><p>Choose a day and add a small lesson or project.</p><form class="form" id="activity-form"><div class="formrow"><div class="field"><label for="activity-day">Day</label><select id="activity-day"><option>Mon</option><option>Tue</option><option>Wed</option><option>Thu</option><option>Fri</option><option>Sat</option><option>Sun</option></select></div><div class="field"><label for="activity-subject">Subject</label><select id="activity-subject"><option>English</option><option>Video</option><option>Art</option><option>Music</option></select></div></div><div class="field"><label for="activity-title">Activity title</label><input id="activity-title" required maxlength="65" placeholder="e.g. Count toy animals"></div><div class="field"><label for="activity-details">What will she practice?</label><input id="activity-details" required maxlength="120" placeholder="A short game or conversation"></div><div class="actions"><button type="button" class="btn light" data-close="activity-modal">Cancel</button><button class="btn primary" type="submit">Add activity</button></div></form></section></div>
 <div class="modalback cue-card-modal" id="cue-card-modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="cue-card-title"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div><h2 id="cue-card-title" style="margin:0">🎬 Filming Cue Card</h2><div class="sub" id="cue-card-sub">Large-text lines to hold behind the camera</div></div><button type="button" class="btn light small" onclick="readFullEpisodeScript()">▶ Read all aloud</button></div><div class="cue-card-list" id="cue-card-list"></div><div class="actions"><button type="button" class="btn primary" data-close="cue-card-modal">Done</button></div></section></div>
-<div class="modalback" id="video-modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title"><h2 id="video-modal-title">Add a learning video</h2><p id="video-file-label">Video selected</p><form class="form" id="video-form"><div class="field"><label for="video-title">Video title</label><input id="video-title" maxlength="90" placeholder="Give this video a name"></div><div class="field"><label for="video-episode">Episode in series</label><select id="video-episode"><option value="ep1">Ep 1 · High &amp; Low Pitch on the Piano</option><option value="ep2">Ep 2 · Loud &amp; Quiet (Dynamics)</option><option value="ep3">Ep 3 · Fast, Slow &amp; Clap-Along Rhythm</option><option value="ep4">Ep 4 · Dancing Rice — See Sound Waves!</option><option value="ep5">Ep 5 · My 2-Minute Book Show-and-Tell</option><option value="ep6">Ep 6 · Draw &amp; Explain Together</option><option value="ep7">Ep 7 · Piano Finger Warm-Up &amp; 5-Note Song</option><option value="ep8">Ep 8 · Sink or Float? Pool Science</option><option value="ep9">Ep 9 · Story Acting: Make Silly Voices!</option><option value="ep10">Ep 10 · Word Cards Guessing Game</option><option value="ep11">Ep 11 · Build a Homemade Shaker</option><option value="ep12">Ep 12 · Weather Watchers: Rain Cloud Jar</option><option value="bonus">Bonus / Free clip</option></select></div><div class="field"><label for="video-kind">This video is…</label><select id="video-kind"><option value="lesson">A video Isabella and parent made together</option><option value="practice">Isabella practicing a skill</option></select></div><div class="field"><label for="video-notes">Words or notes to remember</label><textarea id="video-notes" maxlength="300" placeholder="Words she said or something she learned"></textarea></div><div class="actions"><button type="button" class="btn light" data-close="video-modal">Cancel</button><button class="btn primary" type="submit">Save video</button></div></form></section></div>
+<div class="modalback" id="video-modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title"><h2 id="video-modal-title">Add a learning video</h2><p id="video-file-label">Video selected</p><form class="form" id="video-form"><div class="field"><label for="video-title">Video title</label><input id="video-title" maxlength="90" placeholder="Give this video a name"></div><div class="field"><label for="video-episode">Episode in series</label><select id="video-episode"><option value="ep1">Ep 1 · High &amp; Low Pitch on the Piano</option><option value="ep2">Ep 2 · Loud &amp; Quiet (Dynamics)</option><option value="ep3">Ep 3 · Fast, Slow &amp; Clap-Along Rhythm</option><option value="ep4">Ep 4 · Dancing Rice — See Sound Waves!</option><option value="ep5">Ep 5 · Piano Finger Warm-Up &amp; 5-Note Song</option><option value="ep6">Ep 6 · Sink or Float? Pool Science</option><option value="ep7">Ep 7 · Build a Homemade Shaker</option><option value="ep8">Ep 8 · Weather Watchers: Rain Cloud Jar</option><option value="ep9">Ep 9 · Time Signatures (3/4 &amp; 4/4)</option><option value="ep10">Ep 10 · Musical Rests (Silence!)</option><option value="ep11">Ep 11 · Long &amp; Short Notes (Minims &amp; Semibreves)</option><option value="ep12">Ep 12 · Tones, Semitones &amp; Octaves</option><option value="bonus">Bonus / Free clip</option></select></div><div class="field"><label for="video-kind">This video is…</label><select id="video-kind"><option value="lesson">A video Isabella and parent made together</option><option value="practice">Isabella practicing a skill</option></select></div><div class="field"><label for="video-notes">Words or notes to remember</label><textarea id="video-notes" maxlength="300" placeholder="Words she said or something she learned"></textarea></div><div class="actions"><button type="button" class="btn light" data-close="video-modal">Cancel</button><button class="btn primary" type="submit">Save video</button></div></form></section></div>
 <div class="modalback" id="lesson-modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="lesson-title-modal"><h2 id="lesson-title-modal">English: Word explorers</h2><p>About 10 minutes · Speaking, listening, and vocabulary</p><div class="goalbox"><div class="goal-emoji">✨</div><div><strong>Today’s little goal</strong><p>Connect a new word to something Isabella enjoys, then try it in a sentence.</p></div></div><ol class="lesson-steps"><li>Draw an idea for a video, picture, or game Isabella would like to make.</li><li>Introduce <em>vision</em>: an idea or picture in your mind of what you hope to create.</li><li>Explain <em>exchange</em>: give one thing and receive another. Act it out by swapping picture cards.</li><li>Invite Isabella to say: “My vision is…” or “Let’s exchange ideas.” Check together whether each word is new, practising, or known.</li></ol><div class="actions"><button class="btn light" data-close="lesson-modal">Close</button><button class="btn primary" id="complete-lesson">Mark activity complete</button></div></section></div>
 <div class="toast" id="toast" role="status"></div>
 <script>
@@ -1639,55 +1639,9 @@ const videoEpisodes = [
   },
   {
     id: "ep5",
-    cat: "books",
-    label: "Ep 5 · Book Review",
-    title: "Ep 5 · My 2-Minute Book Show-and-Tell",
-    duration: "2 min",
-    model: "Connects to Books at Home",
-    props: "1 favourite storybook from Isabella’s home shelf",
-    cue: "“Show us the cover! Who is your favourite character and what funny thing happens?”",
-    opener: "Hi! This is one of my favourite books, and here is my favourite part!",
-    script: [
-      { part: "1. Show the Cover", line: "Hi, I’m Isabella! Today I want to show you one of my favourite books." },
-      { part: "2. Who Is in the Story?", line: "My favourite character in this book is… because…" },
-      { part: "3. Favourite Page", line: "Look at this page! My favourite funny part is when…" },
-      { part: "4. Goodbye", line: "If you like funny stories, you’ll love this book! Thanks for watching, bye!" }
-    ],
-    steps: [
-      "Let Isabella pick 1 favourite book from Books at Home",
-      "Pick 1 favourite page to hold up to the camera",
-      "Film her 60-second summary and why she likes it",
-      "Log the book in Reading Plan and watch the clip"
-    ]
-  },
-  {
-    id: "ep6",
-    cat: "books",
-    label: "Ep 6 · Draw & Explain",
-    title: "Ep 6 · Draw & Explain Together",
-    duration: "3–4 min",
-    model: "Art for Kids Hub (Co-host table setup)",
-    props: "Blank paper + 2 markers, camera beside the table",
-    cue: "“Let’s draw a wavy line and a zigzag line together—what does each line remind you of?”",
-    opener: "Hi! Grab some paper and markers and draw these fun lines with us!",
-    script: [
-      { part: "1. Intro", line: "Hi everybody, I’m Isabella! Grab paper and markers and draw with us today." },
-      { part: "2. Step-by-Step Lines", line: "First let’s draw a wavy ocean line… next a spiky zigzag mountain line!" },
-      { part: "3. Show Your Drawing", line: "Here is my finished picture! This part looks like…" },
-      { part: "4. Goodbye", line: "Show us your drawing too! Thanks for drawing with us, bye!" }
-    ],
-    steps: [
-      "Set paper and markers on the table side-by-side",
-      "Draw 2 simple shapes or lines step-by-step together",
-      "Film Isabella naming and showing off her finished drawing",
-      "Hang the drawing up and watch the clip together"
-    ]
-  },
-  {
-    id: "ep7",
     cat: "music",
-    label: "Ep 7 · Piano Warm-Up",
-    title: "Ep 7 · Piano Finger Warm-Up & 5-Note Song",
+    label: "Ep 5 · Piano Warm-Up",
+    title: "Ep 5 · Piano Finger Warm-Up & 5-Note Song",
     duration: "2–3 min",
     model: "Music with Meg · Learn the Note Names! & How to Read Music!",
     props: "Piano + 5-finger C-position sticker/marker",
@@ -1707,10 +1661,10 @@ const videoEpisodes = [
     ]
   },
   {
-    id: "ep8",
+    id: "ep6",
     cat: "science",
-    label: "Ep 8 · Sink or Float",
-    title: "Ep 8 · Sink or Float? Pool Science",
+    label: "Ep 6 · Sink or Float",
+    title: "Ep 6 · Sink or Float? Pool Science",
     duration: "3 min",
     model: "SciShow Kids (Predict & Test)",
     props: "Clear bowl/tub of water + 4 small toys (spoon, cork, pebble, Lego)",
@@ -1730,56 +1684,10 @@ const videoEpisodes = [
     ]
   },
   {
-    id: "ep9",
-    cat: "books",
-    label: "Ep 9 · Story Voices",
-    title: "Ep 9 · Story Acting: Make Silly Voices!",
-    duration: "2–3 min",
-    model: "Elephant & Piggie / Charlie and Lola",
-    props: "1 dialogue-rich book (Elephant & Piggie or Oi Frog!)",
-    cue: "“You be Piggie and I’ll be Elephant—show us your happiest and grumpiest reading voices!”",
-    opener: "Hi! Today we’re reading with silly character voices!",
-    script: [
-      { part: "1. Intro", line: "Hi, I’m Isabella! Today we’re acting out a story with silly voices." },
-      { part: "2. Character Voices", line: "Listen to my happy voice… and now my grumpy monster voice!" },
-      { part: "3. Read 2 Pages", line: "(Read 2 dialogue pages together, taking turns on each character!)" },
-      { part: "4. Goodbye", line: "Which voice was the funniest? Try reading with voices tonight, bye!" }
-    ],
-    steps: [
-      "Pick a 2-page dialogue scene from Books at Home",
-      "Practice 2 fun character voices together",
-      "Film reading the 2 pages aloud with big expressions",
-      "Watch the mini-play together and pick a favourite voice"
-    ]
-  },
-  {
-    id: "ep10",
-    cat: "books",
-    label: "Ep 10 · Word Cards",
-    title: "Ep 10 · Word Cards Guessing Game",
-    duration: "2 min",
-    model: "Evening 20:00 Word Cards Routine",
-    props: "3 physical word cards from this week’s stack",
-    cue: "“Don’t show the word yet—act it out or give 2 clues so we can guess!”",
-    opener: "Hi! I’m going to act out three secret words—see if you can guess them!",
-    script: [
-      { part: "1. Intro", line: "Hi, I’m Isabella! Let’s play my word cards guessing game." },
-      { part: "2. Secret Word Clues", line: "I won’t show the card yet! Watch my action and listen to 2 clues…" },
-      { part: "3. Reveal!", line: "Did you guess it? The word is…! Let’s use it in a sentence." },
-      { part: "4. Goodbye", line: "Thanks for playing word cards with me! See you next time, bye!" }
-    ],
-    steps: [
-      "Choose 3 physical word cards Isabella knows well",
-      "Think of 1 action or 1 sentence clue for each word",
-      "Film Isabella giving clues and revealing each card to the camera",
-      "Mark today’s 20:00 word cards routine complete"
-    ]
-  },
-  {
-    id: "ep11",
+    id: "ep7",
     cat: "music",
-    label: "Ep 11 · Shaker Craft",
-    title: "Ep 11 · Build a Homemade Shaker",
+    label: "Ep 7 · Shaker Craft",
+    title: "Ep 7 · Build a Homemade Shaker",
     duration: "3–4 min",
     model: "Music with Meg · What Are Dynamics? & Rhythm",
     props: "Small plastic bottle/jar + dry rice or beans + tape",
@@ -1799,10 +1707,10 @@ const videoEpisodes = [
     ]
   },
   {
-    id: "ep12",
+    id: "ep8",
     cat: "science",
-    label: "Ep 12 · Rain Cloud Jar",
-    title: "Ep 12 · Weather Watchers: Rain Cloud Jar",
+    label: "Ep 8 · Rain Cloud Jar",
+    title: "Ep 8 · Weather Watchers: Rain Cloud Jar",
     duration: "3–4 min",
     model: "SciShow Kids / Guided Science Readers",
     props: "Clear glass of water, shaving cream ‘cloud’, blue food coloring",
@@ -1819,6 +1727,107 @@ const videoEpisodes = [
       "Drip blue food coloring onto the shaving cream cloud",
       "Film Isabella explaining what happens as the blue ‘rain’ falls",
       "Pair with a Guided Science Reader book at bedtime"
+    ]
+  },
+  {
+    id: "ep9",
+    cat: "music",
+    label: "Ep 9 · Time Signatures",
+    title: "Ep 9 · Time Signatures (3/4 & 4/4)",
+    duration: "2–3 min",
+    model: "Music with Meg · Introduction to Time Signatures",
+    props: "Piano or clapping hands + 3/4 & 4/4 flashcard",
+    cue: "“Can you count 1-2-3 for a waltz, then 1-2-3-4 like a march?”",
+    opener: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and today we’re going to be learning about time signatures!",
+    script: [
+      { part: "Chapter 1: Introduction", line: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and today we’re going to be learning about time signatures! Today we’re using rhythm words from our rhythm video, so make sure you’re ready to count beats!" },
+      { part: "Chapter 2: Understanding time signatures", line: "Musicians split music up into bars, and each bar has a certain number of beats. We know how many beats go in each bar by reading the time signature at the start of the music! Time signatures have two numbers: the top number tells us how many beats are in each bar, and the bottom number tells us what type of note is one beat." },
+      { part: "Chapter 3: 4/4 and 3/4 time", line: "In 4/4 time, the bottom 4 means crotchets and the top 4 means there are 4 crotchets in each bar (or 8 quavers!). 4/4 is also called common time. In 3/4 time, there are 3 crotchets in each bar!" },
+      { part: "Chapter 4: Body percussion exercise", line: "Let’s stand up and feel the difference with our bodies! First, 4/4 is marching time—can you march in time with the beat: 1, 2, 3, 4? Next, 3/4 is waltz (oom-pah-pah) time: on beat 1 bend your knees, and on beats 2 and 3 clap your hands!" },
+      { part: "Chapter 5: Clapping practice", line: "Now let’s clap on the beat! First in 4/4 time: 1, 2, 3, 4… and now in 3/4 time: 1, 2, 3! Great job everybody!" },
+      { part: "Chapter 6: Time signature quiz", line: "Time to put that to the test! Listen and clap along—tell me if each piece is in 4/4 time or 3/4 time! (Play 3 short clips: 4/4, 4/4, then 3/4!)" },
+      { part: "Chapter 7: Review and conclusion", line: "Let’s recap! We learned how to read time signatures (top number = beats per bar, bottom number = note type), the difference between 4/4 marching time and 3/4 waltz time, and how to spot them! Ask a grown-up what you’d like to see next week, don’t forget to subscribe, have a lovely week, and see you next time. Bye!" }
+    ],
+    steps: [
+      "Practice counting 1-2-3-4 (march) and 1-2-3 (waltz)",
+      "Film Isabelle clapping or playing a 3/4 vs. 4/4 pattern",
+      "Let the viewer guess which time signature she played",
+      "Watch the clip together"
+    ]
+  },
+  {
+    id: "ep10",
+    cat: "music",
+    label: "Ep 10 · Rests",
+    title: "Ep 10 · Musical Rests (Silence!)",
+    duration: "2–3 min",
+    model: "Music with Meg · Rhythm Level 3: Rests!",
+    props: "Clapping hands or piano + freeze-pose game",
+    cue: "“Clap-clap-SHH-clap! Can you freeze on the rest beat?”",
+    opener: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and today we’re learning more about rhythm and rests!",
+    script: [
+      { part: "Chapter 1: Introduction to rhythm & rests", line: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and today we’re learning more about rhythm! We’ve already learned semiquavers, quavers, crotchets, minims, and semibreves—plus ties and dots that add half a note’s value. But musicians don’t just play non-stop: sometimes they stop for a beat or two! How do they know when to stop?" },
+      { part: "Chapter 2: Understanding one-beat rests", line: "We write rests into music—silent symbols that tell us how long to rest! A 1-beat crotchet rest tells us to be silent for one beat. Let’s clap a bar together: clap for the crotchets, and say ‘shh’ for each rest!" },
+      { part: "Chapter 3: Quaver rests and clapping", line: "A rest for half a beat is called a quaver rest! Let’s clap a rhythm with quaver rests together—clap for the notes and whisper ‘shh’ on the rests. Great job!" },
+      { part: "Chapter 4: Other types of rests", line: "There are also semiquaver rests (a quarter of a beat), minim rests (silent for 2 beats—sitting on top of the line!), and semibreve rests (silent for the whole bar—hanging underneath the line!)." },
+      { part: "Chapter 5: Rhythm practice session", line: "Now let’s practice! Here’s the bar with a steady beat—clap for the notes and say ‘shh’ for the rests! Try 3 fun rhythms together (pause if you need time to figure them out)!" },
+      { part: "Chapter 6: Recap and conclusion", line: "Let’s recap! Musicians write silent beats as rests: semiquaver, quaver, crotchet, minim, and semibreve rests. This week, try making up your own 4/4 rhythms with notes and rests—just make sure they add up to 4 beats in each bar! Thanks for watching, don’t forget to subscribe, have a lovely week, and see you next time. Bye!" }
+    ],
+    steps: [
+      "Practice clapping 3 beats and freezing on beat 3 (SHH!)",
+      "Film Isabelle playing a short tune with 1 silent rest",
+      "Play a freeze-on-the-rest game together",
+      "Watch the clip together"
+    ]
+  },
+  {
+    id: "ep11",
+    cat: "music",
+    label: "Ep 11 · Note Lengths",
+    title: "Ep 11 · Long & Short Notes (Minims & Semibreves)",
+    duration: "2–3 min",
+    model: "Music with Meg · Rhythm Level 2: Minims & Semibreves",
+    props: "Piano + 4-count hand/arm stretch",
+    cue: "“Can you hold a 4-beat semibreve note, then play quick 1-beat notes?”",
+    opener: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and today we’re learning more about rhythm and long and short notes!",
+    script: [
+      { part: "Chapter 1: Introduction to rhythm", line: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and today we’re learning more about rhythm! We already know crotchets (1 beat) and quavers (half a beat)—now let’s meet notes that are longer than one beat and shorter than half a beat!" },
+      { part: "Chapter 2: Understanding minims", line: "First up is a minim! A minim is worth 2 beats—the same as two crotchets. Let’s clap 4 crotchets with the beat, and now 2 minims (1-2, 3-4)!" },
+      { part: "Chapter 3: The semibreve note", line: "Even longer than a minim is a semibreve, worth 4 whole beats! For every semibreve, there are 2 minims and 4 crotchets. Let’s clap crotchets, minims, and semibreves!" },
+      { part: "Chapter 4: Introducing semiquavers", line: "Going the opposite way, a semiquaver is shorter than a quaver—worth half of a quaver! That means 2 semiquavers fit in 1 quaver, and 4 semiquavers fit in every single beat!" },
+      { part: "Chapter 5: Note value pyramid", line: "Let’s build a 4/4 note-value pyramid from bottom to top: at the bottom, 16 semiquavers in a bar; next up, 8 quavers; then 4 crotchets; then 2 minims; and right at the top, 1 whole 4-beat semibreve!" },
+      { part: "Chapter 6: Ties and dotted notes", line: "Want a 3-beat note? Join a minim and a crotchet with a tie—or add a dot! A dot increases a note’s value by half: a dotted minim = 2 + 1 = 3 beats, and a dotted crotchet = 1 + ½ = 1½ beats!" },
+      { part: "Chapter 7: Lesson recap and conclusion", line: "Let’s recap! From shortest to longest we learned semiquavers, quavers, crotchets, minims, and semibreves—plus ties and dotted notes! Great job today everybody! Don’t forget to like and subscribe, have a lovely week, and I’ll see you next time. Bye!" }
+    ],
+    steps: [
+      "Hold one piano key for 4 slow counts, then 2 counts",
+      "Compare with 1-beat claps",
+      "Film Isabelle showing a 4-beat note vs. 1-beat notes",
+      "Watch the clip together"
+    ]
+  },
+  {
+    id: "ep12",
+    cat: "music",
+    label: "Ep 12 · Intervals",
+    title: "Ep 12 · Tones, Semitones & Octaves",
+    duration: "2–3 min",
+    model: "Music with Meg · Basic Intervals",
+    props: "Piano keyboard (white + black keys)",
+    cue: "“Can you show a baby-step semitone, a big-step tone, and a giant octave jump?”",
+    opener: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and today we’re learning about intervals!",
+    script: [
+      { part: "Chapter 1: Introduction to intervals", line: "Hi everybody, and welcome to Music with Isabelle! I’m Isabelle, and today we’re learning about intervals—the distance between two notes! Intervals help you sing and play in tune and read music. Remember an octave (8 notes)? Think ‘Somewhere Over the Rainbow’—octave, over the rainbow!" },
+      { part: "Chapter 2: Understanding tones", line: "Now let’s learn tones and semitones! A tone is an interval of one whole step—like stepping up a staircase (la, la, la!) or singing ‘Happy Birthday’—‘sing a tone!’" },
+      { part: "Chapter 3: Understanding semitones", line: "A semitone is half a note—right in between your starting note and a tone! Going down flattens the note, going up sharpens it. Famous semitones sound like Jaws or Baby Shark—‘semi, semi, semitone!’" },
+      { part: "Chapter 4: Interval recognition game", line: "Let’s play an interval guessing game! Can you hear an octave, a tone, or a semitone? 1) Pink Panther = semitones! 2) Mamma Mia = tones going down! 3) Für Elise = semitones! 4) Singing in the Rain = an octave jump! 5) Frère Jacques = tones going up!" },
+      { part: "Chapter 5: Recap and conclusion", line: "Let’s recap! Intervals are the distance between two notes: an octave (over the rainbow), a tone (sing a tone), and a semitone (Jaws / Baby Shark)! Listen for them in songs this week! Thanks for watching, don’t forget to like and subscribe, have a lovely week, and see you next time. Bye!" }
+    ],
+    steps: [
+      "Find C and the next C up on the piano",
+      "Show a tiny semitone step vs. a giant octave jump",
+      "Film Isabelle demonstrating semitone, tone, and octave",
+      "Watch the clip together"
     ]
   }
 ];
@@ -1837,8 +1846,8 @@ const referenceVideos = [
   {
     title: "What Are Dynamics? | The Louds and Quiets of Music",
     channel: "Music with Meg",
-    forEp: "Best for Ep 2 & Ep 11",
-    epIds: ["ep2", "ep11"],
+    forEp: "Best for Ep 2 & Ep 7",
+    epIds: ["ep2", "ep7"],
     tag: "Music",
     tagClass: "blue",
     tip: "Uses Happy Birthday to demonstrate forte (loud) and piano (quiet) in a playful way.",
@@ -1857,8 +1866,8 @@ const referenceVideos = [
   {
     title: "Learning Rhythm: Crotchets and Quavers! | Kids Music Lessons",
     channel: "Music with Meg",
-    forEp: "Best for Ep 3 & Ep 11",
-    epIds: ["ep3", "ep11"],
+    forEp: "Best for Ep 3 & Ep 7",
+    epIds: ["ep3", "ep7"],
     tag: "Rhythm",
     tagClass: "blue",
     tip: "Introduces steady beats and simple clapping rhythms for beginners.",
@@ -1867,8 +1876,8 @@ const referenceVideos = [
   {
     title: "Learn the Note Names! | Kids Music Lessons",
     channel: "Music with Meg",
-    forEp: "Best for Ep 7",
-    epIds: ["ep7"],
+    forEp: "Best for Ep 5",
+    epIds: ["ep5"],
     tag: "Notes",
     tagClass: "blue",
     tip: "Covers the musical alphabet (A–B–C–D–E–F–G) to pair with 5-note piano warm-ups.",
@@ -1877,8 +1886,8 @@ const referenceVideos = [
   {
     title: "How to Read Music! | Kids Music Lessons",
     channel: "Music with Meg",
-    forEp: "Best for Ep 7",
-    epIds: ["ep7"],
+    forEp: "Best for Ep 5",
+    epIds: ["ep5"],
     tag: "Reading Music",
     tagClass: "blue",
     tip: "Shows how notes sit on the stave after learning the note names.",
@@ -1917,8 +1926,8 @@ const referenceVideos = [
   {
     title: "How to Play Chocolate (5-Finger C Position)",
     channel: "Hoffman Academy",
-    forEp: "Best for Ep 7",
-    epIds: ["ep7"],
+    forEp: "Best for Ep 5",
+    epIds: ["ep5"],
     tag: "Piano",
     tagClass: "blue",
     tip: "Introduces 5-finger C-position warm-up and solfège notes (do-re-mi-fa-so).",
@@ -1927,8 +1936,8 @@ const referenceVideos = [
   {
     title: "What is Sound? | Physics for Kids",
     channel: "SciShow Kids",
-    forEp: "Best for Ep 4 & Ep 12",
-    epIds: ["ep4", "ep12"],
+    forEp: "Best for Ep 4 & Ep 8",
+    epIds: ["ep4", "ep8"],
     tag: "Science",
     tagClass: "green",
     tip: "Model for asking one curious question and answering it in 3 short visual steps.",
@@ -1937,22 +1946,52 @@ const referenceVideos = [
   {
     title: "Sink or Float?",
     channel: "SciShow Kids",
-    forEp: "Best for Ep 8",
-    epIds: ["ep8"],
+    forEp: "Best for Ep 6",
+    epIds: ["ep6"],
     tag: "Science",
     tagClass: "green",
-    tip: "Predict-and-test water science experiment ideal for Ep 8.",
+    tip: "Predict-and-test water science experiment ideal for Ep 6.",
     url: "https://www.youtube.com/watch?v=eQuW8G2QV_Q"
   },
   {
-    title: "Easy Step-by-Step Drawing for Kids",
-    channel: "Art for Kids Hub",
-    forEp: "Best for Ep 6",
-    epIds: ["ep6", "ep5", "ep9", "ep10"],
-    tag: "Co-host",
-    tagClass: "peach",
-    tip: "Best camera angle & side-by-side parent + child co-host rhythm.",
-    url: "https://www.youtube.com/watch?v=1gTJQOChf94"
+    title: "Introduction to Time Signatures: 3/4 and 4/4 time!",
+    channel: "Music with Meg",
+    forEp: "Best for Ep 9",
+    epIds: ["ep9"],
+    tag: "Time Signatures",
+    tagClass: "blue",
+    tip: "Explains counting 3 beats vs. 4 beats per bar with fun musical examples.",
+    url: "https://www.youtube.com/watch?v=MhERS3T5arg"
+  },
+  {
+    title: "Rhythm Level 3: Rests! | Kids Music Lessons",
+    channel: "Music with Meg",
+    forEp: "Best for Ep 10",
+    epIds: ["ep10"],
+    tag: "Rests",
+    tagClass: "blue",
+    tip: "Shows how silent beats (rests) work in rhythm patterns.",
+    url: "https://www.youtube.com/watch?v=oZoUzrjayJI"
+  },
+  {
+    title: "Rhythm Level 2: Minims, Semi-breves & Semi-quavers!",
+    channel: "Music with Meg",
+    forEp: "Best for Ep 11",
+    epIds: ["ep11"],
+    tag: "Note Lengths",
+    tagClass: "blue",
+    tip: "Teaches long 4-beat & 2-beat notes vs. short fast notes.",
+    url: "https://www.youtube.com/watch?v=-v9FQkdfWbM"
+  },
+  {
+    title: "Basic Intervals: Tones, Semi-tones and Octaves!",
+    channel: "Music with Meg",
+    forEp: "Best for Ep 12",
+    epIds: ["ep12"],
+    tag: "Intervals",
+    tagClass: "blue",
+    tip: "Shows baby-step semitones, whole tones, and octave jumps on the keyboard.",
+    url: "https://www.youtube.com/watch?v=erTX-IYfPnU"
   }
 ];
 
@@ -2175,14 +2214,13 @@ function renderVideoPlanner() {
     const counts = {
       all: allEps.length,
       music: allEps.filter(e => e.cat === "music").length,
-      science: allEps.filter(e => e.cat === "science").length,
-      books: allEps.filter(e => e.cat === "books").length
+      science: allEps.filter(e => e.cat === "science").length
     };
+    if (videoPlanState.filterCat === "books") videoPlanState.filterCat = "all";
     const cats = [
       ["all", `All (${counts.all})`],
       ["music", `🎵 Music (${counts.music})`],
-      ["science", `🔬 Science (${counts.science})`],
-      ["books", `📚 Books & Art (${counts.books})`]
+      ["science", `🔬 Science (${counts.science})`]
     ];
     filterEl.innerHTML = cats.map(([k, lbl]) =>
       `<button type="button" class="video-filter-btn ${videoPlanState.filterCat === k ? "active" : ""}" onclick="setVideoCategoryFilter('${k}')">${lbl}</button>`
