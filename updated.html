@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f7fc">
 <title>SparkKids Studio</title>
 <style>
-:root{--ink:#282843;--muted:#77788f;--line:#e9e8f0;--paper:#fff;--bg:#f7f7fb;--purple:#7162dd;--mint:#e5f6ed;--green:#31956c;--peach:#fff0e4;--orange:#cf8340;--blue:#eaf3ff;--sky:#477bb9;--pink:#fff0f4;--shadow:0 12px 34px #39305b0b;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}*{box-sizing:border-box}body{margin:0;background:var(--bg);min-height:100vh;font-size:15px}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b9b0ff;outline-offset:2px}.shell{min-height:100vh;display:grid;grid-template-columns:236px minmax(0,1fr);max-width:1600px;margin:auto}.side{background:white;border-right:1px solid var(--line);padding:25px 16px;display:flex;flex-direction:column;gap:23px}.brand{display:flex;align-items:center;gap:10px;padding:0 8px;font-size:19px;font-weight:850;letter-spacing:-.6px}.brand-icon{width:36px;height:36px;border-radius:13px;display:grid;place-items:center;background:#7669e5;color:white;font-size:20px}.side-kicker{font-size:13px;letter-spacing:1px;text-transform:uppercase;font-weight:800;color:#9b9bae;padding:6px 11px 2px;margin-top:6px}.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;color:#77788f;text-align:left;padding:11px;border-radius:12px;display:flex;gap:11px;align-items:center;font-weight:700;font-size:14px}.nav button:hover,.nav button.active{background:#f0eeff;color:#574bc7}.nav-icon{width:22px;min-width:22px;height:20px;display:grid;place-items:center;color:#77788f}.nav-icon svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.journey-nav-subject .nav-icon{color:inherit}.main{padding:25px clamp(17px,3vw,46px) 55px;width:100%;max-width:1390px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:23px}.crumb{font-size:13px;color:var(--muted)}.crumb b{color:var(--ink)}.avatar{width:42px;height:42px;border-radius:15px;background:#ffe8de;display:grid;place-items:center;font-size:22px}.welcome{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:23px}.eyebrow{font-size:14px;color:var(--purple);font-weight:850;letter-spacing:.8px;text-transform:uppercase}.welcome h1{font-size:clamp(27px,3vw,36px);letter-spacing:-1.3px;line-height:1.15;margin:7px 0}.welcome p{color:var(--muted);margin:0;line-height:1.5}.welcome-action{display:flex;gap:9px}.activity-schedule-head{margin-bottom:15px}.activity-schedule-head h2{font-size:24px;margin:5px 0}.activity-schedule-card{max-width:none}.activity-schedule-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.activity-schedule-group{padding:16px;border:1px solid var(--line);border-radius:15px;background:#fafaff}.activity-group-heading{display:flex;align-items:center;gap:10px;padding-bottom:13px;border-bottom:1px solid var(--line);margin-bottom:3px}.activity-group-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#f0edff;font-size:22px}.activity-group-heading strong,.activity-group-heading small{display:block}.activity-group-heading strong{font-size:15px}.activity-group-heading small{color:var(--muted);font-size:14px;margin-top:3px}.activity-schedule-row{padding:12px 2px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent}.activity-schedule-row:last-child{border-bottom:0;padding-bottom:2px}.activity-schedule-row .activity-schedule-icon{display:none}.activity-schedule-row{grid-template-columns:minmax(0,1fr) auto;gap:8px}.activity-schedule-row strong{font-size:13px}.activity-schedule-row small{font-size:13px}.activity-schedule-time{font-size:14px}.activity-schedule-row{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;padding:15px;border:1px solid var(--line);border-radius:13px;background:#fafaff}.activity-schedule-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#f0edff;font-size:22px}.activity-schedule-row strong,.activity-schedule-row small{display:block}.activity-schedule-row small{color:var(--muted);margin-top:4px;font-size:14px}.activity-schedule-time{font-weight:750;color:var(--purple);white-space:nowrap}.shell:not([data-active-view="world"]) #world-add-task{display:none}.shell[data-active-view="world"] #add-task-open{display:none}.btn{border:0;border-radius:12px;padding:11px 15px;font-weight:760}.btn.primary{background:var(--purple);color:white;box-shadow:0 7px 16px #7064ed2a}.btn.primary:hover{background:#5e52ce}.btn.light{background:white;color:#5549cd;border:1px solid var(--line)}.btn.small{padding:9px 12px;font-size:14px}.columns{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(270px,.85fr);gap:17px;align-items:start}.stack{display:grid;gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}.cardhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}.cardhead h2{margin:0;font-size:17px;letter-spacing:-.35px}.sub{color:var(--muted);font-size:13px;margin-top:5px}.text{color:var(--muted);font-size:13px;line-height:1.55}.label{display:inline-flex;border-radius:30px;padding:5px 9px;font-weight:750;font-size:13px;white-space:nowrap;background:#f0eeff;color:#5d52cf}.label.green{background:var(--mint);color:#34865e}.label.peach{background:var(--peach);color:#b96a43}.label.blue{background:var(--blue);color:#527db3}.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:15px}.stat{border:1px solid var(--line);border-radius:14px;padding:13px;background:#fff}.stat strong{display:block;font-size:22px;letter-spacing:-.6px}.stat span{font-size:14px;color:var(--muted)}.stat.purple strong{color:var(--purple)}.stat.green strong{color:var(--green)}.stat.orange strong{color:var(--orange)}.stat.blue strong{color:var(--sky)}.weekplan{display:grid;gap:9px}.dayrow{border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;grid-template-columns:43px minmax(0,1fr);gap:11px;align-items:start}.activitylist{display:grid;gap:7px;margin-top:9px}.activity{display:grid;grid-template-columns:22px minmax(0,1fr) auto;align-items:center;gap:8px;padding:9px;background:#fafaff;border-radius:10px}.activity-check,.taskcheck{accent-color:var(--purple);width:17px;height:17px}.activity-title{font-size:13px;font-weight:750}.activity-detail{font-size:14px;color:var(--muted);line-height:1.4;margin-top:3px}.subject{font-size:13px;font-weight:800;border-radius:20px;padding:5px 8px;white-space:nowrap}.subject.english{background:#eeecff;color:#6458d5}.subject.math{background:#fff0e5;color:#b66d3b}.subject.video{background:#e7f7ef;color:#35845f}.subject.art{background:#fff1d9;color:#9a6b20}.subject.music{background:#e8f3ff;color:#4c76aa}.subject.swimming{background:#e5f6ff;color:#287ca0}.subject.reading{background:#fff0f4;color:#ac5f7f}.daybox{background:#f5f4ff;color:#6358d8;border-radius:11px;text-align:center;padding:7px 3px;font-size:12px;font-weight:800;line-height:1.25;text-transform:uppercase}.daybox b{display:block;font-size:16px}.daymain strong{font-size:14px}.daywords{display:flex;gap:5px;flex-wrap:wrap}.wordtag{background:#f4f4fa;color:#676984;border-radius:20px;padding:5px 9px;font-size:14px;font-weight:700}.lesson-progress{height:8px;background:#eeeeF5;border-radius:9px;overflow:hidden;margin-top:12px}.lesson-progress span{height:100%;display:block;background:linear-gradient(90deg,#7064ed,#a19aff);border-radius:9px;transition:width .2s}.goalbox{border-radius:16px;background:linear-gradient(120deg,#f0eeff,#f8f7ff);padding:15px;display:flex;gap:11px;align-items:center}.goal-emoji{font-size:26px}.goalbox strong{font-size:14px}.goalbox p{font-size:14px;color:var(--muted);margin:4px 0 0;line-height:1.4}.goal-num{margin-left:auto;color:#6155d4;font-weight:850;font-size:13px;white-space:nowrap}.wordgroups{display:grid;gap:17px}.wordgroup h3{font-size:14px;margin:0 0 9px;display:flex;justify-content:space-between}.wordgroup h3 span{font-size:14px;color:var(--muted);font-weight:600}.wordlist{display:grid;gap:8px}.wordrow{border:1px solid var(--line);border-radius:12px;padding:10px 11px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px;align-items:center}.wordrow strong{font-size:14px}.wordrow p{font-size:14px;color:var(--muted);margin:3px 0 0}.wordactions{display:flex;gap:5px}.iconbtn{border:1px solid var(--line);background:white;color:#6258ca;border-radius:9px;padding:7px 9px;font-size:14px;font-weight:750}.iconbtn:hover{background:#f0eeff}.lesson-card{background:#fffaf0;border-color:#f4eedf}.lesson-card.math-card{background:#f1f7ff;border-color:#e0ebfa}.lesson-badge{font-size:28px}.lesson-title{font-weight:800;font-size:16px;margin:0}.lesson-desc{font-size:13px;color:var(--muted);line-height:1.5;margin:7px 0 11px}.lesson-steps{padding-left:18px;color:#565773;font-size:13px;line-height:1.8;margin:0 0 13px}.video-drop{border:1.5px dashed #c9c5f0;border-radius:15px;background:#faf9ff;text-align:center;padding:20px 14px}.video-drop .video-icon{font-size:28px}.video-drop strong{display:block;font-size:14px;margin:5px}.video-drop p{font-size:14px;color:var(--muted);margin:0 0 11px;line-height:1.45}.video-list{display:grid;gap:11px;margin-top:13px}.video-item{border:1px solid var(--line);border-radius:13px;padding:10px;display:grid;grid-template-columns:104px minmax(0,1fr);gap:11px;align-items:center}.video-item video{width:104px;height:72px;object-fit:cover;border-radius:9px;background:#222}.video-item strong{font-size:13px;display:block;overflow-wrap:anywhere}.video-item small{display:block;color:var(--muted);font-size:14px;margin-top:4px}.video-item .iconbtn{margin-top:7px}.privacy-note{font-size:14px;color:#888aa0;line-height:1.45;margin-top:12px}.view{display:none}.view.current{display:block}.week-agenda{display:grid;gap:10px}.agenda-row{display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px;padding:12px;border-bottom:1px solid var(--line)}.agenda-date{font-size:13px;font-weight:800;color:#5549cd}.agenda-row strong{font-size:14px}.agenda-row p{font-size:14px;color:var(--muted);margin:4px 0 0}.calendar-toolbar{display:flex;justify-content:space-between;align-items:center;gap:9px;margin-bottom:13px}.calendar-grid{display:grid;grid-template-columns:54px repeat(7,minmax(72px,1fr));border:1px solid var(--line);border-radius:13px;overflow:auto;min-width:690px}.cal-head,.cal-time,.cal-cell{padding:10px 7px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:73px}.cal-head{min-height:45px;background:#fbfaff;font-size:14px;text-align:center;font-weight:800}.cal-head small{display:block;color:var(--muted);font-weight:500;margin-top:3px}.cal-time{font-size:14px;color:var(--muted);min-height:72px}.cal-cell{min-height:72px;display:grid;gap:5px;align-content:start}.cal-event{font-size:13px;font-weight:700;padding:7px 6px;border-radius:9px;background:#efedff;color:#5c51c5;line-height:1.35}.cal-event.math{background:#fff0e4;color:#aa653a}.cal-event.video{background:#e4f6ed;color:#327954}.cal-event.art{background:#fff2d9;color:#98691c}.cal-event.music{background:#eaf3ff;color:#4775a5}.task-row{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:13px;background:white}.task-row.done .task-title{text-decoration:line-through;color:#9899a8}.task-title{font-size:14px;font-weight:750}.task-meta{font-size:14px;color:var(--muted);margin-top:4px}.task-list{display:grid;gap:9px}.repeat-pill{font-size:13px;background:#eef8f1;color:#39805f;border-radius:20px;padding:5px 8px;white-space:nowrap}.course-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.course{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:white}.course-banner{padding:19px 18px;background:linear-gradient(130deg,#edeaff,#f9f8ff);font-size:31px}.course.math .course-banner{background:linear-gradient(130deg,#fff0df,#fffaf4)}.course-body{padding:15px}.course-body h3{font-size:16px;margin:0}.course-body p{font-size:13px;color:var(--muted);line-height:1.45;min-height:40px}.module{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid #f0eff5;font-size:14px}.module input{accent-color:var(--green)}.module span:last-child{margin-left:auto;color:var(--muted)}.mastery{height:8px;background:#efeff5;border-radius:10px;overflow:hidden;margin:8px 0}.mastery span{height:100%;display:block;background:#4ba57b}.progress-bars{height:200px;display:flex;align-items:end;justify-content:space-around;gap:12px;border-bottom:1px solid var(--line);padding:10px 10px 0;background:repeating-linear-gradient(to bottom,transparent 0,transparent 48px,#f0eff5 49px)}.progress-bar{width:11%;min-width:28px;border-radius:10px 10px 0 0;background:linear-gradient(180deg,#a99df8,#7162dd);position:relative}.progress-bar.green{background:linear-gradient(180deg,#a8dfbd,#429873)}.progress-bar.orange{background:linear-gradient(180deg,#ffd19f,#e59b53)}.progress-bar small{position:absolute;bottom:-23px;left:50%;transform:translateX(-50%);color:var(--muted);font-size:13px}.donut{width:122px;height:122px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#7162dd 0 68%,#eeeefa 68%)}.donut:before{content:"";position:absolute;width:88px;height:88px;border-radius:50%;background:white}.donut strong{position:relative;font-size:22px}.modalback{position:fixed;inset:0;background:#1d1b3e66;display:none;place-items:center;padding:16px;z-index:5}.modalback.open{display:grid}.modal{width:min(100%,480px);max-height:90vh;overflow:auto;background:#fff;border-radius:19px;padding:22px;box-shadow:0 25px 75px #1c1b4433}.modal h2{font-size:20px;margin:0 0 5px}.modal>p{font-size:13px;color:var(--muted);margin:0 0 16px}.form{display:grid;gap:12px}.field{display:grid;gap:6px}.field label{font-size:13px;font-weight:750;color:#62647f}.field input,.field select,.field textarea{width:100%;border:1px solid #e4e5ef;border-radius:10px;padding:10px 11px;background:white;color:var(--ink)}.field textarea{min-height:74px;resize:vertical}.formrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions{display:flex;justify-content:flex-end;gap:8px;margin-top:4px}.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,15px);opacity:0;pointer-events:none;z-index:9;background:#252541;color:white;border-radius:12px;padding:12px 16px;font-size:13px;transition:.2s}.toast.show{transform:translate(-50%,0);opacity:1}.empty{padding:14px;text-align:center;color:var(--muted);font-size:13px}.hidden{display:none!important}
+:root{--ink:#282843;--muted:#77788f;--line:#e9e8f0;--paper:#fff;--bg:#f7f7fb;--purple:#7162dd;--mint:#e5f6ed;--green:#31956c;--peach:#fff0e4;--orange:#cf8340;--blue:#eaf3ff;--sky:#477bb9;--pink:#fff0f4;--shadow:0 12px 34px #39305b0b;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}*{box-sizing:border-box}body{margin:0;background:var(--bg);min-height:100vh;font-size:15px}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b9b0ff;outline-offset:2px}.shell{min-height:100vh;display:grid;grid-template-columns:236px minmax(0,1fr);max-width:1600px;margin:auto}.side{background:white;border-right:1px solid var(--line);padding:25px 16px;display:flex;flex-direction:column;gap:23px}.brand{display:flex;align-items:center;gap:10px;padding:0 8px;font-size:19px;font-weight:850;letter-spacing:-.6px}.brand-icon{width:36px;height:36px;border-radius:13px;display:grid;place-items:center;background:#7669e5;color:white;font-size:20px}.side-kicker{font-size:13px;letter-spacing:1px;text-transform:uppercase;font-weight:800;color:#9b9bae;padding:6px 11px 2px;margin-top:6px}.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;color:#77788f;text-align:left;padding:11px;border-radius:12px;display:flex;gap:11px;align-items:center;font-weight:700;font-size:14px}.nav button:hover,.nav button.active{background:#f0eeff;color:#574bc7}.nav-icon{width:22px;min-width:22px;height:20px;display:grid;place-items:center;color:#77788f}.nav-icon svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.journey-nav-subject .nav-icon{color:inherit}.main{padding:25px clamp(17px,3vw,46px) 55px;width:100%;max-width:1390px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:23px}.crumb{font-size:13px;color:var(--muted)}.crumb b{color:var(--ink)}.avatar{width:42px;height:42px;border-radius:15px;background:#ffe8de;display:grid;place-items:center;font-size:22px}.welcome{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:23px}.eyebrow{font-size:14px;color:var(--purple);font-weight:850;letter-spacing:.8px;text-transform:uppercase}.welcome h1{font-size:clamp(27px,3vw,36px);letter-spacing:-1.3px;line-height:1.15;margin:7px 0}.welcome p{color:var(--muted);margin:0;line-height:1.5}.welcome-action{display:flex;gap:9px}.activity-schedule-head{margin-bottom:15px}.activity-schedule-head h2{font-size:24px;margin:5px 0}.activity-schedule-card{max-width:none}.activity-schedule-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.activity-schedule-group{padding:16px;border:1px solid var(--line);border-radius:15px;background:#fafaff}.activity-group-heading{display:flex;align-items:center;gap:10px;padding-bottom:13px;border-bottom:1px solid var(--line);margin-bottom:3px}.activity-group-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#f0edff;font-size:22px}.activity-group-heading strong,.activity-group-heading small{display:block}.activity-group-heading strong{font-size:15px}.activity-group-heading small{color:var(--muted);font-size:14px;margin-top:3px}.activity-schedule-row{padding:12px 2px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent}.activity-schedule-row:last-child{border-bottom:0;padding-bottom:2px}.activity-schedule-row .activity-schedule-icon{display:none}.activity-schedule-row{grid-template-columns:minmax(0,1fr) auto;gap:8px}.activity-schedule-row strong{font-size:13px}.activity-schedule-row small{font-size:13px}.activity-schedule-time{font-size:14px}.activity-schedule-row{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;padding:15px;border:1px solid var(--line);border-radius:13px;background:#fafaff}.activity-schedule-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#f0edff;font-size:22px}.activity-schedule-row strong,.activity-schedule-row small{display:block}.activity-schedule-row small{color:var(--muted);margin-top:4px;font-size:14px}.activity-schedule-time{font-weight:750;color:var(--purple);white-space:nowrap}.shell:not([data-active-view="world"]) #world-add-task{display:none}.shell[data-active-view="world"] #add-task-open,.shell[data-active-view="activity-schedule"] #add-task-open,.shell[data-active-view="tasks"] #add-task-open,.shell[data-active-view="calendar"] #add-task-open{display:none}.shell:not([data-active-view="activity-schedule"]) #act-header-new{display:none}.btn{border:0;border-radius:12px;padding:11px 15px;font-weight:760}.btn.primary{background:var(--purple);color:white;box-shadow:0 7px 16px #7064ed2a}.btn.primary:hover{background:#5e52ce}.btn.light{background:white;color:#5549cd;border:1px solid var(--line)}.btn.small{padding:9px 12px;font-size:14px}.columns{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(270px,.85fr);gap:17px;align-items:start}.stack{display:grid;gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}.cardhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}.cardhead h2{margin:0;font-size:17px;letter-spacing:-.35px}.sub{color:var(--muted);font-size:13px;margin-top:5px}.text{color:var(--muted);font-size:13px;line-height:1.55}.label{display:inline-flex;border-radius:30px;padding:5px 9px;font-weight:750;font-size:13px;white-space:nowrap;background:#f0eeff;color:#5d52cf}.label.green{background:var(--mint);color:#34865e}.label.peach{background:var(--peach);color:#b96a43}.label.blue{background:var(--blue);color:#527db3}.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:15px}.stat{border:1px solid var(--line);border-radius:14px;padding:13px;background:#fff}.stat strong{display:block;font-size:22px;letter-spacing:-.6px}.stat span{font-size:14px;color:var(--muted)}.stat.purple strong{color:var(--purple)}.stat.green strong{color:var(--green)}.stat.orange strong{color:var(--orange)}.stat.blue strong{color:var(--sky)}.weekplan{display:grid;gap:9px}.dayrow{border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;grid-template-columns:43px minmax(0,1fr);gap:11px;align-items:start}.activitylist{display:grid;gap:7px;margin-top:9px}.activity{display:grid;grid-template-columns:22px minmax(0,1fr) auto;align-items:center;gap:8px;padding:9px;background:#fafaff;border-radius:10px}.activity-check,.taskcheck{accent-color:var(--purple);width:17px;height:17px}.activity-title{font-size:13px;font-weight:750}.activity-detail{font-size:14px;color:var(--muted);line-height:1.4;margin-top:3px}.subject{font-size:13px;font-weight:800;border-radius:20px;padding:5px 8px;white-space:nowrap}.subject.english{background:#eeecff;color:#6458d5}.subject.math{background:#fff0e5;color:#b66d3b}.subject.video{background:#e7f7ef;color:#35845f}.subject.art{background:#fff1d9;color:#9a6b20}.subject.music{background:#e8f3ff;color:#4c76aa}.subject.swimming{background:#e5f6ff;color:#287ca0}.subject.reading{background:#fff0f4;color:#ac5f7f}.daybox{background:#f5f4ff;color:#6358d8;border-radius:11px;text-align:center;padding:7px 3px;font-size:12px;font-weight:800;line-height:1.25;text-transform:uppercase}.daybox b{display:block;font-size:16px}.daymain strong{font-size:14px}.daywords{display:flex;gap:5px;flex-wrap:wrap}.wordtag{background:#f4f4fa;color:#676984;border-radius:20px;padding:5px 9px;font-size:14px;font-weight:700}.lesson-progress{height:8px;background:#eeeeF5;border-radius:9px;overflow:hidden;margin-top:12px}.lesson-progress span{height:100%;display:block;background:linear-gradient(90deg,#7064ed,#a19aff);border-radius:9px;transition:width .2s}.goalbox{border-radius:16px;background:linear-gradient(120deg,#f0eeff,#f8f7ff);padding:15px;display:flex;gap:11px;align-items:center}.goal-emoji{font-size:26px}.goalbox strong{font-size:14px}.goalbox p{font-size:14px;color:var(--muted);margin:4px 0 0;line-height:1.4}.goal-num{margin-left:auto;color:#6155d4;font-weight:850;font-size:13px;white-space:nowrap}.wordgroups{display:grid;gap:17px}.wordgroup h3{font-size:14px;margin:0 0 9px;display:flex;justify-content:space-between}.wordgroup h3 span{font-size:14px;color:var(--muted);font-weight:600}.wordlist{display:grid;gap:8px}.wordrow{border:1px solid var(--line);border-radius:12px;padding:10px 11px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px;align-items:center}.wordrow strong{font-size:14px}.wordrow p{font-size:14px;color:var(--muted);margin:3px 0 0}.wordactions{display:flex;gap:5px}.iconbtn{border:1px solid var(--line);background:white;color:#6258ca;border-radius:9px;padding:7px 9px;font-size:14px;font-weight:750}.iconbtn:hover{background:#f0eeff}.lesson-card{background:#fffaf0;border-color:#f4eedf}.lesson-card.math-card{background:#f1f7ff;border-color:#e0ebfa}.lesson-badge{font-size:28px}.lesson-title{font-weight:800;font-size:16px;margin:0}.lesson-desc{font-size:13px;color:var(--muted);line-height:1.5;margin:7px 0 11px}.lesson-steps{padding-left:18px;color:#565773;font-size:13px;line-height:1.8;margin:0 0 13px}.video-drop{border:1.5px dashed #c9c5f0;border-radius:15px;background:#faf9ff;text-align:center;padding:20px 14px}.video-drop .video-icon{font-size:28px}.video-drop strong{display:block;font-size:14px;margin:5px}.video-drop p{font-size:14px;color:var(--muted);margin:0 0 11px;line-height:1.45}.video-list{display:grid;gap:11px;margin-top:13px}.video-item{border:1px solid var(--line);border-radius:13px;padding:10px;display:grid;grid-template-columns:104px minmax(0,1fr);gap:11px;align-items:center}.video-item video{width:104px;height:72px;object-fit:cover;border-radius:9px;background:#222}.video-item strong{font-size:13px;display:block;overflow-wrap:anywhere}.video-item small{display:block;color:var(--muted);font-size:14px;margin-top:4px}.video-item .iconbtn{margin-top:7px}.privacy-note{font-size:14px;color:#888aa0;line-height:1.45;margin-top:12px}.view{display:none}.view.current{display:block}.week-agenda{display:grid;gap:10px}.agenda-row{display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px;padding:12px;border-bottom:1px solid var(--line)}.agenda-date{font-size:13px;font-weight:800;color:#5549cd}.agenda-row strong{font-size:14px}.agenda-row p{font-size:14px;color:var(--muted);margin:4px 0 0}.calendar-toolbar{display:flex;justify-content:space-between;align-items:center;gap:9px;margin-bottom:13px}.calendar-grid{display:grid;grid-template-columns:54px repeat(7,minmax(72px,1fr));border:1px solid var(--line);border-radius:13px;overflow:auto;min-width:690px}.cal-head,.cal-time,.cal-cell{padding:10px 7px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:73px}.cal-head{min-height:45px;background:#fbfaff;font-size:14px;text-align:center;font-weight:800}.cal-head small{display:block;color:var(--muted);font-weight:500;margin-top:3px}.cal-time{font-size:14px;color:var(--muted);min-height:72px}.cal-cell{min-height:72px;display:grid;gap:5px;align-content:start}.cal-event{font-size:13px;font-weight:700;padding:7px 6px;border-radius:9px;background:#efedff;color:#5c51c5;line-height:1.35}.cal-event.math{background:#fff0e4;color:#aa653a}.cal-event.video{background:#e4f6ed;color:#327954}.cal-event.art{background:#fff2d9;color:#98691c}.cal-event.music{background:#eaf3ff;color:#4775a5}.task-row{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:13px;background:white}.task-row.done .task-title{text-decoration:line-through;color:#9899a8}.task-title{font-size:14px;font-weight:750}.task-meta{font-size:14px;color:var(--muted);margin-top:4px}.task-list{display:grid;gap:9px}.repeat-pill{font-size:13px;background:#eef8f1;color:#39805f;border-radius:20px;padding:5px 8px;white-space:nowrap}.course-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.course{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:white}.course-banner{padding:19px 18px;background:linear-gradient(130deg,#edeaff,#f9f8ff);font-size:31px}.course.math .course-banner{background:linear-gradient(130deg,#fff0df,#fffaf4)}.course-body{padding:15px}.course-body h3{font-size:16px;margin:0}.course-body p{font-size:13px;color:var(--muted);line-height:1.45;min-height:40px}.module{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid #f0eff5;font-size:14px}.module input{accent-color:var(--green)}.module span:last-child{margin-left:auto;color:var(--muted)}.mastery{height:8px;background:#efeff5;border-radius:10px;overflow:hidden;margin:8px 0}.mastery span{height:100%;display:block;background:#4ba57b}.progress-bars{height:200px;display:flex;align-items:end;justify-content:space-around;gap:12px;border-bottom:1px solid var(--line);padding:10px 10px 0;background:repeating-linear-gradient(to bottom,transparent 0,transparent 48px,#f0eff5 49px)}.progress-bar{width:11%;min-width:28px;border-radius:10px 10px 0 0;background:linear-gradient(180deg,#a99df8,#7162dd);position:relative}.progress-bar.green{background:linear-gradient(180deg,#a8dfbd,#429873)}.progress-bar.orange{background:linear-gradient(180deg,#ffd19f,#e59b53)}.progress-bar small{position:absolute;bottom:-23px;left:50%;transform:translateX(-50%);color:var(--muted);font-size:13px}.donut{width:122px;height:122px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#7162dd 0 68%,#eeeefa 68%)}.donut:before{content:"";position:absolute;width:88px;height:88px;border-radius:50%;background:white}.donut strong{position:relative;font-size:22px}.modalback{position:fixed;inset:0;background:#1d1b3e66;display:none;place-items:center;padding:16px;z-index:5}.modalback.open{display:grid}.modal{width:min(100%,480px);max-height:90vh;overflow:auto;background:#fff;border-radius:19px;padding:22px;box-shadow:0 25px 75px #1c1b4433}.modal h2{font-size:20px;margin:0 0 5px}.modal>p{font-size:13px;color:var(--muted);margin:0 0 16px}.form{display:grid;gap:12px}.field{display:grid;gap:6px}.field label{font-size:13px;font-weight:750;color:#62647f}.field input,.field select,.field textarea{width:100%;border:1px solid #e4e5ef;border-radius:10px;padding:10px 11px;background:white;color:var(--ink)}.field textarea{min-height:74px;resize:vertical}.formrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions{display:flex;justify-content:flex-end;gap:8px;margin-top:4px}.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,15px);opacity:0;pointer-events:none;z-index:9;background:#252541;color:white;border-radius:12px;padding:12px 16px;font-size:13px;transition:.2s}.toast.show{transform:translate(-50%,0);opacity:1}.empty{padding:14px;text-align:center;color:var(--muted);font-size:13px}.hidden{display:none!important}
 @media(max-width:900px){.shell{grid-template-columns:72px minmax(0,1fr)}.side{padding:20px 8px;align-items:center}.brand{padding:0}.brand-name,.side-kicker,.nav button .nav-text{display:none}.nav{width:100%}.nav button{justify-content:center;padding:12px 0}.columns{grid-template-columns:minmax(0,1.2fr) minmax(245px,.8fr)}}
 @media(max-width:680px){.shell{display:block}.side{position:fixed;z-index:4;bottom:0;left:0;right:0;height:68px;padding:5px 5px;border:0;border-top:1px solid var(--line);display:block}.brand,.side-kicker{display:none}.nav{height:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:2px}.nav button{display:flex;flex-direction:column;gap:1px;padding:4px 1px;border-radius:9px;font-size:12px}.nav button .nav-text{display:block;font-size:12px}.nav-icon{font-size:16px}.main{padding:17px 12px 91px}.top{margin-bottom:18px}.welcome{align-items:flex-start}.welcome h1{font-size:26px}.welcome p{font-size:13px}.welcome-action .btn{padding:9px 10px;font-size:14px}.columns{grid-template-columns:1fr;gap:13px}.stack{gap:13px}.card{padding:15px}.dayrow{grid-template-columns:39px minmax(0,1fr);gap:8px;padding:10px}.activity{grid-template-columns:20px minmax(0,1fr);}.activity .subject{grid-column:2;justify-self:start}.activity-title{font-size:13px}.activity-detail{font-size:14px}.stats{grid-template-columns:repeat(2,1fr)}.course-grid{grid-template-columns:1fr}.video-item{grid-template-columns:86px minmax(0,1fr)}.video-item video{width:86px;height:62px}.agenda-row{grid-template-columns:67px 1fr}.calendar-wrap{overflow:auto}.calendar-grid{min-width:660px}.task-row{grid-template-columns:20px minmax(0,1fr)}.task-row .repeat-pill{grid-column:2;justify-self:start}.stat strong{font-size:20px}}
 .calendar-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}.calendar-side{display:grid;gap:13px}.calendar-card{min-width:0}.upcoming-card{padding:17px 15px}.upcoming-card .cardhead h2{font-size:15px}.upcoming-card .agenda-row{grid-template-columns:60px minmax(0,1fr);gap:8px;padding:10px 0}.upcoming-card .agenda-date{font-size:13px}.upcoming-card .agenda-row strong{font-size:14px}.upcoming-card .agenda-row p{font-size:13px;line-height:1.35}.calendar-layout .goalbox{align-items:flex-start}@media(max-width:1060px){.calendar-layout{grid-template-columns:minmax(0,1fr)}}@media(max-width:850px){.calendar-layout{grid-template-columns:1fr}.calendar-side{grid-template-columns:1fr 1fr}.calendar-wrap{overflow:auto}}@media(max-width:620px){.calendar-side{grid-template-columns:1fr}.upcoming-card{padding:15px}}
@@ -310,7 +310,33 @@ h1,h2,h3,.brand-copy strong{font-family:"Plus Jakarta Sans","Nunito",-apple-syst
 .eng-guide-card{padding:16px;border-radius:14px;border:1px solid var(--line);background:#fff;display:grid;gap:8px}
 .eng-guide-card h3{margin:0;font-size:16px}
 .eng-guide-card p{margin:0;font-size:13px;color:var(--muted);line-height:1.5}
-@media(max-width:680px){.world-quick-row,.world-book-inline,.big-tap-row,.rp-prompt-grid,.eng-guide-grid{grid-template-columns:1fr}.rp-week-grid{grid-template-columns:repeat(4,1fr)}.world-slot{grid-template-columns:1fr auto}}
+.rp-series-drawer{margin-bottom:16px;border:1.5px solid #dfd7fb;background:#faf9ff}
+.rp-filter-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
+.rp-filter-pill{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:6px 13px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+.rp-filter-pill.active{background:var(--purple);color:#fff;border-color:var(--purple)}
+.rp-series-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rp-series-col{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:8px;align-content:start}
+.rp-series-col h3{margin:0;font-size:15px}
+.rp-series-item{padding:9px 11px;border-radius:10px;background:#f8f8fc;border:1px solid #eceaf5}
+.rp-series-item strong{display:block;font-size:13px}
+.rp-series-item small{display:block;font-size:12px;color:var(--muted);margin-top:2px;line-height:1.4}
+.task-acc{border:1px solid var(--line);border-radius:12px;margin-bottom:8px;overflow:hidden;background:#fff}
+.task-acc-head{width:100%;display:flex;justify-content:space-between;align-items:center;padding:10px 13px;border:0;background:#faf9ff;font:inherit;font-size:13px;font-weight:700;color:var(--ink);cursor:pointer;text-align:left}
+.task-acc-head span{font-size:12px;color:var(--muted);font-weight:600}
+.task-acc-body{padding:8px 10px;display:grid;gap:6px}
+.task-acc-body.hidden,.task-steps.hidden{display:none}
+#view-tasks .task-card{padding:10px 12px;gap:6px}
+#view-tasks .task-tools{margin-top:4px;gap:6px}
+.activity-schedule-row{gap:12px!important}
+.act-summary-pills{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.act-inline-form{display:grid;gap:8px;padding:10px;border-radius:12px;background:#f7f5ff;border:1px solid #e3dcfb;margin-bottom:4px}
+.act-inline-form select,.act-inline-form input{padding:7px 9px;border-radius:8px;border:1px solid var(--line);font:inherit;font-size:12px;background:#fff}
+.act-inline-form.hidden,#act-new-form.hidden{display:none}
+.act-prep-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.act-prep-col{padding:12px 14px;border-radius:12px;background:#faf9ff;border:1px solid var(--line);display:grid;gap:6px}
+.act-prep-col label{display:flex;align-items:center;gap:8px;font-size:12px;color:#4a4b63;cursor:pointer}
+@media(max-width:780px){.act-prep-grid{grid-template-columns:1fr}}
+@media(max-width:680px){.world-quick-row,.world-book-inline,.big-tap-row,.rp-prompt-grid,.eng-guide-grid,.rp-series-grid{grid-template-columns:1fr}.rp-week-grid{grid-template-columns:repeat(4,1fr)}.world-slot{grid-template-columns:1fr auto}}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 </head>
@@ -333,19 +359,19 @@ h1,h2,h3,.brand-copy strong{font-family:"Plus Jakarta Sans","Nunito",-apple-syst
 
 </nav></aside>
 <main class="main"><header class="top"><div class="crumb">Isabella’s Study Planner <span style="margin:0 7px;color:#c6c7d2">/</span><b id="crumb">Today’s Plan</b></div><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><span class="label" style="font-size:13px;padding:5px 10px">Parent Planner · For Isabella (Age 6)</span><div class="avatar" title="Isabella · Age 6">👧🏻</div></div></header>
-<section class="welcome"><div><div class="eyebrow" id="date-label">Parent-managed routine · Isabella (Age 6)</div><h1 id="greeting">Today’s Plan</h1><p id="page-subtitle">Manage Isabella’s daily learning, reading, and weekly schedule.</p></div><div class="welcome-action parent-only"><button class="btn primary" id="journey-header-add-lesson">＋ Add lesson</button><button class="btn primary" id="add-task-open">＋ Add task</button><button class="btn primary" id="world-add-task">＋ Add activity</button></div></section>
+<section class="welcome"><div><div class="eyebrow" id="date-label">Parent-managed routine · Isabella (Age 6)</div><h1 id="greeting">Today’s Plan</h1><p id="page-subtitle">Manage Isabella’s daily learning, reading, and weekly schedule.</p></div><div class="welcome-action parent-only"><button class="btn primary" id="journey-header-add-lesson">＋ Add lesson</button><button class="btn primary" id="add-task-open">＋ Add task</button><button class="btn primary" id="world-add-task">＋ Add activity</button><button class="btn primary" id="act-header-new" onclick="toggleNewActForm()">＋ New activity</button></div></section>
 
 <section class="view current" id="view-world"><div class="world-welcome"><img class="world-welcome-art" src="assets/isabella-reading.jpg" alt="Isabella reading"><div><div class="eyebrow" id="world-date-label">Parent Planner · Isabella (Age 6)</div><h2>Isabella’s Plan for Today</h2><p>A clear view of school, after-school activities, word cards, and this week’s reading.</p><div id="world-weekly-strip" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"></div></div></div><section class="card world-week-card parent-only"><div class="cardhead"><div><h2>Week at a glance</h2><div class="sub">Select a day to see its plan and schedule</div></div><span class="sub" id="world-week-label">This week</span></div><div class="world-week" id="world-week" aria-label="Choose a day from the weekly plan"></div></section><span id="video-count" class="hidden" aria-hidden="true">0</span><div class="world-grid"><div class="world-left-stack"><section class="card"><div class="cardhead"><div><h2 id="world-day-title">Today’s plan</h2><div class="sub" id="world-plan-summary">Morning → Afternoon → Evening timeline</div></div><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><div class="world-day-switch"><button type="button" id="world-btn-today" class="active" onclick="selectWorldQuickDay(0)">Today</button><button type="button" id="world-btn-tomorrow" onclick="selectWorldQuickDay(1)">Tomorrow</button></div><button type="button" class="btn light small" onclick="toggleWorldQuickAdd()">＋ Add time block</button><button type="button" class="btn primary small" onclick="copyWorldDayPlan()">📋 Copy day plan</button></div></div><form id="world-quick-add" class="world-quick-add hidden" onsubmit="addWorldTimeBlock(event)"><div class="world-quick-row"><input id="wqa-time" value="18:00" placeholder="Time (e.g. 18:00)"><input id="wqa-title" required maxlength="80" placeholder="What’s the plan? (e.g. Practice piano C scale)"><select id="wqa-period"><option value="afternoon">🌤️ Afternoon</option><option value="evening">🌙 Evening</option><option value="morning">🌅 Morning</option></select></div><div style="display:flex;justify-content:flex-end;gap:8px"><button type="button" class="btn light small" onclick="toggleWorldQuickAdd(false)">Cancel</button><button type="submit" class="btn primary small">Add to day</button></div></form><div class="world-tasks" id="world-tasks"></div></section></div><aside class="stack"><section class="card"><div class="cardhead"><div><h2>📚 Weekly Reading</h2><div class="sub">Her own books at home</div></div><button type="button" class="btn light small" data-goto="reading-plan">Open</button></div><div id="world-reading-summary" style="display:grid;gap:8px;font-size:14px"></div></section><section class="card"><div class="cardhead"><div><h2 id="world-tomorrow-title">Tomorrow Preview</h2><div class="sub">Items moved here appear automatically</div></div></div><div id="world-tomorrow-preview" style="display:grid;gap:7px"></div></section></aside></div><div class="world-demo-note">Example plan and learning content · not an assessment of Isabella’s ability.</div></section>
 <section class="view" id="view-calendar"><div class="calendar-layout"><section class="card calendar-card"><div class="cardhead"><div><h2>Isabella’s weekly calendar</h2><div class="sub">School, activities, and reading sessions at a glance</div></div><button class="btn primary small" id="calendar-add">＋ Add activity</button></div><div class="calendar-toolbar"><button class="btn light small" id="calendar-prev">‹ Previous week</button><span class="label blue" id="week-range">This week</span><button class="btn light small" id="calendar-next">Next week ›</button></div><div class="calendar-mode-switch" role="tablist" aria-label="Calendar layout"><button type="button" id="calendar-tab-week" class="active" role="tab" aria-selected="true" aria-controls="calendar-week-panel" data-calendar-mode="week">Week</button><button type="button" id="calendar-tab-month" role="tab" aria-selected="false" aria-controls="calendar-month-panel" data-calendar-mode="month">Month</button><button type="button" id="calendar-tab-agenda" role="tab" aria-selected="false" aria-controls="calendar-agenda-panel" data-calendar-mode="agenda">Agenda</button></div><div id="calendar-week-panel" class="calendar-panel" role="tabpanel" aria-labelledby="calendar-tab-week"><div class="calendar-wrap"><div id="calendar-grid" class="calendar-grid"></div></div></div><div id="calendar-agenda-panel" class="calendar-agenda-panel" role="tabpanel" aria-labelledby="calendar-tab-agenda" hidden><div id="calendar-agenda-list" class="calendar-agenda-list" aria-live="polite"></div></div><div id="calendar-month-panel" class="calendar-panel" role="tabpanel" aria-labelledby="calendar-tab-month" hidden><div id="calendar-month-grid"></div></div></section></div></section>
 
-<section class="view" id="view-tasks"><div class="columns"><section class="card"><div class="cardhead"><div><h2>Isabella’s tasks</h2><div class="sub">A gentle plan for lessons, routines, and weekend projects</div></div><button class="btn primary small" id="add-task-open2">＋ New task</button></div><div class="task-tabs" role="tablist" aria-label="Task views"><button class="task-tab active" data-task-view="today">Today</button><button class="task-tab" data-task-view="week">This week</button><button class="task-tab" data-task-view="routines">Routines</button></div><div class="stats"><div class="stat purple"><strong id="tasks-open">0</strong><span>Still to do</span></div><div class="stat green"><strong id="tasks-done">0</strong><span>Done today</span></div></div><div class="parent-only" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px"><button type="button" class="task-tool" onclick="addPresetTask('cards')">＋ Daily Word Cards (20:00)</button><button type="button" class="task-tool" onclick="addPresetTask('thu-read')">＋ Thursday Reading Night (20:00)</button><button type="button" class="task-tool" onclick="addPresetTask('sat-read')">＋ Saturday Fun &amp; Reading (13:30)</button></div><div id="task-list" class="task-list"></div></section><div class="stack"><section class="card"><div class="cardhead"><div><h2>Flexible activities</h2><div class="sub">Keep favorite activities on the plan</div></div></div><div id="routine-list" class="task-list"></div><div class="privacy-note">Move or skip one date without changing the whole routine.</div></section><section class="card lesson-card"><div class="cardhead"><div class="lesson-badge">🔔</div><span class="label peach">Parent reminders</span></div><h2 class="lesson-title">Friendly reminders</h2><p class="lesson-desc">Choose a reminder when adding a task. Browser notifications are a demo and work only while this page is open; background push needs a notification service.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn light small" id="notify-button">Turn on browser notifications</button><button type="button" class="btn primary small" id="notify-test-btn" onclick="testParentReminder()">🔔 Test reminder</button></div><p class="privacy-note" id="notify-status">Notifications are off. Reminders are for the parent.</p></section></div></div></section>
+<section class="view" id="view-tasks"><div class="columns"><section class="card"><div class="cardhead"><div><h2>Isabella’s tasks</h2><div class="sub">A gentle plan for lessons, routines, and weekend projects</div></div><button class="btn primary small" id="add-task-open2">＋ New task</button></div><div class="task-tabs" role="tablist" aria-label="Task views"><button class="task-tab active" data-task-view="today">Today</button><button class="task-tab" data-task-view="week">This week</button><button class="task-tab" data-task-view="routines">Routines</button></div><div class="stats"><div class="stat purple"><strong id="tasks-open">0</strong><span>Still to do</span></div><div class="stat green"><strong id="tasks-done">0</strong><span>Done today</span></div></div><div class="parent-only" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px"><button type="button" class="task-tool" onclick="addPresetTask('cards')">＋ Daily Word Cards (19:30)</button><button type="button" class="task-tool" onclick="addPresetTask('wkday-read')">＋ Mon–Fri Reading (20:00)</button><button type="button" class="task-tool" onclick="addPresetTask('math-hw')">＋ Math Homework (20:30)</button><button type="button" class="task-tool" onclick="addPresetTask('sat-read')">＋ Saturday Fun &amp; Reading (13:30)</button></div><div id="task-list" class="task-list"></div></section><div class="stack"><section class="card"><div class="cardhead"><div><h2>Flexible activities</h2><div class="sub">Keep favorite activities on the plan</div></div></div><div id="routine-list" class="task-list"></div><div class="privacy-note">Move or skip one date without changing the whole routine.</div></section><section class="card lesson-card"><div class="cardhead"><div class="lesson-badge">🔔</div><span class="label peach">Parent reminders</span></div><h2 class="lesson-title">Friendly reminders</h2><p class="lesson-desc">Choose a reminder when adding a task. Browser notifications are a demo and work only while this page is open; background push needs a notification service.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn light small" id="notify-button">Turn on browser notifications</button><button type="button" class="btn primary small" id="notify-test-btn" onclick="testParentReminder()">🔔 Test reminder</button></div><p class="privacy-note" id="notify-status">Notifications are off. Reminders are for the parent.</p></section></div></div></section>
 
 <section class="view" id="view-lessons"><div class="cardhead"><div><h2 id="lesson-page-title">English Routine</h2><div class="sub" id="lesson-page-subtitle">Parent coaching, word cards, and physical-book prompts for Isabella</div></div><button class="btn primary small" id="add-lesson-open">＋ Plan a lesson</button></div><div class="subject-page active" id="subject-page"><div class="subject-banner" id="subject-banner"></div><div class="subject-tabs" role="tablist" aria-label="Subject sections"><button type="button" class="active" data-subject-tab="lessons">Parent Guide</button></div><div id="subject-lessons" class="subject-panel"></div></div></section>
 
-<section class="view" id="view-activity-schedule"><section class="activity-schedule-card"><div id="activity-schedule-list" class="activity-schedule-list" aria-live="polite"></div></section></section>
+<section class="view" id="view-activity-schedule"><div class="act-summary-pills" style="margin-bottom:16px"><div id="act-summary-bar" style="display:flex;gap:8px;flex-wrap:wrap"></div></div><form id="act-new-form" class="card hidden" style="max-width:440px;margin-bottom:14px;padding:14px" onsubmit="saveNewActivity(event)"><strong style="font-size:14px;display:block;margin-bottom:8px">Add a new activity</strong><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="act-new-name" required maxlength="40" placeholder="Activity name (e.g. Drawing)" style="flex:1;padding:8px 10px;border:1px solid var(--line);border-radius:9px"><button type="submit" class="btn primary small">Save</button><button type="button" class="btn light small" onclick="toggleNewActForm(false)">Cancel</button></div></form><div class="cardhead" style="margin-bottom:12px"><div><h2 style="margin:0;font-size:18px">Weekly activity plan</h2><div class="sub">Edit a session, add a day, or include an optional note.</div></div><button type="button" class="btn light small" onclick="switchView('calendar')">View calendar</button></div><section class="activity-schedule-card"><div id="activity-schedule-list" class="activity-schedule-list" aria-live="polite"></div></section><section class="card" style="margin-top:16px"><div class="cardhead" style="margin-bottom:12px"><div><h2 style="margin:0">🎒 Before we leave</h2><div class="sub">Optional quick-prep checklists for activity days.</div></div><button type="button" class="btn light small" id="act-edit-prep-btn" onclick="togglePrepEdit()">Edit checklists</button></div><div id="act-prep-grid" class="act-prep-grid"></div><div class="sub" style="margin-top:12px">Checklist items are optional and can be changed to fit your family.</div></section></section>
 
 
-<section class="view" id="view-videos"><div class="columns"><div class="stack"><section class="card"><div class="cardhead"><div><h2>Parent Director · Music &amp; Science Series</h2><div class="sub">Short 2–4 min co-host videos modeled on Music with Isabelle · 15–20 min total</div></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="label blue" id="video-series-progress">0 / 8 filmed</span><button type="button" class="btn light small" onclick="toggleCustomEpForm()">＋ Custom episode</button></div></div><form id="video-custom-form" class="video-custom-form hidden" onsubmit="saveCustomEpisode(event)"><div style="display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:8px"><input id="custom-ep-title" required maxlength="80" placeholder="Episode title (e.g., How My Piano Keys Work)"><select id="custom-ep-cat"><option value="music">🎵 Music</option><option value="science">🔬 Science</option></select></div><input id="custom-ep-props" maxlength="100" placeholder="Props needed (e.g., Piano + stuffed bear)"><input id="custom-ep-cue" maxlength="140" placeholder="Parent off-camera cue (1 question to ask Isabella)"><input id="custom-ep-opener" maxlength="140" placeholder="Isabella’s opening line (optional)"><div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" class="btn light small" onclick="toggleCustomEpForm(false)">Cancel</button><button type="submit" class="btn primary small">Add episode</button></div></form><div class="video-filter-row" id="video-filter-row"></div><div class="video-ep-tabs" id="video-ep-tabs" role="tablist" aria-label="Choose video episode"></div><div id="video-director-detail"></div></section><section class="card"><div class="cardhead"><div><h2>Upload &amp; clip studio</h2><div class="sub">Save finished clips locally on this device and tag them by episode</div></div><span class="label green">Family project</span></div><div class="video-drop" id="drop-zone"><div class="video-icon">🎬</div><strong>Upload a finished video</strong><p>Choose a clip you recorded together, tag its episode, and add notes.</p><button class="btn primary small" id="choose-video">Choose video</button><input id="video-file" class="hidden" type="file" accept="video/*"></div><div id="video-list" class="video-list"></div><div class="privacy-note">Demo storage: finished clips stay in this browser on this device only. They are not sent to a shared family account.</div></section></div><div class="stack"><section class="card"><div class="cardhead"><div><h2>Reference videos (Watch for inspiration)</h2><div class="sub" id="ref-video-sub">Matched to the selected episode</div></div><button type="button" class="btn light small" id="ref-video-toggle" onclick="toggleAllRefVideos()">Show all 7</button></div><div class="ref-video-list" id="ref-video-list"></div></section><section class="card" style="background:#1f2144;color:white;border-color:#1f2144"><div class="cardhead"><div><h2>Video library</h2><div class="sub" style="color:#c6c9e6">Saved family learning clips</div></div><span style="font-size:25px">▶</span></div><p class="text" style="color:#c6c9e6">Build a collection of Isabella’s mini-episodes—music demos, sound experiments, and 2-minute book reviews.</p><strong id="video-library-count">No clips saved yet</strong></section><section class="card"><h2 style="margin-top:0">After filming</h2><p class="text">Watch the clip together right away. Ask Isabella what her favourite part was, celebrate her effort, and mark the episode filmed.</p></section></div></div></section>
+<section class="view" id="view-videos"><div class="columns"><div class="stack"><section class="card"><div class="cardhead"><div><h2>Parent Director · Music &amp; Science Series</h2><div class="sub">Short 2–4 min co-host videos modeled on Music with Isabelle · 15–20 min total</div></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="label blue" id="video-series-progress">0 / 8 filmed</span><button type="button" class="btn light small" onclick="toggleCustomEpForm()">＋ Custom episode</button></div></div><form id="video-custom-form" class="video-custom-form hidden" onsubmit="saveCustomEpisode(event)"><div style="display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:8px"><input id="custom-ep-title" required maxlength="80" placeholder="Episode title (e.g., How My Piano Keys Work)"><select id="custom-ep-cat"><option value="music">🎵 Music</option><option value="science">🔬 Science</option></select></div><input id="custom-ep-props" maxlength="100" placeholder="Props needed (e.g., Piano + stuffed bear)"><input id="custom-ep-cue" maxlength="140" placeholder="Parent off-camera cue (1 question to ask Isabella)"><input id="custom-ep-opener" maxlength="140" placeholder="Isabella’s opening line (optional)"><div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" class="btn light small" onclick="toggleCustomEpForm(false)">Cancel</button><button type="submit" class="btn primary small">Add episode</button></div></form><div class="video-filter-row" id="video-filter-row"></div><div class="video-ep-tabs" id="video-ep-tabs" role="tablist" aria-label="Choose video episode"></div><div id="video-director-detail"></div></section><section class="card"><div class="cardhead"><div><h2>Upload &amp; clip studio</h2><div class="sub">Save finished clips locally on this device and tag them by episode</div></div><span class="label green">Family project</span></div><div class="video-drop" id="drop-zone"><div class="video-icon">🎬</div><strong>Upload a finished video</strong><p>Choose a clip you recorded together, tag its episode, and add notes.</p><button class="btn primary small" id="choose-video">Choose video</button><input id="video-file" class="hidden" type="file" accept="video/*"></div><div id="video-list" class="video-list"></div><div class="privacy-note">Demo storage: finished clips stay in this browser on this device only. They are not sent to a shared family account.</div></section></div><div class="stack"><section class="card"><div class="cardhead"><div><h2>Reference videos (Watch for inspiration)</h2><div class="sub" id="ref-video-sub">Matched to the selected episode</div></div><button type="button" class="btn light small" id="ref-video-toggle" onclick="toggleAllRefVideos()">Show all 7</button></div><div class="ref-video-list" id="ref-video-list"></div></section><section class="card" style="background:#1f2144;color:white;border-color:#1f2144"><div class="cardhead"><div><h2>Video library</h2><div class="sub" style="color:#c6c9e6">Saved family learning clips</div></div><span style="font-size:25px">▶</span></div><p class="text" style="color:#c6c9e6">Build a collection of Isabella’s mini-episodes—music demos, sound experiments, and piano/science clips.</p><strong id="video-library-count">No clips saved yet</strong></section><section class="card"><h2 style="margin-top:0">After filming</h2><p class="text">Watch the clip together right away. Ask Isabella what her favourite part was, celebrate her effort, and mark the episode filmed.</p></section></div></div></section>
 
 
 
@@ -353,7 +379,10 @@ h1,h2,h3,.brand-copy strong{font-family:"Plus Jakarta Sans","Nunito",-apple-syst
   <section class="card" style="margin-bottom:16px">
     <div class="cardhead">
       <div><h2>✨ Today’s Reading Check-in</h2><div class="sub">Isabella reads her own books at home — tap as she finishes each one</div></div>
-      <span class="label green" id="mb-today-status">0 / 2 books today</span>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <span class="label green" id="mb-today-status">0 / 2 books today</span>
+        <button type="button" class="btn primary small" id="rp-series-toggle" onclick="toggleBookSeriesLibrary()">📚 Book Series Library</button>
+      </div>
     </div>
     <div class="big-tap-row">
       <button type="button" id="rp-b1-btn" class="big-tap" onclick="toggleTapBook(0)">
@@ -371,12 +400,75 @@ h1,h2,h3,.brand-copy strong{font-family:"Plus Jakarta Sans","Nunito",-apple-syst
     </div>
   </section>
 
+  <section class="card rp-series-drawer hidden" id="rp-series-panel">
+    <div class="cardhead" style="margin-bottom:4px">
+      <div>
+        <h2>📚 Book Series Library <span class="label" style="margin-left:6px">20 series</span></h2>
+        <div class="sub">Browse different lists of kid-friendly series for Isabella’s home shelf</div>
+      </div>
+      <button type="button" class="btn light small" onclick="toggleBookSeriesLibrary()">Hide library ×</button>
+    </div>
+    <div class="rp-filter-row" role="tablist" aria-label="Filter book series lists">
+      <button type="button" class="rp-filter-pill active" onclick="filterBookSeries('all',this)">All Lists (20)</button>
+      <button type="button" class="rp-filter-pill" onclick="filterBookSeries('stage1',this)">Easy Confidence (5)</button>
+      <button type="button" class="rp-filter-pill" onclick="filterBookSeries('stage2',this)">Read Together (5)</button>
+      <button type="button" class="rp-filter-pill" onclick="filterBookSeries('stage3',this)">First Chapters (5)</button>
+      <button type="button" class="rp-filter-pill" onclick="filterBookSeries('interests',this)">Music &amp; Science (5)</button>
+    </div>
+    <div class="rp-series-grid">
+      <div class="rp-series-col" data-series-cat="stage1">
+        <span class="label green" style="width:max-content">Stage 1 · Book 1 · 5 series</span>
+        <h3>Easy Confidence</h3>
+        <div class="rp-series-item"><strong>1. Elephant &amp; Piggie</strong><small>Speech bubbles; great for taking turns reading parts aloud.</small></div>
+        <div class="rp-series-item"><strong>2. Biscuit</strong><small>Short repetitive sentences that build smooth fluency fast.</small></div>
+        <div class="rp-series-item"><strong>3. Bob Books</strong><small>Gentle phonics blending for early independent wins.</small></div>
+        <div class="rp-series-item"><strong>4. Oxford Reading Tree</strong><small>Gradual everyday stories with familiar characters.</small></div>
+        <div class="rp-series-item"><strong>5. Usborne First Reading</strong><small>Short illustrated retellings designed for new readers.</small></div>
+      </div>
+      <div class="rp-series-col" data-series-cat="stage2">
+        <span class="label blue" style="width:max-content">Stage 2 · Book 2 · 5 series</span>
+        <h3>Read Together &amp; Retell</h3>
+        <div class="rp-series-item"><strong>6. Frog and Toad</strong><small>Short funny stories; ideal for 2-minute story retells.</small></div>
+        <div class="rp-series-item"><strong>7. Little Bear</strong><small>Warm, gentle conversations with rich everyday vocabulary.</small></div>
+        <div class="rp-series-item"><strong>8. Charlie and Lola</strong><small>Playful imagination and expressive dialogue.</small></div>
+        <div class="rp-series-item"><strong>9. Curious George</strong><small>Classic, predictable mischief that sparks story predictions.</small></div>
+        <div class="rp-series-item"><strong>10. Amelia Bedelia (Early Reader)</strong><small>Silly wordplay and literal jokes kids love explaining.</small></div>
+      </div>
+      <div class="rp-series-col" data-series-cat="stage3">
+        <span class="label peach" style="width:max-content">Stage 3 · Book 2 Later · 5 series</span>
+        <h3>First Chapter Bridges</h3>
+        <div class="rp-series-item"><strong>11. Henry and Mudge</strong><small>Cozy, illustrated 3-chapter books (1–2 chapters/night).</small></div>
+        <div class="rp-series-item"><strong>12. Mercy Watson</strong><small>Full-color art on every page with playful humor.</small></div>
+        <div class="rp-series-item"><strong>13. Magic Tree House</strong><small>Parent read-aloud to spark adventure &amp; curiosity.</small></div>
+        <div class="rp-series-item"><strong>14. Nate the Great</strong><small>Short, fun detective mysteries with clear story clues.</small></div>
+        <div class="rp-series-item"><strong>15. Junie B. Jones</strong><small>Expressive, funny school-day stories for shared reading.</small></div>
+      </div>
+      <div class="rp-series-col" data-series-cat="interests">
+        <span class="label" style="width:max-content">Interests · Piano &amp; Curiosity · 5 series</span>
+        <h3>Music, Sports &amp; Science</h3>
+        <div class="rp-series-item"><strong>16. Pete the Cat</strong><small>Rhythmic &amp; musical; pairs naturally with Piano days.</small></div>
+        <div class="rp-series-item"><strong>17. Ada Twist, Scientist</strong><small>Curious questions; great inspiration for Weekend Science videos.</small></div>
+        <div class="rp-series-item"><strong>18. Rosie Revere, Engineer</strong><small>Hands-on building &amp; problem-solving stories.</small></div>
+        <div class="rp-series-item"><strong>19. National Geographic Kids (Level 1)</strong><small>Short real-world animal &amp; nature facts.</small></div>
+        <div class="rp-series-item"><strong>20. The Magic School Bus</strong><small>Playful science adventures to spark weekend experiments.</small></div>
+      </div>
+    </div>
+  </section>
+
   <section class="card" style="margin-bottom:16px">
     <div class="cardhead">
-      <div><h2>📅 This Week’s Reading Routine (Mon–Sun)</h2><div class="sub">Daily goal: 2 stories books · Thu 20:00–21:00 &amp; Sat 13:30–15:30</div></div>
+      <div><h2>📅 This Week’s Reading Routine (Mon–Sun)</h2><div class="sub">Mon–Fri 20:00–20:30 (30 min) &amp; Sat 13:30–15:30 · 2 books each session</div></div>
       <span class="label" id="rp-week-total">0 / 12 books</span>
     </div>
     <div id="rp-week-grid" class="rp-week-grid"></div>
+  </section>
+
+  <section class="card" style="margin-bottom:16px" id="rp-six-month-card">
+    <div class="cardhead">
+      <div><h2>📚 Reading Journey</h2><div class="sub">Monthly focus &amp; kid-friendly series ideas for books she owns at home</div></div>
+    </div>
+    <div id="rp-6m-tabs" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px"></div>
+    <div id="rp-6m-detail"></div>
   </section>
 
   <section class="card" style="margin-bottom:16px">
@@ -452,6 +544,16 @@ function todayISO(){return isoDate(new Date())}function tomorrowISO(){let d=new 
 function dayDate(day){let d=new Date();let offset=(days.indexOf(day)+7-(d.getDay()+6)%7)%7;d.setDate(d.getDate()+offset);return d.toLocaleDateString('en-US',{month:'short',day:'numeric'})}function planDay(day){return plan.find(d=>d.day===day)||{day,activities:[]}}function allActs(){return plan.flatMap(d=>d.activities)}
 function planRow(day,check=false){let date=dayDate(day.day);return `<div class="dayrow"><div class="daybox">${day.day}<b>${date.split(' ')[1]}</b></div><div class="daymain"><strong>${day.day} study plan</strong><div class="activitylist">${day.activities.map(a=>`<div class="activity">${check?`<input class="activity-check" type="checkbox" aria-label="Mark ${esc(a.title)} complete" data-day="${day.id}" data-id="${a.id}" ${a.done?'checked':''}>`:`<span class="subject ${a.subject.toLowerCase()}">${a.done?'✓':a.subject[0]}</span>`}<div><div class="activity-title">${esc(a.title)}</div><div class="activity-detail">${esc(a.detail)} · ${a.duration} min</div></div>${check?`<span class="subject ${a.subject.toLowerCase()}">${a.subject}</span>`:''}</div>`).join('')}</div></div></div>`}
 function renderPlan(){let today=days[(new Date().getDay()+6)%7];let todays=planDay(today);if(!todays.activities.length)todays=planDay('Mon');let all=allActs(),done=all.filter(a=>a.done).length;$$('[data-id]').forEach(b=>b.onchange=()=>{let a=allActs().find(x=>x.id===b.dataset.id);if(a){a.done=b.checked;save('sk-study-plan',plan);
+if (!localStorage.getItem("sk-move-films-sun-v1")) {
+  try {
+    const sun = nextWeekdayISO(0);
+    tasks.forEach(t => {
+      if (/Film Ep/i.test(t.title || "")) t.due = sun;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-move-films-sun-v1", "1");
+  } catch(e) {}
+}
 renderAll();toast(b.checked?'Activity complete—well done Isabella! 🌟':'Activity moved back to the plan')}})}
 let calendarMode='week';let calMonthShift=0;let calYearShift=0;
 function setCalendarMode(mode){
@@ -460,6 +562,9 @@ function setCalendarMode(mode){
   $('#calendar-agenda-panel').hidden=calendarMode!=='agenda';
   $('#calendar-month-panel').hidden=calendarMode!=='month';
   
+  const unit=calendarMode==='month'?'month':'week';
+  if($('#calendar-prev'))$('#calendar-prev').textContent=`‹ Previous ${unit}`;
+  if($('#calendar-next'))$('#calendar-next').textContent=`Next ${unit} ›`;
   $$('[data-calendar-mode]').forEach(button=>{let selected=button.dataset.calendarMode===calendarMode;button.classList.toggle('active',selected);button.setAttribute('aria-selected',String(selected))});
 }
 function renderMonthAndYear(){
@@ -477,15 +582,13 @@ function renderMonthAndYear(){
     const monthHtml=[0,1,2,3].map(wIdx=>{
       const wStart=new Date(firstMon.getFullYear(), firstMon.getMonth(), firstMon.getDate()+wIdx*7);
       const wEnd=new Date(wStart.getFullYear(), wStart.getMonth(), wStart.getDate()+6);
-      const rpW=weeks[wIdx]||weeks[0];
-      const thuBooks=(rpW?.days?.[0]?.books||[]).map(b=>rpCustomTitles[b.id]||b.title);
-      const satBooks=(rpW?.days?.[1]?.books||[]).map(b=>rpCustomTitles[b.id]||b.title);
       const wShiftVal=Math.round((wStart-curMon)/(7*86400000));
       const rangeLbl=`${wStart.toLocaleDateString('en',{month:'short',day:'numeric'})} – ${wEnd.toLocaleDateString('en',{month:'short',day:'numeric'})}`;
       const cols=days.map((day,di)=>{
         const d=new Date(wStart.getFullYear(), wStart.getMonth(), wStart.getDate()+di);
         const isToday=isoDate(d)===todayStr;
         const pills=[];
+        if(day==='Sat')pills.push({cls:'fun',title:'📚 Fun & reading',time:'13:30–15:30',sub:''});
         Object.entries(activitySchedules).forEach(([name,items])=>{
           if(name==='School'||name==='Fun and reading')return;
           items.filter(x=>x.day.slice(0,3)===day).forEach(x=>{
@@ -493,19 +596,17 @@ function renderMonthAndYear(){
             pills.push({cls:'',title:`${icon} ${name}`,time:x.time,sub:''});
           });
         });
-        const isWkday=['Mon','Tue','Wed','Thu','Fri'].includes(day);
-        pills.push({cls:'reading',title:'🃏 Read word cards together',time:isWkday?'19:30–19:40':'20:00–20:10',sub:'Daily English · 10 min'});
-        if(isWkday)pills.push({cls:'reading',title:'📚 Read two books together',time:'20:00–21:00',sub:'Book 1 & Book 2 from home shelf'});
-        if(day==='Sat'&&satBooks.length)pills.unshift({cls:'fun',title:'📚 Fun & reading · 2 books',time:'13:30–15:30',sub:satBooks.join(' · ')});
-        return `<div class="cal-day-card ${isToday?'today':''}" style="min-height:140px"><div class="cal-day-head"><strong>${day}</strong><small>${d.toLocaleDateString('en',{month:'short',day:'numeric'})}</small></div>${pills.map(p=>`<div class="cal-day-pill ${p.cls}"><strong>${p.title}</strong>${p.time?`<small>${p.time}</small>`:""}${p.sub?`<small>${p.sub}</small>`:""}</div>`).join('')}</div>`;
+        if(!pills.length&&day==='Sun')pills.push({cls:'',title:'Rest & family',time:'',sub:''});
+        return `<div class="cal-day-card ${isToday?'today':''}" style="min-height:84px"><div class="cal-day-head"><strong>${day}</strong><small>${d.toLocaleDateString('en',{month:'short',day:'numeric'})}</small></div>${pills.map(p=>`<div class="cal-day-pill ${p.cls}"><strong>${p.title}</strong>${p.time?`<small>${p.time}</small>`:""}</div>`).join('')}</div>`;
       }).join('');
-      return `<div class="cal-month-week-card"><div class="cal-month-week-head"><div><span class="label">${rpW?.week||('WEEK '+(wIdx+1))}</span> <strong style="margin-left:6px">${esc(rpW?.title||'Weekly plan')}</strong> <span style="font-size:14px;color:var(--muted);margin-left:6px">${rangeLbl}</span></div><button type="button" class="btn light small" onclick="weekShift=${wShiftVal};setCalendarMode('week');renderCalendar()">Open week →</button></div><div class="cal-cards-7">${cols}</div></div>`;
+      return `<div class="cal-month-week-card"><div class="cal-month-week-head"><div><strong>Week ${wIdx+1} · ${rangeLbl}</strong></div><button type="button" class="btn light small" onclick="weekShift=${wShiftVal};setCalendarMode('week');renderCalendar()">Open week →</button></div><div class="cal-cards-7">${cols}</div></div>`;
     }).join('');
     $('#calendar-month-grid').innerHTML=`
       <div class="cal-routine-pills">
         <span class="cal-routine-pill school">🏫 <span><strong>School</strong> · Monday–Friday · 08:00–16:00</span></span>
         <span class="cal-routine-pill english">🃏 <span><strong>Word cards</strong> · 19:30 (Mon–Fri) · 20:00 (Sat–Sun)</span></span>
-        <span class="cal-routine-pill reading">📚 <span><strong>Reading</strong> · Mon–Fri 20:00–21:00 · Sat 13:30–15:30</span></span>
+        <span class="cal-routine-pill reading">📚 <span><strong>Reading</strong> · Mon–Fri 20:00–20:30 · Sat 13:30–15:30</span></span>
+        <span class="cal-routine-pill">🧮 <span><strong>Math (homework)</strong> · Mon–Fri 20:30–21:00</span></span>
       </div>
       <div class="cal-month-weeks">${monthHtml}</div>
     `;
@@ -532,8 +633,9 @@ const dayItems=(day,iso)=>{
   });
   const isWkday=['Mon','Tue','Wed','Thu','Fri'].includes(day);
   list.push({cls:'reading',title:'🃏 Read word cards together',time:isWkday?'19:30–19:40':'20:00–20:10',sub:'Daily English · 10 min'});
-  if(isWkday)list.push({cls:'reading',title:'📚 Read two books together',time:'20:00–21:00',sub:'Book 1 & Book 2 from home shelf'});
-  if(day==='Sat')list.unshift({cls:'fun',title:'📚 Fun & reading · 2 books',time:'13:30–15:30',sub:satBooks.join(' · ')});
+  if(isWkday)list.push({cls:'reading',title:'📚 Read two books together',time:'20:00–20:30',sub:'30 mins · Book 1 & Book 2 from home shelf'});
+  if(isWkday)list.push({cls:'',title:'🧮 Math (homework)',time:'20:30–21:00',sub:'30 mins · School math homework'});
+  if(day==='Sat')list.unshift({cls:'fun',title:'📚 Fun & reading · 2 books',time:'13:30–15:30',sub:'Book 1 & Book 2 from home shelf'});
   return list;
 };
 $('#calendar-grid').className='';
@@ -541,7 +643,8 @@ $('#calendar-grid').innerHTML=`
   <div class="cal-routine-pills">
     <span class="cal-routine-pill school">🏫 <span><strong>School</strong> · Monday–Friday · 08:00–16:00</span></span>
     <span class="cal-routine-pill english">🃏 <span><strong>Word cards</strong> · 19:30 (Mon–Fri) · 20:00 (Sat–Sun)</span></span>
-    <span class="cal-routine-pill reading">📚 <span><strong>Reading</strong> · Mon–Fri 20:00–21:00 · Sat 13:30–15:30</span></span>
+    <span class="cal-routine-pill reading">📚 <span><strong>Reading</strong> · Mon–Fri 20:00–20:30 · Sat 13:30–15:30</span></span>
+    <span class="cal-routine-pill">🧮 <span><strong>Math (homework)</strong> · Mon–Fri 20:30–21:00</span></span>
   </div>
   <div class="cal-cards-7">
     ${dates.map((date,i)=>{
@@ -563,7 +666,21 @@ if($('#calendar-agenda-list')){
   }).join('');
 }
 }
-let taskView='today';let moveTask=null;let taskNoticeTimers=[];function isoDate(d){let y=d.getFullYear(),m=String(d.getMonth()+1).padStart(2,'0'),day=String(d.getDate()).padStart(2,'0');return `${y}-${m}-${day}`}function weekStart(d){let x=new Date(d);x.setHours(12,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return x}function nextRoutineDate(task){let d=new Date(todayISO()+'T12:00:00'),base=new Date((task.due||todayISO())+'T12:00:00');if(task.repeat==='weekly'){let offset=(base.getDay()-d.getDay()+7)%7;d.setDate(d.getDate()+offset)}return isoDate(d)}function taskOccurrenceList(task,from,to){let results=[],start=new Date(from+'T12:00:00'),end=new Date(to+'T12:00:00'),base=new Date((task.due||todayISO())+'T12:00:00');start.setDate(start.getDate()-7);for(let d=new Date(start);d<=end;d.setDate(d.getDate()+1)){let source=isoDate(d);if(source<isoDate(base))continue;if(task.repeat==='once'&&source!==isoDate(base))continue;if(task.repeat==='weekdays'&&(d.getDay()===0||d.getDay()===6))continue;if(task.repeat==='weekly'&&d.getDay()!==base.getDay())continue;if(task.repeat==='monthly'){let dim=new Date(d.getFullYear(),d.getMonth()+1,0).getDate();if(d.getDate()!==Math.min(base.getDate(),dim))continue;}let override=(task.overrides||[]).find(o=>o.from===source),date=override?override.to:source;if(date>=from&&date<=to&&(task.skippedDates||[]).indexOf(source)<0)results.push({task,source,date,done:task.repeat==='once'?!!task.done:(task.doneDates||[]).includes(source)})}return results}function taskMarkup(o){let t=o.task,checkId=`${t.id}-${o.source}`;return `<article class="task-card ${o.done?'completed':''}"><input class="taskcheck" type="checkbox" data-task-complete="${esc(t.id)}" data-source-date="${o.source}" ${o.done?'checked':''} aria-label="Mark ${esc(t.title)} complete"><div class="task-content"><div class="task-main"><div class="task-content"><div class="task-title">${esc(t.title)}</div><div class="task-meta">${esc(t.kind)} · <span class="task-date-label">${new Date(o.date+'T12:00:00').toLocaleDateString('en',{weekday:'short',month:'short',day:'numeric'})}</span>${t.repeat!=='once'?' · '+(t.repeat==='daily'?'Daily':'Weekly'):''}</div></div></div>${(t.steps||[]).length?`<div class="task-steps">${t.steps.map((step,i)=>`<label class="task-step"><input type="checkbox" data-task-step="${esc(t.id)}" data-step-index="${i}" ${step.done?'checked':''}><span>${esc(step.text)}</span></label>`).join('')}</div>`:''}<div class="task-tools"><button type="button" class="speak-btn" onclick="speakText(this.dataset.s)" data-s="${esc(t.title)}">🔊 Read</button><button class="task-tool parent-only" data-task-action="move" data-task-id="${esc(t.id)}" data-source-date="${o.source}">Move this date</button>${t.repeat!=='once'?`<button class="task-tool parent-only" data-task-action="skip" data-task-id="${esc(t.id)}" data-source-date="${o.source}">Skip this time</button>`:''}</div></div></article>`}function scheduleTaskNotices(){taskNoticeTimers.forEach(clearTimeout);taskNoticeTimers=[];if(!('Notification'in window)||Notification.permission!=='granted')return;let now=new Date(),from=todayISO(),endDate=new Date();endDate.setDate(endDate.getDate()+14);let end=isoDate(endDate),sent=JSON.parse(localStorage.getItem('bp-notices-sent')||'[]');for(let t of tasks){if(t.reminder==='off'||!t.reminder)continue;for(let o of taskOccurrenceList(t,from,end)){let due=new Date(o.date+'T'+(t.reminderTime||'09:00')+':00');if(t.reminder==='day-before')due.setDate(due.getDate()-1);if(due<=now||due-now>2147480000)continue;let key=t.id+'-'+o.source+'-'+t.reminder;if(sent.includes(key))continue;let timer=setTimeout(()=>{if(Notification.permission==='granted'){new Notification('Parent reminder · Isabella’s plan',{body:t.title+' · '+new Date(o.date+'T12:00:00').toLocaleDateString('en',{weekday:'long',month:'short',day:'numeric'})});sent.push(key);localStorage.setItem('bp-notices-sent',JSON.stringify(sent))}},due-now);taskNoticeTimers.push(timer)}}}function renderTasks(){let now=new Date(),today=todayISO(),start=taskView==='week'?isoDate(weekStart(now)):today,end=taskView==='week'?isoDate(new Date(weekStart(now).setDate(weekStart(now).getDate()+6))):today;$$('[data-task-view]').forEach(b=>b.classList.toggle('active',b.dataset.taskView===taskView));let listHtml='';
+function toggleTaskDay(id, btn){
+  const body = document.getElementById('tday-' + id);
+  if (!body) return;
+  const hidden = body.classList.toggle('hidden');
+  const lbl = btn.querySelector('.tday-lbl');
+  if (lbl) lbl.textContent = (hidden ? '▸ ' : '▾ ') + lbl.textContent.replace(/^[▸▾]\s*/, '');
+}
+function toggleTaskSteps(id, btn){
+  const box = document.getElementById('tsteps-' + id);
+  if (!box) return;
+  const hidden = box.classList.toggle('hidden');
+  const count = box.querySelectorAll('.task-step').length;
+  btn.textContent = `${count} steps ${hidden ? '▾' : '▴'}`;
+}
+let taskView='today';let moveTask=null;let taskNoticeTimers=[];function isoDate(d){let y=d.getFullYear(),m=String(d.getMonth()+1).padStart(2,'0'),day=String(d.getDate()).padStart(2,'0');return `${y}-${m}-${day}`}function weekStart(d){let x=new Date(d);x.setHours(12,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return x}function nextRoutineDate(task){let d=new Date(todayISO()+'T12:00:00'),base=new Date((task.due||todayISO())+'T12:00:00');if(task.repeat==='weekly'){let offset=(base.getDay()-d.getDay()+7)%7;d.setDate(d.getDate()+offset)}return isoDate(d)}function taskOccurrenceList(task,from,to){let results=[],start=new Date(from+'T12:00:00'),end=new Date(to+'T12:00:00'),base=new Date((task.due||todayISO())+'T12:00:00');start.setDate(start.getDate()-7);for(let d=new Date(start);d<=end;d.setDate(d.getDate()+1)){let source=isoDate(d);if(source<isoDate(base))continue;if(task.repeat==='once'&&source!==isoDate(base))continue;if(task.repeat==='weekdays'&&(d.getDay()===0||d.getDay()===6))continue;if(task.repeat==='weekly'&&d.getDay()!==base.getDay())continue;if(task.repeat==='monthly'){let dim=new Date(d.getFullYear(),d.getMonth()+1,0).getDate();if(d.getDate()!==Math.min(base.getDate(),dim))continue;}let override=(task.overrides||[]).find(o=>o.from===source),date=override?override.to:source;if(date>=from&&date<=to&&(task.skippedDates||[]).indexOf(source)<0)results.push({task,source,date,done:task.repeat==='once'?!!task.done:(task.doneDates||[]).includes(source)})}return results}function taskMarkup(o){let t=o.task,checkId=`${t.id}-${o.source}`.replace(/[^a-zA-Z0-9_-]/g,'_');return `<article class="task-card ${o.done?'completed':''}"><input class="taskcheck" type="checkbox" data-task-complete="${esc(t.id)}" data-source-date="${o.source}" ${o.done?'checked':''} aria-label="Mark ${esc(t.title)} complete"><div class="task-content"><div class="task-main"><div class="task-content"><div class="task-title">${esc(t.title)}</div><div class="task-meta">${esc(t.kind)} · <span class="task-date-label">${new Date(o.date+'T12:00:00').toLocaleDateString('en',{weekday:'short',month:'short',day:'numeric'})}</span>${t.repeat!=='once'?' · '+(t.repeat==='daily'?'Daily':'Weekly'):''}</div></div></div>${(t.steps||[]).length?`<div class="task-steps hidden" id="tsteps-${checkId}">${t.steps.map((step,i)=>`<label class="task-step"><input type="checkbox" data-task-step="${esc(t.id)}" data-step-index="${i}" ${step.done?'checked':''}><span>${esc(step.text)}</span></label>`).join('')}</div>`:''}<div class="task-tools"><button type="button" class="speak-btn" onclick="speakText(this.dataset.s)" data-s="${esc(t.title)}">🔊 Read</button>${(t.steps||[]).length?`<button type="button" class="task-tool" onclick="toggleTaskSteps('${checkId}',this)">${t.steps.length} steps ▾</button>`:''}<button class="task-tool parent-only" data-task-action="move" data-task-id="${esc(t.id)}" data-source-date="${o.source}">Move</button>${t.repeat!=='once'?`<button class="task-tool parent-only" data-task-action="skip" data-task-id="${esc(t.id)}" data-source-date="${o.source}">Skip</button>`:''}${t.kind==='Video'?`<button type="button" class="task-tool" onclick="switchView('videos')">🎬 Open Weekend projects →</button>`:''}</div></div></article>`}function scheduleTaskNotices(){taskNoticeTimers.forEach(clearTimeout);taskNoticeTimers=[];if(!('Notification'in window)||Notification.permission!=='granted')return;let now=new Date(),from=todayISO(),endDate=new Date();endDate.setDate(endDate.getDate()+14);let end=isoDate(endDate),sent=JSON.parse(localStorage.getItem('bp-notices-sent')||'[]');for(let t of tasks){if(t.reminder==='off'||!t.reminder)continue;for(let o of taskOccurrenceList(t,from,end)){let due=new Date(o.date+'T'+(t.reminderTime||'09:00')+':00');if(t.reminder==='day-before')due.setDate(due.getDate()-1);if(due<=now||due-now>2147480000)continue;let key=t.id+'-'+o.source+'-'+t.reminder;if(sent.includes(key))continue;let timer=setTimeout(()=>{if(Notification.permission==='granted'){new Notification('Parent reminder · Isabella’s plan',{body:t.title+' · '+new Date(o.date+'T12:00:00').toLocaleDateString('en',{weekday:'long',month:'short',day:'numeric'})});sent.push(key);localStorage.setItem('bp-notices-sent',JSON.stringify(sent))}},due-now);taskNoticeTimers.push(timer)}}}function renderTasks(){let now=new Date(),today=todayISO(),start=taskView==='week'?isoDate(weekStart(now)):today,end=taskView==='week'?isoDate(new Date(weekStart(now).setDate(weekStart(now).getDate()+6))):today;$$('[data-task-view]').forEach(b=>b.classList.toggle('active',b.dataset.taskView===taskView));let listHtml='';
 if(taskView==='routines'){
   const rec=tasks.filter(t=>t.repeat!=='once');
   const rLabel={daily:'Every day',weekdays:'Weekdays (Mon–Fri)',weekly:'Every week',monthly:'Every month'};
@@ -573,8 +690,9 @@ if(taskView==='routines'){
   const byDate={};
   occ.forEach(o=>{(byDate[o.date]=byDate[o.date]||[]).push(o);});
   listHtml=Object.entries(byDate).map(([d,items])=>{
-    const lbl=d===today?'Today · '+new Date(d+'T12:00:00').toLocaleDateString('en',{weekday:'short',month:'short',day:'numeric'}):new Date(d+'T12:00:00').toLocaleDateString('en',{weekday:'long',month:'short',day:'numeric'});
-    return `<div style="margin-bottom:10px"><div style="font-size:14px;font-weight:800;color:#574bc7;text-transform:uppercase;letter-spacing:.5px;margin:6px 0">${lbl}</div><div style="display:grid;gap:8px">${items.map(taskMarkup).join('')}</div></div>`;
+    const isToday=d===today;
+    const lbl=isToday?'Today · '+new Date(d+'T12:00:00').toLocaleDateString('en',{weekday:'short',month:'short',day:'numeric'}):new Date(d+'T12:00:00').toLocaleDateString('en',{weekday:'long',month:'short',day:'numeric'});
+    return `<div class="task-acc"><button type="button" class="task-acc-head" onclick="toggleTaskDay('${d}',this)"><span class="tday-lbl" style="color:var(--ink);font-weight:700">${isToday?'▾ ':'▸ '}${lbl}</span><span>${items.length} ${items.length===1?'task':'tasks'}</span></button><div class="task-acc-body ${isToday?'':'hidden'}" id="tday-${d}">${items.map(taskMarkup).join('')}</div></div>`;
   }).join('')||`<div class="task-empty">Nothing scheduled this week yet.</div>`;
 }else{
   const occ=tasks.flatMap(t=>taskOccurrenceList(t,start,end)).sort((a,b)=>a.date.localeCompare(b.date));
@@ -841,6 +959,80 @@ function switchView(view){
   window.scrollTo({top:0,behavior:'smooth'});
 }
 
+var sixMonthPlan = [
+  { short: 'Dec', title: 'Dec 2026 · Cozy Daily Rhythm', focus: 'Make 19:30 word cards + 20:00–20:30 reading feel calm and predictable.', b1: 'Elephant & Piggie, Biscuit (familiar favorites)', b2: 'Pete the Cat (rhythmic read-together)', b1Cat: 'stage1', b2Cat: 'interests', cards: 'Read 5–8 cards aloud together', coaching: 'Before reading (1 min): guess what happens from the cover.', project: 'Ep 1 · What is pitch in music?', epId: 'ep1' },
+  { short: 'Jan', title: 'Jan 2027 · Confidence & Sight Words', focus: 'Build smooth reading on familiar books and everyday words.', b1: 'Bob Books / Usborne First Reading / Elephant & Piggie', b2: 'Little Bear or Pete the Cat (read dialogue lines)', b1Cat: 'stage1', b2Cat: 'stage2', cards: 'Make 1–2 silly sentences from 5–8 cards', coaching: '1-sentence spoken recap right after Book 2.', project: 'Ep 2 · Fast & slow + Ep 6 · Sink or Float?', epId: 'ep2' },
+  { short: 'Feb', title: 'Feb 2027 · Phonics Blending', focus: 'Gently sound out unfamiliar words instead of guessing.', b1: 'Re-read favorites with expressive character voices', b2: 'Frog and Toad (short funny stories)', b1Cat: 'stage1', b2Cat: 'stage2', cards: '5 familiar cards + 2–3 words from her books', coaching: 'Pause 3 sec on 2–3 tricky words per page to blend.', project: 'Ep 3 · Loud & soft + Ep 7 · Sound vibrations', epId: 'ep3' },
+  { short: 'Mar', title: 'Mar 2027 · 2-Minute Story Retells', focus: 'Remember and explain story events in her own words.', b1: 'Confident reading of short picture books', b2: 'Charlie and Lola or Henry and Mudge (1–2 chapters)', b1Cat: 'stage1', b2Cat: 'stage2', cards: 'Pick 1 card and tell a 1-sentence mini-story', coaching: '2-minute retell (beginning, middle, end) + 1 caption.', project: 'Ep 4–5 · Steady beat + Ep 8 · Water & air', epId: 'ep4' },
+  { short: 'Apr', title: 'Apr 2027 · Early Chapter Bridges', focus: 'Carry one story across 2–3 nights without losing the thread.', b1: 'Longer picture books or early readers (10–15 min)', b2: 'Mercy Watson or Henry and Mudge (1–2 chapters/night)', b1Cat: 'stage1', b2Cat: 'stage3', cards: '10-min warm-up; spot card words inside her book', coaching: 'Ask "What happened last night?" before tonight’s chapter.', project: 'Ep 9 · Mini-demo + 60-sec Book Review clip', epId: 'ep9' },
+  { short: 'May', title: 'May 2027 · Independent Voice & Curiosity', focus: 'Combine confident reading with clear, joyful speaking.', b1: 'Favorite early readers read smoothly aloud', b2: 'Mercy Watson or Magic Tree House (parent read-aloud)', b1Cat: 'stage1', b2Cat: 'stage3', cards: 'Keep the 10-min daily habit light and relaxed', coaching: 'Share her favorite part and explain why she liked it.', project: 'Ep 10 · Season finale & 6-month celebration!', epId: 'ep10' }
+];
+var activeSixMonthIdx = Math.max(0, Math.min(5, Number(localStorage.getItem('sk-active-6m') || 0)));
+var sixMonthDone = JSON.parse(localStorage.getItem('sk-done-6m') || '{}');
+function selectSixMonth(idx){
+  activeSixMonthIdx = idx;
+  localStorage.setItem('sk-active-6m', String(idx));
+  renderSixMonthPlan();
+  if (typeof buildSubjectPage === 'function' && $('.shell')?.dataset?.activeView === 'lessons') buildSubjectPage('English');
+}
+function toggleSixMonthDone(idx){
+  sixMonthDone[idx] = !sixMonthDone[idx];
+  save('sk-done-6m', sixMonthDone);
+  renderSixMonthPlan();
+  toast(sixMonthDone[idx] ? '🌟 Marked explored!' : 'Unmarked');
+}
+function openSeriesCategory(cat){
+  const p = document.getElementById('rp-series-panel');
+  const b = document.getElementById('rp-series-toggle');
+  if (p && p.classList.contains('hidden')) {
+    p.classList.remove('hidden');
+    if (b) b.textContent = '✕ Hide Series Library';
+  }
+  const pill = document.querySelector(`.rp-filter-pill[onclick*="'${cat}'"]`);
+  filterBookSeries(cat, pill);
+  p?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+function openMonthWeekendProject(epId){
+  switchView('videos');
+  if (epId && typeof selectVideoEpisode === 'function') selectVideoEpisode(epId);
+}
+function toggleBookSeriesLibrary(){
+  const p = document.getElementById('rp-series-panel');
+  const b = document.getElementById('rp-series-toggle');
+  if(!p) return;
+  const hidden = p.classList.toggle('hidden');
+  if(b) b.textContent = hidden ? '📚 Book Series Library' : '✕ Hide Series Library';
+}
+function filterBookSeries(cat, btn){
+  document.querySelectorAll('.rp-filter-pill').forEach(x => x.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+  document.querySelectorAll('[data-series-cat]').forEach(col => {
+    col.classList.toggle('hidden', cat !== 'all' && col.dataset.seriesCat !== cat);
+  });
+}
+function renderSixMonthPlan(){
+  const tabs = document.getElementById('rp-6m-tabs');
+  const detail = document.getElementById('rp-6m-detail');
+  const prog = document.getElementById('rp-6m-progress');
+  if (!tabs || !detail) return;
+  const doneCount = sixMonthPlan.filter((_, i) => !!sixMonthDone[i]).length;
+  if (prog) prog.textContent = `${doneCount} / 6 months`;
+  tabs.innerHTML = sixMonthPlan.map((m, i) => `<button type="button" class="btn ${i === activeSixMonthIdx ? 'primary' : 'light'} small" onclick="selectSixMonth(${i})">${sixMonthDone[i] ? '✓ ' : ''}${esc(m.short)}</button>`).join('');
+  const cur = sixMonthPlan[activeSixMonthIdx] || sixMonthPlan[0];
+  const isDone = !!sixMonthDone[activeSixMonthIdx];
+  detail.innerHTML = `<div style="padding:14px;border-radius:12px;border:1px solid var(--line);background:#faf9ff;display:grid;gap:10px">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <div><strong style="font-size:15px">${esc(cur.title)}</strong><div class="sub" style="margin-top:2px">${esc(cur.focus)}</div><div class="sub" style="margin-top:2px;color:#5d52cf">Multi-book series · rotate 2 books/session from her home shelf (~40–48 books/month)</div></div>
+      <button type="button" class="btn ${isDone ? 'light' : 'primary'} small" onclick="toggleSixMonthDone(${activeSixMonthIdx})">${isDone ? '✓ Explored' : 'Mark explored'}</button>
+    </div>
+    <div class="rp-prompt-grid">
+      <div class="rp-prompt-card"><strong>📖 Book 1 (Comfort ideas)</strong><p>${esc(cur.b1)}</p><button type="button" class="btn light small" style="margin-top:6px" onclick="openSeriesCategory('${cur.b1Cat || 'stage1'}')">See 5 series →</button></div>
+      <div class="rp-prompt-card"><strong>📚 Book 2 (Shared ideas)</strong><p>${esc(cur.b2)}</p><button type="button" class="btn light small" style="margin-top:6px" onclick="openSeriesCategory('${cur.b2Cat || 'stage2'}')">See 5 series →</button></div>
+      <div class="rp-prompt-card"><strong>🃏 Word Cards &amp; Coaching</strong><p>${esc(cur.cards)} · ${esc(cur.coaching)}</p></div>
+      <div class="rp-prompt-card"><strong>🎬 Weekend Project</strong><p>${esc(cur.project)}</p><button type="button" class="btn light small" style="margin-top:6px" onclick="openMonthWeekendProject('${cur.epId || 'ep1'}')">Open ${esc((cur.epId || 'ep1').toUpperCase())} →</button></div>
+    </div>
+  </div>`;
+}
 let wordCardSetIdx = 0;
 const wordCardSets = [
   ['sun', 'moon', 'jump', 'bright', 'share', 'listen'],
@@ -867,7 +1059,17 @@ function toggleTonightWordCards(){
   }
   act.done = !act.done;
   save('sk-study-plan', plan);
-  renderAll();
+  if (!localStorage.getItem("sk-move-films-sun-v1")) {
+  try {
+    const sun = nextWeekdayISO(0);
+    tasks.forEach(t => {
+      if (/Film Ep/i.test(t.title || "")) t.due = sun;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-move-films-sun-v1", "1");
+  } catch(e) {}
+}
+renderAll();
   buildSubjectPage('English');
   toast(act.done ? '🃏 Word cards marked done tonight!' : 'Word cards unchecked for tonight');
 }
@@ -875,14 +1077,148 @@ function addEnglishGuideToPlan(title, detail){
   const day=days[worldSelectedDay],p=planDay(day);
   p.activities.push({id:'eng-'+Date.now(),subject:'English',title,detail,duration:15,time:'20:00–20:15',period:'evening',done:false});
   save('sk-study-plan',plan);
-  renderAll();
+  if (!localStorage.getItem("sk-move-films-sun-v1")) {
+  try {
+    const sun = nextWeekdayISO(0);
+    tasks.forEach(t => {
+      if (/Film Ep/i.test(t.title || "")) t.due = sun;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-move-films-sun-v1", "1");
+  } catch(e) {}
+}
+renderAll();
   toast('📚 Added "'+title+'" to '+day+'!');
 }
-function buildSubjectPage(subject){let laterMathIdeas={'Algebra':'Notice a missing number in a simple pattern.','Angles':'Spot corners and compare wide and narrow turns.','Circles and Composite Figures':'Build a picture from circles and other shapes.','Fractions':'Share objects into equal halves and quarters.','Gap and Difference Strategies':'Compare two groups and find how many more.','Model Drawing Strategies':'Draw a quick picture to show a story problem.','Number Patterns':'Find what changes and continue a number pattern.','Number × Value Strategies':'Explore equal groups with counters or toys.','Parallel and Perpendicular Lines':'Find straight, crossing, and side-by-side lines in pictures.','Percentage':'Notice that percent means parts out of 100; save for later.','Pie Charts':'Use a simple picture chart to compare favorite things.'};let english=subject==='English',title=english?'English':'Mathematics',emoji=english?'📚':'🔢',topics=english?[...modules.english.map((m,i)=>({title:m[0],detail:['Blend sounds and read familiar short words.','Read familiar words in short sentences.','Talk about characters, setting, and story events.','Write a complete sentence with an ending mark.','Retell a story and explain a new word.'][i],done:m[1]})),{title:'Reading between the lines',detail:'Use story clues to make a simple inference.',tag:'Stretch idea'},{title:'Figurative language',detail:'Notice comparisons, similes, and playful descriptions.',tag:'Stretch idea'},{title:'Public speaking',detail:'Explain an idea clearly in her own words.',tag:'Stretch idea'}]:[...modules.math.map((m,i)=>({title:m[0],detail:['Use objects to act out adding and taking away.','Find number pairs that make 10.','Build a number with tens and ones.','Describe shapes and continue patterns.','Compare lengths with blocks and real objects.'][i],done:m[1]})),...['Algebra','Angles','Circles and Composite Figures','Fractions','Gap and Difference Strategies','Model Drawing Strategies','Number Patterns','Number × Value Strategies','Parallel and Perpendicular Lines','Percentage','Pie Charts'].map(t=>({title:t,detail:laterMathIdeas[t],tag:'Explore later'}))];$('#subject-banner').innerHTML=`<span class="subject-emoji">${emoji}</span><div><h3>${english ? "Isabella’s English Routine" : "Isabella’s " + title + " skill level"}</h3><p>${english?'Her own books at home, daily word cards, and parent coaching':'Math topics explored step by step · age 6'}</p></div>`;let topicCards=list=>`<div class="subject-topic-list">${list.map(t=>`<div class="subject-topic"><span class="topic-icon">${english?'📘':'🔢'}</span><span><strong>${esc(t.title)}</strong><small>${esc(t.detail)}</small></span><span class="label ${t.done?'green':t.tag?'peach':''}">${t.done?'Explored':t.tag||'Try'}</span></div>`).join('')}</div>`;$('#subject-lessons').innerHTML=english?(()=>{const wcAct=getTonightWordCardsActivity();const wcDone=!!(wcAct&&wcAct.done);const isWkday=[1,2,3,4,5].includes(new Date().getDay());const wcTime=isWkday?'19:30':'20:00';return `<section class="card" style="margin-bottom:14px;box-shadow:none;background:#faf9ff"><div class="cardhead" style="margin-bottom:10px"><div><h3 style="margin:0;font-size:16px">📚 Parent English Coaching Guide</h3><div class="sub">Simple 10–20 min coaching using Isabella’s own books at home — no book catalog needed</div></div><button type="button" class="btn light small" onclick="switchView('reading-plan')">Open Reading plan</button></div><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid var(--line);margin-bottom:12px"><div><strong style="font-size:14px">🃏 Tonight’s Word Cards (${wcTime})</strong><div class="sub" style="margin-top:3px">Read 5–8 cards</div></div><button type="button" class="btn ${wcDone?'light':'primary'} small" onclick="toggleTonightWordCards()">${wcDone?'✓ Done tonight':'Mark done ('+wcTime+')'}</button></div><div class="subject-topic-list"><div class="subject-topic"><span class="topic-icon">1️⃣</span><span><strong>Before reading (1 min)</strong><small>Look at the cover or first picture of her book together and guess what happens.</small></span><span class="label">Warm-up</span></div><div class="subject-topic"><span class="topic-icon">2️⃣</span><span><strong>During reading (Phonics)</strong><small>Pause on 2–3 tricky words on the page and sound them out together slowly.</small></span><span class="label blue">Blend</span></div><div class="subject-topic"><span class="topic-icon">3️⃣</span><span><strong>After reading (2-Min Retell)</strong><small>Ask Isabella to tell you the beginning, middle, and end in her own words.</small></span><span class="label green">Retell</span></div></div></section><div class="eng-guide-grid"><article class="eng-guide-card"><span class="label green" style="width:max-content">After Reading</span><h3>🗣️ 2-Minute Story Retell</h3><p>After reading one of her books at home, ask Isabella to tell you the beginning, middle, and end in her own words.</p><button type="button" class="btn light small" style="width:max-content" onclick="addEnglishGuideToPlan('2-minute story retell','Retell beginning, middle, and end from her book')">＋ Add to Today’s Plan</button></article><article class="eng-guide-card"><span class="label blue" style="width:max-content">10 min</span><h3>🔤 Phonics &amp; Sound Blending</h3><p>Spot 2–3 tricky words on a page of her physical book and sound them out slowly together.</p><button type="button" class="btn light small" style="width:max-content" onclick="addEnglishGuideToPlan('Phonics &amp; sound blending','Sound out 2–3 new words on a page together')">＋ Add to Today’s Plan</button></article><article class="eng-guide-card"><span class="label peach" style="width:max-content">Weekend Tie-In</span><h3>✍️ 1-Sentence Picture Caption</h3><p>Draw a quick picture from today’s book, write 1 simple sentence, or explain a favorite part out loud for her weekend video.</p><button type="button" class="btn light small" style="width:max-content" onclick="addEnglishGuideToPlan('1-sentence picture caption','Draw a story picture and write 1 sentence')">＋ Add to Today’s Plan</button></article></div>`})():`<section class="subject-topic-section"><h3>Hands-on foundations · age 6</h3>${topicCards(topics.filter(t=>!t.tag))}</section><section class="subject-topic-section"><h3>More ideas to explore later</h3><p class="subject-note">These stay here for reference and can be introduced when they feel right.</p>${topicCards(topics.filter(t=>t.tag))}</section><p class="subject-note">Progress is a gentle record of activities explored together, not a test or fixed level.</p>`;$$('[data-plan-subject]').forEach(b=>b.onclick=()=>{switchView('tasks');$('#add-task-open').click();$('#task-title-input').value=b.dataset.planTitle;$('#task-kind').value=b.dataset.planSubject;$('#task-repeat').value='once';$('#task-date').value=todayISO()});$$('[data-goto="videos"]').forEach(b=>b.onclick=()=>switchView('videos'))}function setSubjectTab(tab){$$('[data-subject-tab]').forEach(b=>b.classList.toggle('active',b.dataset.subjectTab===tab));['lessons','vocabulary','worksheets','videos'].forEach(x=>{const el=$('#subject-'+x);if(el)el.classList.toggle('hidden',x!==tab)})}function setLessonSubjectView(subject){let selected='English';if($('#lesson-page-title'))$('#lesson-page-title').textContent='English';if($('#lesson-page-subtitle'))$('#lesson-page-subtitle').textContent='Parent coaching, word cards, and physical-book prompts for Isabella.';if($('#subject-page'))$('#subject-page').classList.add('active');buildSubjectPage(selected);setSubjectTab('lessons');const lt=document.querySelector('[data-subject-tab="lessons"]');if(lt)lt.textContent='Parent Guide';$$('.journey-nav-subject').forEach(b=>b.classList.toggle('active',b.dataset.journeySubject===selected))}$$('[data-subject-tab]').forEach(b=>b.onclick=()=>setSubjectTab(b.dataset.subjectTab));$$('[data-lesson-filter]').forEach(b=>b.onclick=()=>setLessonSubjectView(b.dataset.lessonFilter));$$('.nav [data-view]').forEach(b=>b.onclick=()=>switchView(b.dataset.view));$$('[data-goto]').forEach(b=>b.onclick=()=>{if(b.dataset.goto==='lessons')setLessonSubjectView('all');switchView(b.dataset.goto)});const defaultActivitySchedules={Piano:[{day:'Monday',time:'16:30–17:30',detail:'Piano practice'},{day:'Tuesday',time:'16:30–17:30',detail:'Piano practice'}],Tennis:[{day:'Wednesday',time:'16:30–17:30',detail:'Tennis practice'},{day:'Friday',time:'16:30–17:30',detail:'Tennis practice'}],Swimming:[{day:'Thursday',time:'16:00–17:30',detail:'Swimming'},{day:'Saturday',time:'16:00–17:30',detail:'Swimming'}]};let activitySchedules=JSON.parse(localStorage.getItem('sk-activities')||'null')||defaultActivitySchedules;if(!localStorage.getItem('sk-thu-swim-v1')){activitySchedules.Swimming=activitySchedules.Swimming||[];if(!activitySchedules.Swimming.some(x=>x.day==='Thursday'))activitySchedules.Swimming.unshift({day:'Thursday',time:'16:00–17:30',detail:'Swimming'});save('sk-activities',activitySchedules);localStorage.setItem('sk-thu-swim-v1','1');}const worldStudySchedule={Monday:[{name:'English',time:'20:00–21:00',detail:'Evening learning time'}],Thursday:[{name:'English',time:'20:00–21:00',detail:'Evening learning time'}]};function worldScheduleFor(day){const icons={School:'🏫',Piano:'🎹',Tennis:'🎾',Swimming:'🏊',Reading:'📚',English:'🃏'};const short=({Monday:'Mon',Tuesday:'Tue',Wednesday:'Wed',Thursday:'Thu',Friday:'Fri',Saturday:'Sat',Sunday:'Sun'})[day]||day;const school=['Monday','Tuesday','Wednesday','Thursday','Friday'].includes(day)?[{name:'School',time:'08:00–16:00',detail:'School day',icon:icons.School}]:[];const activities=Object.entries(activitySchedules).flatMap(([name,items])=>items.filter(x=>x.day===day).map(x=>({...x,name,icon:icons[name]||'🌟'})));const planned=planDay(short).activities.filter(a=>a.subject==='English'||a.subject==='Reading').map(a=>({name:a.subject==='Reading'?'Reading':'Word cards',time:a.time||'20:00–20:10',detail:a.detail||a.title,icon:a.subject==='Reading'?icons.Reading:icons.English}));return [...school,...activities,...planned].sort((a,b)=>a.time.localeCompare(b.time))};function addActivitySlot(name){const day=prompt(`Which day for ${name}? (e.g., Thursday)`,"Thursday");if(!day||!day.trim())return;const time=prompt(`Time for ${name}? (e.g., 16:30–17:30)`,"16:30–17:30");if(!time||!time.trim())return;activitySchedules[name]=activitySchedules[name]||[];activitySchedules[name].push({day:day.trim(),time:time.trim(),detail:name+" practice"});save("sk-activities",activitySchedules);renderActivitySchedule();renderCalendar();toast("📅 Added "+name+" on "+day.trim())}
+function buildSubjectPage(subject){let laterMathIdeas={'Algebra':'Notice a missing number in a simple pattern.','Angles':'Spot corners and compare wide and narrow turns.','Circles and Composite Figures':'Build a picture from circles and other shapes.','Fractions':'Share objects into equal halves and quarters.','Gap and Difference Strategies':'Compare two groups and find how many more.','Model Drawing Strategies':'Draw a quick picture to show a story problem.','Number Patterns':'Find what changes and continue a number pattern.','Number × Value Strategies':'Explore equal groups with counters or toys.','Parallel and Perpendicular Lines':'Find straight, crossing, and side-by-side lines in pictures.','Percentage':'Notice that percent means parts out of 100; save for later.','Pie Charts':'Use a simple picture chart to compare favorite things.'};let english=subject==='English',title=english?'English':'Mathematics',emoji=english?'📚':'🔢',topics=english?[...modules.english.map((m,i)=>({title:m[0],detail:['Blend sounds and read familiar short words.','Read familiar words in short sentences.','Talk about characters, setting, and story events.','Write a complete sentence with an ending mark.','Retell a story and explain a new word.'][i],done:m[1]})),{title:'Reading between the lines',detail:'Use story clues to make a simple inference.',tag:'Stretch idea'},{title:'Figurative language',detail:'Notice comparisons, similes, and playful descriptions.',tag:'Stretch idea'},{title:'Public speaking',detail:'Explain an idea clearly in her own words.',tag:'Stretch idea'}]:[...modules.math.map((m,i)=>({title:m[0],detail:['Use objects to act out adding and taking away.','Find number pairs that make 10.','Build a number with tens and ones.','Describe shapes and continue patterns.','Compare lengths with blocks and real objects.'][i],done:m[1]})),...['Algebra','Angles','Circles and Composite Figures','Fractions','Gap and Difference Strategies','Model Drawing Strategies','Number Patterns','Number × Value Strategies','Parallel and Perpendicular Lines','Percentage','Pie Charts'].map(t=>({title:t,detail:laterMathIdeas[t],tag:'Explore later'}))];$('#subject-banner').innerHTML=`<span class="subject-emoji">${emoji}</span><div><h3>${english ? "Isabella’s English Routine" : "Isabella’s " + title + " skill level"}</h3><p>${english?'Her own books at home, daily word cards, and parent coaching':'Math topics explored step by step · age 6'}</p></div>`;let topicCards=list=>`<div class="subject-topic-list">${list.map(t=>`<div class="subject-topic"><span class="topic-icon">${english?'📘':'🔢'}</span><span><strong>${esc(t.title)}</strong><small>${esc(t.detail)}</small></span><span class="label ${t.done?'green':t.tag?'peach':''}">${t.done?'Explored':t.tag||'Try'}</span></div>`).join('')}</div>`;$('#subject-lessons').innerHTML=english?(()=>{const wcAct=getTonightWordCardsActivity();const wcDone=!!(wcAct&&wcAct.done);const isWkday=[1,2,3,4,5].includes(new Date().getDay());const wcTime=isWkday?'19:30':'20:00';return `<section class="card" style="margin-bottom:14px;box-shadow:none;background:#faf9ff"><div class="cardhead" style="margin-bottom:10px"><div><h3 style="margin:0;font-size:16px">📚 Parent English Coaching Guide</h3><div class="sub">Simple 10–20 min coaching using Isabella’s own books at home — no book catalog needed</div></div><button type="button" class="btn light small" onclick="switchView('reading-plan')">Open Reading plan</button></div><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:11px 14px;border-radius:12px;background:#f3f0ff;border:1px solid #dfd7fb;margin-bottom:12px"><div><strong style="font-size:13px;color:#4f3cb8">🗓️ ${esc(sixMonthPlan[activeSixMonthIdx].short)} · ${esc(sixMonthPlan[activeSixMonthIdx].title)}</strong><div class="sub" style="margin-top:2px">${esc(sixMonthPlan[activeSixMonthIdx].coaching)}</div></div><button type="button" class="btn light small" onclick="switchView('reading-plan')">View Reading Journey</button></div><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid var(--line);margin-bottom:12px"><div><strong style="font-size:14px">🃏 Tonight’s Word Cards (${wcTime})</strong><div class="sub" style="margin-top:3px">Read 5–8 cards</div></div><button type="button" class="btn ${wcDone?'light':'primary'} small" onclick="toggleTonightWordCards()">${wcDone?'✓ Done tonight':'Mark done ('+wcTime+')'}</button></div><div class="subject-topic-list"><div class="subject-topic"><span class="topic-icon">1️⃣</span><span><strong>Before reading (1 min)</strong><small>Look at the cover or first picture of her book together and guess what happens.</small></span><span class="label">Warm-up</span></div><div class="subject-topic"><span class="topic-icon">2️⃣</span><span><strong>During reading (Phonics)</strong><small>Pause on 2–3 tricky words on the page and sound them out together slowly.</small></span><span class="label blue">Blend</span></div><div class="subject-topic"><span class="topic-icon">3️⃣</span><span><strong>After reading (2-Min Retell)</strong><small>Ask Isabella to tell you the beginning, middle, and end in her own words.</small></span><span class="label green">Retell</span></div></div></section><div class="eng-guide-grid"><article class="eng-guide-card"><span class="label green" style="width:max-content">After Reading</span><h3>🗣️ 2-Minute Story Retell</h3><p>After reading one of her books at home, ask Isabella to tell you the beginning, middle, and end in her own words.</p><button type="button" class="btn light small" style="width:max-content" onclick="addEnglishGuideToPlan('2-minute story retell','Retell beginning, middle, and end from her book')">＋ Add to Today’s Plan</button></article><article class="eng-guide-card"><span class="label blue" style="width:max-content">10 min</span><h3>🔤 Phonics &amp; Sound Blending</h3><p>Spot 2–3 tricky words on a page of her physical book and sound them out slowly together.</p><button type="button" class="btn light small" style="width:max-content" onclick="addEnglishGuideToPlan('Phonics &amp; sound blending','Sound out 2–3 new words on a page together')">＋ Add to Today’s Plan</button></article><article class="eng-guide-card"><span class="label peach" style="width:max-content">Weekend Tie-In</span><h3>✍️ 1-Sentence Picture Caption</h3><p>Draw a quick picture from today’s book, write 1 simple sentence, or explain a favorite part out loud for her weekend video.</p><button type="button" class="btn light small" style="width:max-content" onclick="addEnglishGuideToPlan('1-sentence picture caption','Draw a story picture and write 1 sentence')">＋ Add to Today’s Plan</button></article></div>`})():`<section class="subject-topic-section"><h3>Hands-on foundations · age 6</h3>${topicCards(topics.filter(t=>!t.tag))}</section><section class="subject-topic-section"><h3>More ideas to explore later</h3><p class="subject-note">These stay here for reference and can be introduced when they feel right.</p>${topicCards(topics.filter(t=>t.tag))}</section><p class="subject-note">Progress is a gentle record of activities explored together, not a test or fixed level.</p>`;$$('[data-plan-subject]').forEach(b=>b.onclick=()=>{switchView('tasks');$('#add-task-open').click();$('#task-title-input').value=b.dataset.planTitle;$('#task-kind').value=b.dataset.planSubject;$('#task-repeat').value='once';$('#task-date').value=todayISO()});$$('[data-goto="videos"]').forEach(b=>b.onclick=()=>switchView('videos'))}function setSubjectTab(tab){$$('[data-subject-tab]').forEach(b=>b.classList.toggle('active',b.dataset.subjectTab===tab));['lessons','vocabulary','worksheets','videos'].forEach(x=>{const el=$('#subject-'+x);if(el)el.classList.toggle('hidden',x!==tab)})}function setLessonSubjectView(subject){let selected='English';if($('#lesson-page-title'))$('#lesson-page-title').textContent='English';if($('#lesson-page-subtitle'))$('#lesson-page-subtitle').textContent='Parent coaching, word cards, and physical-book prompts for Isabella.';if($('#subject-page'))$('#subject-page').classList.add('active');buildSubjectPage(selected);setSubjectTab('lessons');const lt=document.querySelector('[data-subject-tab="lessons"]');if(lt)lt.textContent='Parent Guide';$$('.journey-nav-subject').forEach(b=>b.classList.toggle('active',b.dataset.journeySubject===selected))}$$('[data-subject-tab]').forEach(b=>b.onclick=()=>setSubjectTab(b.dataset.subjectTab));$$('[data-lesson-filter]').forEach(b=>b.onclick=()=>setLessonSubjectView(b.dataset.lessonFilter));$$('.nav [data-view]').forEach(b=>b.onclick=()=>switchView(b.dataset.view));$$('[data-goto]').forEach(b=>b.onclick=()=>{if(b.dataset.goto==='lessons')setLessonSubjectView('all');switchView(b.dataset.goto)});const defaultActivitySchedules={Piano:[{day:'Monday',time:'16:30–17:30',detail:'Piano practice'},{day:'Tuesday',time:'16:30–17:30',detail:'Piano practice'}],Tennis:[{day:'Wednesday',time:'16:30–17:30',detail:'Tennis practice'},{day:'Friday',time:'16:30–17:30',detail:'Tennis practice'}],Swimming:[{day:'Thursday',time:'16:00–17:30',detail:'Swimming'},{day:'Saturday',time:'16:00–17:30',detail:'Swimming'}]};let activitySchedules=JSON.parse(localStorage.getItem('sk-activities')||'null')||defaultActivitySchedules;if(!localStorage.getItem('sk-thu-swim-v1')){activitySchedules.Swimming=activitySchedules.Swimming||[];if(!activitySchedules.Swimming.some(x=>x.day==='Thursday'))activitySchedules.Swimming.unshift({day:'Thursday',time:'16:00–17:30',detail:'Swimming'});save('sk-activities',activitySchedules);localStorage.setItem('sk-thu-swim-v1','1');}const worldStudySchedule={Monday:[{name:'English',time:'20:00–21:00',detail:'Evening learning time'}],Thursday:[{name:'English',time:'20:00–21:00',detail:'Evening learning time'}]};function worldScheduleFor(day){const icons={School:'🏫',Piano:'🎹',Tennis:'🎾',Swimming:'🏊',Reading:'📚',English:'🃏',Math:'🧮'};const short=({Monday:'Mon',Tuesday:'Tue',Wednesday:'Wed',Thursday:'Thu',Friday:'Fri',Saturday:'Sat',Sunday:'Sun'})[day]||day;const school=['Monday','Tuesday','Wednesday','Thursday','Friday'].includes(day)?[{name:'School',time:'08:00–16:00',detail:'School day',icon:icons.School}]:[];const activities=Object.entries(activitySchedules).flatMap(([name,items])=>items.filter(x=>x.day===day).map(x=>({...x,name,icon:icons[name]||'🌟'})));const planned=planDay(short).activities.filter(a=>a.subject==='English'||a.subject==='Reading'||a.subject==='Math').map(a=>({name:a.subject==='Reading'?'Reading':a.subject==='Math'?'Math':'Word cards',time:a.time||'20:00–20:10',detail:a.detail||a.title,icon:a.subject==='Reading'?icons.Reading:a.subject==='Math'?icons.Math:icons.English}));return [...school,...activities,...planned].sort((a,b)=>a.time.localeCompare(b.time))};function addActivitySlot(name){const safe=name.replace(/[^a-zA-Z0-9_-]/g,'_');const f=document.getElementById('act-form-'+safe);if(f)f.classList.toggle('hidden')}
+function saveInlineActSlot(e, name, safe){
+  e.preventDefault();
+  const day = document.getElementById('act-day-'+safe)?.value || 'Thursday';
+  const time = (document.getElementById('act-time-'+safe)?.value || '16:30–17:30').trim();
+  activitySchedules[name]=activitySchedules[name]||[];
+  activitySchedules[name].push({day,time,detail:name==='Swimming'?'Swimming':name+' practice'});
+  save('sk-activities',activitySchedules);
+  renderActivitySchedule();
+  renderCalendar();
+  renderWorld();
+  toast('📅 Added '+name+' on '+day);
+}
+function toggleNewActForm(force){
+  const f = document.getElementById('act-new-form');
+  if (!f) return;
+  f.classList.toggle('hidden', typeof force === 'boolean' ? !force : undefined);
+  if (!f.classList.contains('hidden')) document.getElementById('act-new-name')?.focus();
+}
+function saveNewActivity(e){
+  e.preventDefault();
+  const inp = document.getElementById('act-new-name');
+  const name = (inp?.value || '').trim();
+  if (!name) return;
+  if (!activitySchedules[name]) activitySchedules[name] = [];
+  save('sk-activities', activitySchedules);
+  if (inp) inp.value = '';
+  toggleNewActForm(false);
+  renderActivitySchedule();
+  toast('🌟 Added activity: ' + name);
+}
+var actNotes = JSON.parse(localStorage.getItem('sk-act-notes') || '{}');
+var actPrepState = JSON.parse(localStorage.getItem('sk-act-prep') || '{}');
+const defaultActPrepData = [
+  { key:'piano', title:'🎹 Piano · Mon & Tue', items:['Music book & practice notes','5-minute finger warm-up','Pick a favorite tune'] },
+  { key:'tennis', title:'🎾 Tennis · Wed & Fri', items:['Tennis racket','Water bottle','Sneakers & sun cap'] },
+  { key:'swim', title:'🏊 Swimming · Thu & Sat', items:['Swimsuit & goggles','Towel & dry clothes','Water bottle & light snack'] }
+];
+var actPrepData = JSON.parse(localStorage.getItem('sk-act-prep-items') || 'null') || defaultActPrepData;
+var actPrepEditing = false;
+function togglePrepEdit(){
+  actPrepEditing = !actPrepEditing;
+  const btn = document.getElementById('act-edit-prep-btn');
+  if (btn) btn.textContent = actPrepEditing ? 'Done editing' : 'Edit checklists';
+  renderActivitySchedule();
+}
+function addPrepItem(e, key){
+  e.preventDefault();
+  const inp = document.getElementById('prep-add-'+key);
+  const val = (inp?.value || '').trim();
+  if (!val) return;
+  const g = actPrepData.find(x => x.key === key);
+  if (g) { g.items.push(val); save('sk-act-prep-items', actPrepData); }
+  renderActivitySchedule();
+}
+function removePrepItem(key, idx){
+  const g = actPrepData.find(x => x.key === key);
+  if (g) { g.items.splice(idx, 1); save('sk-act-prep-items', actPrepData); }
+  renderActivitySchedule();
+}
+function toggleActPrep(k, idx){
+  const id = k + '-' + idx;
+  actPrepState[id] = !actPrepState[id];
+  save('sk-act-prep', actPrepState);
+}
+function toggleEditActSlot(safe, idx){
+  const f = document.getElementById('act-edit-'+safe+'-'+idx);
+  if (f) f.classList.toggle('hidden');
+}
+function saveEditedActSlot(e, name, safe, idx){
+  e.preventDefault();
+  const day = document.getElementById('act-eday-'+safe+'-'+idx)?.value;
+  const time = (document.getElementById('act-etime-'+safe+'-'+idx)?.value || '').trim();
+  if (activitySchedules[name]?.[idx] && day && time) {
+    activitySchedules[name][idx].day = day;
+    activitySchedules[name][idx].time = time;
+    save('sk-activities', activitySchedules);
+    renderActivitySchedule();
+    renderCalendar();
+    renderWorld();
+    toast('✓ Updated ' + name);
+  }
+}
+function toggleActNoteForm(safe){
+  const f = document.getElementById('act-note-form-'+safe);
+  if (f) {
+    f.classList.toggle('hidden');
+    if (!f.classList.contains('hidden')) document.getElementById('act-note-in-'+safe)?.focus();
+  }
+}
+function saveActNote(e, name, safe){
+  e.preventDefault();
+  const val = (document.getElementById('act-note-in-'+safe)?.value || '').trim();
+  if (val) actNotes[name] = val; else delete actNotes[name];
+  save('sk-act-notes', actNotes);
+  renderActivitySchedule();
+  toast(val ? '📝 Note saved' : 'Note cleared');
+}
+function calcActivityHours(items){
+  return items.reduce((sum, x) => {
+    const m = String(x.time||'').match(/(\d{1,2}):(\d{2})\s*[–-]\s*(\d{1,2}):(\d{2})/);
+    if (!m) return sum + 1;
+    return sum + Math.max(0.5, ((Number(m[3])*60+Number(m[4])) - (Number(m[1])*60+Number(m[2]))) / 60);
+  }, 0);
+}
 function removeActivitySlot(name,idx){if(!activitySchedules[name])return;activitySchedules[name].splice(idx,1);save("sk-activities",activitySchedules);renderActivitySchedule();renderCalendar();toast("Removed "+name+" session")}
-function renderActivitySchedule(){const icons={Piano:'🎹',Tennis:'🎾',Swimming:'🏊'};if($('#activity-schedule-title'))$('#activity-schedule-title').textContent='Activities';if($('#activity-schedule-subtitle'))$('#activity-schedule-subtitle').textContent='Piano, tennis, and swimming days and times for Isabella.';$('#activity-schedule-list').innerHTML=Object.entries(activitySchedules).map(([name,items])=>`<section class="activity-schedule-group" aria-label="${name} schedule"><div class="activity-group-heading" style="justify-content:space-between"><div style="display:flex;align-items:center;gap:10px"><span class="activity-group-icon" aria-hidden="true">${icons[name]||'🌟'}</span><div><strong>${name}</strong><small>${items.length} ${items.length===1?'practice day':'practice days'}</small></div></div><button type="button" class="task-tool parent-only" onclick="addActivitySlot('${name}')">＋ Add</button></div>${items.map((x,idx)=>`<div class="activity-schedule-row"><span class="activity-schedule-icon" aria-hidden="true">${icons[name]||'🌟'}</span><div><strong>${esc(x.day)}</strong><small>${esc(x.detail)}</small></div><div style="display:flex;align-items:center;gap:6px"><time class="activity-schedule-time">${esc(x.time)}</time><button type="button" class="task-tool parent-only" onclick="removeActivitySlot('${name}',${idx})" title="Remove">×</button></div></div>`).join('')}</section>`).join('')}$$('[data-journey-subject]').forEach(b=>b.onclick=()=>{let subject=b.dataset.journeySubject;if(subject==='English'||subject==='Math'){switchView('lessons');setLessonSubjectView(subject);return}renderActivitySchedule();switchView('activity-schedule');$$('.journey-nav-subject').forEach(item=>item.classList.toggle('active',item===b))});$('#journey-header-add-lesson').onclick=()=>$('#add-lesson-open').click();function openModal(id){$('#'+id).classList.add('open')}function closeModal(id){$('#'+id).classList.remove('open')}$$('[data-close]').forEach(b=>b.onclick=()=>closeModal(b.dataset.close));$$('.modalback').forEach(b=>b.onclick=e=>{if(e.target===b)closeModal(b.id)});document.addEventListener('keydown',e=>{if(e.key==='Escape')$$('.modalback.open').forEach(x=>closeModal(x.id))});
+function renderActivitySchedule(){const icons={Piano:'🎹',Tennis:'🎾',Swimming:'🏊'};const allDays=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];if($('#activity-schedule-title'))$('#activity-schedule-title').textContent='Activities';if($('#activity-schedule-subtitle'))$('#activity-schedule-subtitle').textContent='Piano, tennis, and swimming days and times for Isabella.';const bar=document.getElementById('act-summary-bar');if(bar){let totalHrs=0;const pills=Object.entries(activitySchedules).map(([name,items])=>{const hrs=calcActivityHours(items);totalHrs+=hrs;const shortDays=items.map(x=>x.day.slice(0,3)).join(', ');return `<span class="label" style="background:#fff;border:1px solid var(--line);color:var(--ink);font-size:12px;padding:5px 11px">${icons[name]||'🌟'} ${esc(name)} · ${hrs%1===0?hrs:hrs.toFixed(1)} hrs/wk${shortDays?' ('+esc(shortDays)+')':''}</span>`;}).join('');bar.innerHTML=pills+`<span class="label" style="font-size:12px;padding:5px 11px">Total: ${totalHrs%1===0?totalHrs:totalHrs.toFixed(1)} hrs / week</span>`;}$('#activity-schedule-list').innerHTML=Object.entries(activitySchedules).map(([name,items])=>{const safe=name.replace(/[^a-zA-Z0-9_-]/g,'_');const note=actNotes[name]||'';return `<section class="activity-schedule-group" aria-label="${esc(name)} schedule"><div class="activity-group-heading" style="justify-content:space-between"><div style="display:flex;align-items:center;gap:10px"><span class="activity-group-icon" aria-hidden="true">${icons[name]||'🌟'}</span><div><strong>${esc(name)}</strong><small>${items.length} ${items.length===1?'practice day':'practice days'}</small></div></div><button type="button" class="task-tool parent-only" onclick="addActivitySlot('${esc(name)}')">＋ Add day</button></div><form id="act-form-${safe}" class="act-inline-form hidden" onsubmit="saveInlineActSlot(event,'${esc(name)}','${safe}')"><select id="act-day-${safe}">${allDays.map(d=>`<option value="${d}">${d}</option>`).join('')}</select><input id="act-time-${safe}" value="16:30–17:30" placeholder="16:30–17:30"><div style="display:flex;gap:6px;justify-content:flex-end"><button type="button" class="btn light small" onclick="addActivitySlot('${esc(name)}')">Cancel</button><button type="submit" class="btn primary small">Save</button></div></form>${items.length?items.map((x,idx)=>`<div class="activity-schedule-row"><span class="activity-schedule-icon" aria-hidden="true">${icons[name]||'🌟'}</span><div><strong>${esc(x.day)}</strong><small>${esc(x.detail)}</small></div><div style="display:grid;justify-items:end;gap:4px"><time class="activity-schedule-time">${esc(x.time)}</time><div style="display:flex;align-items:center;gap:5px"><button type="button" class="task-tool parent-only" onclick="toggleEditActSlot('${safe}',${idx})">Edit</button><button type="button" class="task-tool parent-only" onclick="removeActivitySlot('${esc(name)}',${idx})" title="Remove">×</button></div></div></div><form id="act-edit-${safe}-${idx}" class="act-inline-form hidden" onsubmit="saveEditedActSlot(event,'${esc(name)}','${safe}',${idx})"><select id="act-eday-${safe}-${idx}">${allDays.map(d=>`<option value="${d}" ${d===x.day?'selected':''}>${d}</option>`).join('')}</select><input id="act-etime-${safe}-${idx}" value="${esc(x.time)}"><div style="display:flex;gap:6px;justify-content:flex-end"><button type="button" class="btn light small" onclick="toggleEditActSlot('${safe}',${idx})">Cancel</button><button type="submit" class="btn primary small">Save</button></div></form>`).join(''):'<div class="sub" style="padding:6px 2px">Tap ＋ Add day to pick a day and time.</div>'}<div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)">${note?`<span>${esc(note)}</span> · <button type="button" style="border:0;background:none;color:var(--purple);font-weight:700;padding:0" onclick="toggleActNoteForm('${safe}')">Edit note</button>`:`<span>No note yet · </span><button type="button" style="border:0;background:none;color:var(--purple);font-weight:700;padding:0" onclick="toggleActNoteForm('${safe}')">＋ Add a note</button>`}<form id="act-note-form-${safe}" class="act-inline-form hidden" style="margin-top:6px" onsubmit="saveActNote(event,'${esc(name)}','${safe}')"><input id="act-note-in-${safe}" value="${esc(note)}" maxlength="90" placeholder="Optional note (e.g., Bring music folder)"><div style="display:flex;gap:6px;justify-content:flex-end"><button type="button" class="btn light small" onclick="toggleActNoteForm('${safe}')">Cancel</button><button type="submit" class="btn primary small">Save</button></div></form></div></section>`;}).join('');const prep=document.getElementById('act-prep-grid');if(prep){prep.innerHTML=actPrepData.map(g=>`<div class="act-prep-col"><strong style="font-size:14px">${g.title}</strong>${g.items.map((txt,i)=>`<div style="display:flex;justify-content:space-between;align-items:center;gap:6px"><label><input type="checkbox" ${actPrepState[g.key+'-'+i]?'checked':''} onchange="toggleActPrep('${g.key}',${i})"><span>${esc(txt)}</span></label>${actPrepEditing?`<button type="button" class="task-tool" onclick="removePrepItem('${g.key}',${i})" title="Remove">×</button>`:''}</div>`).join('')}${actPrepEditing?`<form style="display:flex;gap:6px;margin-top:4px" onsubmit="addPrepItem(event,'${g.key}')"><input id="prep-add-${g.key}" placeholder="Add item..." style="flex:1;padding:5px 8px;border:1px solid var(--line);border-radius:7px;font-size:12px"><button type="submit" class="btn primary small" style="padding:4px 8px;font-size:11px">Add</button></form>`:''}</div>`).join('');}}$$('[data-journey-subject]').forEach(b=>b.onclick=()=>{let subject=b.dataset.journeySubject;if(subject==='English'||subject==='Math'){switchView('lessons');setLessonSubjectView(subject);return}renderActivitySchedule();switchView('activity-schedule');$$('.journey-nav-subject').forEach(item=>item.classList.toggle('active',item===b))});$('#journey-header-add-lesson').onclick=()=>$('#add-lesson-open').click();function openModal(id){$('#'+id).classList.add('open')}function closeModal(id){$('#'+id).classList.remove('open')}$$('[data-close]').forEach(b=>b.onclick=()=>closeModal(b.dataset.close));$$('.modalback').forEach(b=>b.onclick=e=>{if(e.target===b)closeModal(b.id)});document.addEventListener('keydown',e=>{if(e.key==='Escape')$$('.modalback.open').forEach(x=>closeModal(x.id))});
 $('#add-task-open').onclick=$('#add-task-open2').onclick=()=>openModal('task-modal');$('#task-form').onsubmit=e=>{e.preventDefault();tasks.push({id:crypto.randomUUID(),title:$('#task-title-input').value.trim(),due:$('#task-date').value,repeat:$('#task-repeat').value,kind:$('#task-kind').value,done:false,doneDates:[],skippedDates:[],overrides:[],reminder:$('#task-reminder').value,reminderTime:$('#task-reminder-time').value,steps:$('#task-steps').value.split('\n').map(text=>text.trim()).filter(Boolean).map(text=>({text,done:false}))});save('sk-tasks',tasks);renderTasks();e.target.reset();$('#task-date').value=todayISO();$('#task-reminder-time').value='09:00';closeModal('task-modal');toast('Task added to Isabella’s plan')};if($('#add-word-open'))$('#add-word-open').onclick=()=>openModal('word-modal');if($('#add-word-open2'))$('#add-word-open2').onclick=()=>openModal('word-modal');if($('#word-form'))$('#word-form').onsubmit=e=>{e.preventDefault();words.push({id:crypto.randomUUID(),word:$('#word-input').value.trim(),hint:$('#meaning-input').value.trim(),status:$('#word-status').value});save('sk-study-words',words);renderWords();renderJourney();e.target.reset();closeModal('word-modal');toast('Word added to Isabella’s list')};
-$('#add-lesson-open').onclick=$('#calendar-add').onclick=()=>openModal('activity-modal');$('#activity-form').onsubmit=e=>{e.preventDefault();let d=$('#activity-day').value,p=planDay(d);if(!plan.includes(p)){p={id:crypto.randomUUID(),day:d,activities:[]};plan.push(p)}p.activities.push({id:crypto.randomUUID(),subject:$('#activity-subject').value,title:$('#activity-title').value.trim(),detail:$('#activity-details').value.trim(),duration:10,done:false});save('sk-study-plan',plan);renderAll();e.target.reset();closeModal('activity-modal');toast('Activity added to Isabella’s week')};$$('[data-calendar-mode]').forEach(button=>button.onclick=()=>{setCalendarMode(button.dataset.calendarMode);renderCalendar()});$('#calendar-prev').onclick=()=>{if(calendarMode==='month')calMonthShift--;else if(calendarMode==='year')calYearShift--;else weekShift--;renderCalendar()};$('#calendar-next').onclick=()=>{if(calendarMode==='month')calMonthShift++;else if(calendarMode==='year')calYearShift++;else weekShift++;renderCalendar()};if($('#open-english'))$('#open-english').onclick=()=>{window.activeLessonSubject='English';openModal('lesson-modal');$('#lesson-title-modal').textContent='English: Physical Book & Word Cards';$('#lesson-modal').querySelector('p').textContent='About 10–15 minutes · Word cards & her own books at home';$('#lesson-modal').querySelector('.goalbox p').textContent='Pair 5–8 word cards with a calm, playful reading moment from a book Isabella already owns.';$('#lesson-modal').querySelector('.lesson-steps').innerHTML='<li>Pick 5–8 word cards together, read each aloud, and make 1–2 silly sentences.</li><li>Look at the cover or first picture of her book at home and guess what happens.</li><li>While reading, pause on 2–3 tricky words and sound them out slowly together.</li><li>After reading, invite Isabella to tell you the beginning, middle, and end in her own words.</li>'};if($('#open-math'))$('#open-math').onclick=()=>{window.activeLessonSubject='Math';openModal('lesson-modal');$('#lesson-title-modal').textContent='Math: Add and subtract within 10';$('#lesson-modal').querySelector('p').textContent='About 10 minutes · Hands-on number practice';$('#lesson-modal').querySelector('.goalbox p').textContent='Use objects to show a small addition or taking-away story.';$('#lesson-modal').querySelector('.lesson-steps').innerHTML='<li>Gather up to ten small counters or toys.</li><li>Tell a simple story: “We have 4 blocks and add 2 more.”</li><li>Let Isabella move the objects and find the total.</li><li>Try a taking-away story if she is ready, and keep it playful.</li>'};$('#complete-lesson').onclick=()=>{let subject=window.activeLessonSubject||'English';let next=allActs().find(a=>!a.done&&a.subject===subject);if(next)next.done=true;save('sk-study-plan',plan);renderAll();closeModal('lesson-modal');toast('Lovely learning, Isabella! 🌼')};
+$('#add-lesson-open').onclick=$('#calendar-add').onclick=()=>openModal('activity-modal');$('#activity-form').onsubmit=e=>{e.preventDefault();let d=$('#activity-day').value,p=planDay(d);if(!plan.includes(p)){p={id:crypto.randomUUID(),day:d,activities:[]};plan.push(p)}p.activities.push({id:crypto.randomUUID(),subject:$('#activity-subject').value,title:$('#activity-title').value.trim(),detail:$('#activity-details').value.trim(),duration:10,done:false});save('sk-study-plan',plan);if (!localStorage.getItem("sk-move-films-sun-v1")) {
+  try {
+    const sun = nextWeekdayISO(0);
+    tasks.forEach(t => {
+      if (/Film Ep/i.test(t.title || "")) t.due = sun;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-move-films-sun-v1", "1");
+  } catch(e) {}
+}
+renderAll();e.target.reset();closeModal('activity-modal');toast('Activity added to Isabella’s week')};$$('[data-calendar-mode]').forEach(button=>button.onclick=()=>{setCalendarMode(button.dataset.calendarMode);renderCalendar()});$('#calendar-prev').onclick=()=>{if(calendarMode==='month')calMonthShift--;else if(calendarMode==='year')calYearShift--;else weekShift--;renderCalendar()};$('#calendar-next').onclick=()=>{if(calendarMode==='month')calMonthShift++;else if(calendarMode==='year')calYearShift++;else weekShift++;renderCalendar()};if($('#open-english'))$('#open-english').onclick=()=>{window.activeLessonSubject='English';openModal('lesson-modal');$('#lesson-title-modal').textContent='English: Physical Book & Word Cards';$('#lesson-modal').querySelector('p').textContent='About 10–15 minutes · Word cards & her own books at home';$('#lesson-modal').querySelector('.goalbox p').textContent='Pair 5–8 word cards with a calm, playful reading moment from a book Isabella already owns.';$('#lesson-modal').querySelector('.lesson-steps').innerHTML='<li>Pick 5–8 word cards together, read each aloud, and make 1–2 silly sentences.</li><li>Look at the cover or first picture of her book at home and guess what happens.</li><li>While reading, pause on 2–3 tricky words and sound them out slowly together.</li><li>After reading, invite Isabella to tell you the beginning, middle, and end in her own words.</li>'};if($('#open-math'))$('#open-math').onclick=()=>{window.activeLessonSubject='Math';openModal('lesson-modal');$('#lesson-title-modal').textContent='Math: Add and subtract within 10';$('#lesson-modal').querySelector('p').textContent='About 10 minutes · Hands-on number practice';$('#lesson-modal').querySelector('.goalbox p').textContent='Use objects to show a small addition or taking-away story.';$('#lesson-modal').querySelector('.lesson-steps').innerHTML='<li>Gather up to ten small counters or toys.</li><li>Tell a simple story: “We have 4 blocks and add 2 more.”</li><li>Let Isabella move the objects and find the total.</li><li>Try a taking-away story if she is ready, and keep it playful.</li>'};$('#complete-lesson').onclick=()=>{let subject=window.activeLessonSubject||'English';let next=allActs().find(a=>!a.done&&a.subject===subject);if(next)next.done=true;save('sk-study-plan',plan);if (!localStorage.getItem("sk-move-films-sun-v1")) {
+  try {
+    const sun = nextWeekdayISO(0);
+    tasks.forEach(t => {
+      if (/Film Ep/i.test(t.title || "")) t.due = sun;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-move-films-sun-v1", "1");
+  } catch(e) {}
+}
+renderAll();closeModal('lesson-modal');toast('Lovely learning, Isabella! 🌼')};
 function openDb(){return new Promise((resolve,reject)=>{if(!('indexedDB'in window)){resolve(null);return}let q=indexedDB.open('brightpath-isabella-videos',1);q.onupgradeneeded=()=>q.result.createObjectStore('videos',{keyPath:'id'});q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error)})}async function dbRequest(mode,fn){let db=await openDb();if(!db)return null;return new Promise((resolve,reject)=>{let tx=db.transaction('videos',mode),store=tx.objectStore('videos'),q=fn(store);q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error)})}$('#choose-video').onclick=()=>$('#video-file').click();$('#video-file').onchange=()=>{let f=$('#video-file').files[0];if(!f)return;if(!f.type.startsWith('video/')){toast('Please choose a video file');return}if(f.size>200*1024*1024){toast('Choose a video smaller than 200 MB');return}pendingVideo=f;$('#video-file-label').textContent=`${f.name} · ${(f.size/1024/1024).toFixed(1)} MB`;$('#video-title').value=f.name.replace(/\.[^.]+$/,'');openModal('video-modal')};$('#video-form').onsubmit=async e=>{e.preventDefault();if(!pendingVideo)return;let ep=($('#video-episode')&&$('#video-episode').value)||'ep1';let item={id:crypto.randomUUID(),title:$('#video-title').value.trim()||pendingVideo.name,episode:ep,type:$('#video-kind').value,notes:$('#video-notes').value.trim(),name:pendingVideo.name,size:pendingVideo.size,mime:pendingVideo.type,created:new Date().toISOString(),blob:pendingVideo};try{await dbRequest('readwrite',s=>s.put(item));toast('Video saved on this device 🎬')}catch(err){window.bpMemory=window.bpMemory||[];window.bpMemory.push(item);toast('Video added for this demo session')}if(ep!=='bonus'&&typeof markEpisodeFilmed==='function'){markEpisodeFilmed(ep,true)}pendingVideo=null;e.target.reset();closeModal('video-modal');await renderVideos()};async function renderVideos(){let items=[];try{items=await dbRequest('readonly',s=>s.getAll())||[]}catch(e){}items=[...items,...(window.bpMemory||[])].sort((a,b)=>b.created.localeCompare(a.created));$('#video-count').textContent=items.length;$('#video-library-count').textContent=items.length?`${items.length} ${items.length===1?'clip':'clips'} saved`:'No clips saved yet';$('#video-list').innerHTML=items.length?items.map(v=>`<div class="video-item"><video controls preload="metadata" src="${URL.createObjectURL(v.blob)}"></video><div><strong>${esc(v.title)}</strong><small>${v.episode?esc(v.episode.toUpperCase())+' · ':''}${v.type==='practice'?'Isabella’s practice':'Made together'} · ${new Date(v.created).toLocaleDateString()} · ${(v.size/1024/1024).toFixed(1)} MB</small>${v.notes?`<small>${esc(v.notes)}</small>`:''}<button class="iconbtn" data-video-delete="${v.id}">Remove</button></div></div>`).join(''):'<div class="empty">No videos yet. Add a learning video or practice recording.</div>';$$('[data-video-delete]').forEach(b=>b.onclick=()=>deleteVideo(b.dataset.videoDelete));renderDashboard();renderJourney()}async function deleteVideo(id){await dbRequest('readwrite',s=>s.delete(id));window.bpMemory=(window.bpMemory||[]).filter(v=>v.id!==id);renderVideos();toast('Video removed')}$('#drop-zone').ondragover=e=>{e.preventDefault();$('#drop-zone').style.background='#f1efff'};$('#drop-zone').ondragleave=()=>$('#drop-zone').style.background='';$('#drop-zone').ondrop=e=>{e.preventDefault();$('#drop-zone').style.background='';let f=e.dataTransfer.files[0];if(f){let dt=new DataTransfer();dt.items.add(f);$('#video-file').files=dt.files;$('#video-file').onchange()}};
 $('#notify-button').onclick=async()=>{if(!('Notification'in window)){$('#notify-status').textContent='Notifications are not available in this browser.';return}let result=await Notification.requestPermission();if(result==='granted'){$('#notify-status').textContent='Enabled for this browser tab. Reminders are sent to the parent while the page is open.';new Notification('Parent reminders enabled',{body:'Isabella’s plan will give you reminders while this page stays open.'});scheduleTaskNotices()}else $('#notify-status').textContent='Notifications were not enabled.'};$('#task-date').value=todayISO();let now=new Date();$('#date-label').textContent=`A gentle learning routine · Age 6 · ${now.toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'})}`;
 function renderDashboard(){}
@@ -911,7 +1247,17 @@ function addWorldTimeBlock(e){
   e.target.reset();
   $('#wqa-time').value='18:00';
   toggleWorldQuickAdd(false);
-  renderAll();
+  if (!localStorage.getItem("sk-move-films-sun-v1")) {
+  try {
+    const sun = nextWeekdayISO(0);
+    tasks.forEach(t => {
+      if (/Film Ep/i.test(t.title || "")) t.due = sun;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-move-films-sun-v1", "1");
+  } catch(e) {}
+}
+renderAll();
   toast('📅 Added to '+day+'!');
 }
 function moveWorldActivityToNextDay(actId){
@@ -922,7 +1268,17 @@ function moveWorldActivityToNextDay(actId){
   const [item]=p.activities.splice(idx,1);
   np.activities.push(item);
   save('sk-study-plan',plan);
-  renderAll();
+  if (!localStorage.getItem("sk-move-films-sun-v1")) {
+  try {
+    const sun = nextWeekdayISO(0);
+    tasks.forEach(t => {
+      if (/Film Ep/i.test(t.title || "")) t.due = sun;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-move-films-sun-v1", "1");
+  } catch(e) {}
+}
+renderAll();
   toast('Moved to '+nextDay+'!');
 }
 function logTwoBooksFromWorld(){
@@ -939,7 +1295,17 @@ function logTwoBooksFromWorld(){
   const bk=p.activities.find(a=>a.subject==='Reading'||(a.id&&a.id.endsWith('-book')));
   if(bk)bk.done=true;
   save('sk-study-plan',plan);
-  renderAll();
+  if (!localStorage.getItem("sk-move-films-sun-v1")) {
+  try {
+    const sun = nextWeekdayISO(0);
+    tasks.forEach(t => {
+      if (/Film Ep/i.test(t.title || "")) t.due = sun;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-move-films-sun-v1", "1");
+  } catch(e) {}
+}
+renderAll();
   toast('📚 Logged today’s 2 books!');
 }
 function worldSlotPeriod(item){
@@ -1230,7 +1596,27 @@ function editRpBook(id, currentTitle) {
   if (next && next.trim()) {
     rpCustomTitles[id] = next.trim();
     save("sk-rp-custom", rpCustomTitles);
-    renderReadingPlan();
+    if (!localStorage.getItem("sk-clean-films-v1")) {
+  try {
+    let keptEp1 = false;
+    tasks = tasks.filter(t => {
+      const title = t.title || "";
+      if (/Film Ep/i.test(title)) {
+        if (/Film Ep 1\b/i.test(title) && !keptEp1) { keptEp1 = true; return true; }
+        return false;
+      }
+      return true;
+    }).map(t => {
+      if (t.id === "t1" && t.title === "Read a book together") t.title = "Read two books together";
+      if (t.id === "routine-word-cards") t.reminderTime = "19:30";
+      return t;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-clean-films-v1", "1");
+  } catch(e) {}
+}
+
+renderReadingPlan();
     toast("✏️ Book title updated!");
   }
 }
@@ -1272,8 +1658,48 @@ function getWeeksForMonth(mIdx) {
 function setRpMonth(idx) {
   activeRpMonth = Math.max(0, Math.min(11, idx));
   localStorage.setItem("sk-rp-month", String(activeRpMonth));
-  renderReadingPlan();
-  syncReadingPlanToSchedule();
+  if (!localStorage.getItem("sk-clean-films-v1")) {
+  try {
+    let keptEp1 = false;
+    tasks = tasks.filter(t => {
+      const title = t.title || "";
+      if (/Film Ep/i.test(title)) {
+        if (/Film Ep 1\b/i.test(title) && !keptEp1) { keptEp1 = true; return true; }
+        return false;
+      }
+      return true;
+    }).map(t => {
+      if (t.id === "t1" && t.title === "Read a book together") t.title = "Read two books together";
+      if (t.id === "routine-word-cards") t.reminderTime = "19:30";
+      return t;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-clean-films-v1", "1");
+  } catch(e) {}
+}
+
+renderReadingPlan();
+  if (!localStorage.getItem("sk-math-hw-v2")) {
+  try {
+    ["Mon","Tue","Wed","Thu","Fri"].forEach(d => {
+      const p = plan.find(x => x.day === d);
+      if (!p) return;
+      const bk = p.activities.find(a => a.subject === "Reading" || (a.id && a.id.endsWith("-book")));
+      if (bk) {
+        bk.time = "20:00–20:30";
+        bk.duration = 30;
+        bk.detail = "30 mins · Book 1 & Book 2 from home shelf";
+      }
+      if (!p.activities.some(a => a.id && a.id.endsWith("-math"))) {
+        p.activities.push({id: d.toLowerCase()+"-math", subject:"Math", title:"Math (homework)", detail:"30 mins · School math homework", duration:30, time:"20:30–21:00", done:false});
+      }
+    });
+    save("sk-study-plan", plan);
+    localStorage.setItem("sk-math-hw-v2", "1");
+  } catch(e) {}
+}
+
+syncReadingPlanToSchedule();
   renderCalendar();
   renderWorld();
 }
@@ -1294,8 +1720,48 @@ function toggleRpBook(id) {
     if (satAct) satAct.done = satDone;
     save("sk-study-plan", plan);
   }
-  renderReadingPlan();
-  syncReadingPlanToSchedule();
+  if (!localStorage.getItem("sk-clean-films-v1")) {
+  try {
+    let keptEp1 = false;
+    tasks = tasks.filter(t => {
+      const title = t.title || "";
+      if (/Film Ep/i.test(title)) {
+        if (/Film Ep 1\b/i.test(title) && !keptEp1) { keptEp1 = true; return true; }
+        return false;
+      }
+      return true;
+    }).map(t => {
+      if (t.id === "t1" && t.title === "Read a book together") t.title = "Read two books together";
+      if (t.id === "routine-word-cards") t.reminderTime = "19:30";
+      return t;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-clean-films-v1", "1");
+  } catch(e) {}
+}
+
+renderReadingPlan();
+  if (!localStorage.getItem("sk-math-hw-v2")) {
+  try {
+    ["Mon","Tue","Wed","Thu","Fri"].forEach(d => {
+      const p = plan.find(x => x.day === d);
+      if (!p) return;
+      const bk = p.activities.find(a => a.subject === "Reading" || (a.id && a.id.endsWith("-book")));
+      if (bk) {
+        bk.time = "20:00–20:30";
+        bk.duration = 30;
+        bk.detail = "30 mins · Book 1 & Book 2 from home shelf";
+      }
+      if (!p.activities.some(a => a.id && a.id.endsWith("-math"))) {
+        p.activities.push({id: d.toLowerCase()+"-math", subject:"Math", title:"Math (homework)", detail:"30 mins · School math homework", duration:30, time:"20:30–21:00", done:false});
+      }
+    });
+    save("sk-study-plan", plan);
+    localStorage.setItem("sk-math-hw-v2", "1");
+  } catch(e) {}
+}
+
+syncReadingPlanToSchedule();
   renderCalendar();
   renderWorld();
 }
@@ -1382,7 +1848,47 @@ function syncReadingPlanToSchedule() {
     }
   }
 }
+if (!localStorage.getItem("sk-math-hw-v2")) {
+  try {
+    ["Mon","Tue","Wed","Thu","Fri"].forEach(d => {
+      const p = plan.find(x => x.day === d);
+      if (!p) return;
+      const bk = p.activities.find(a => a.subject === "Reading" || (a.id && a.id.endsWith("-book")));
+      if (bk) {
+        bk.time = "20:00–20:30";
+        bk.duration = 30;
+        bk.detail = "30 mins · Book 1 & Book 2 from home shelf";
+      }
+      if (!p.activities.some(a => a.id && a.id.endsWith("-math"))) {
+        p.activities.push({id: d.toLowerCase()+"-math", subject:"Math", title:"Math (homework)", detail:"30 mins · School math homework", duration:30, time:"20:30–21:00", done:false});
+      }
+    });
+    save("sk-study-plan", plan);
+    localStorage.setItem("sk-math-hw-v2", "1");
+  } catch(e) {}
+}
+
 syncReadingPlanToSchedule();
+
+if (!localStorage.getItem("sk-clean-films-v1")) {
+  try {
+    let keptEp1 = false;
+    tasks = tasks.filter(t => {
+      const title = t.title || "";
+      if (/Film Ep/i.test(title)) {
+        if (/Film Ep 1\b/i.test(title) && !keptEp1) { keptEp1 = true; return true; }
+        return false;
+      }
+      return true;
+    }).map(t => {
+      if (t.id === "t1" && t.title === "Read a book together") t.title = "Read two books together";
+      if (t.id === "routine-word-cards") t.reminderTime = "19:30";
+      return t;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-clean-films-v1", "1");
+  } catch(e) {}
+}
 
 renderReadingPlan();
 
@@ -1473,11 +1979,11 @@ if (!localStorage.getItem("sk-plan-sync-v6")) {
   );
   const item = (id, subject, title, detail, duration, time) => ({ id, subject, title, detail, duration, time, done: !!oldActivities.get(id)?.done });
   plan = [
-    {id:"mon",day:"Mon",activities:[item("mon-piano","Piano","Piano practice","Choose a favourite tune",60,"16:30–17:30"),item("mon-cards","English","Read word cards together","Word cards · 19:30–19:40",10,"19:30–19:40"),item("mon-book","Reading","Read two books together","Book 1 & Book 2 from home shelf",60,"20:00–21:00")]},
-    {id:"tue",day:"Tue",activities:[item("tue-piano","Piano","Piano practice","Choose a favourite tune",60,"16:30–17:30"),item("tue-cards","English","Read word cards together","Word cards · 19:30–19:40",10,"19:30–19:40"),item("tue-book","Reading","Read two books together","Book 1 & Book 2 from home shelf",60,"20:00–21:00")]},
-    {id:"wed",day:"Wed",activities:[item("wed-tennis","Tennis","Tennis practice","Forehand & footwork",60,"16:30–17:30"),item("wed-cards","English","Read word cards together","Word cards · 19:30–19:40",10,"19:30–19:40"),item("wed-book","Reading","Read two books together","Book 1 & Book 2 from home shelf",60,"20:00–21:00")]},
-    {id:"thu",day:"Thu",activities:[item("thu-cards","English","Read word cards together","Word cards · 19:30–19:40",10,"19:30–19:40"),item("thu-book","Reading","Read two books together","Book 1 & Book 2 from home shelf",60,"20:00–21:00")]},
-    {id:"fri",day:"Fri",activities:[item("fri-tennis","Tennis","Tennis practice","Forehand & footwork",60,"16:30–17:30"),item("fri-cards","English","Read word cards together","Word cards · 19:30–19:40",10,"19:30–19:40"),item("fri-book","Reading","Read two books together","Book 1 & Book 2 from home shelf",60,"20:00–21:00")]},
+    {id:"mon",day:"Mon",activities:[item("mon-piano","Piano","Piano practice","Choose a favourite tune",60,"16:30–17:30"),item("mon-cards","English","Read word cards together","Word cards · 19:30–19:40",10,"19:30–19:40"),item("mon-book","Reading","Read two books together","30 mins · Book 1 & Book 2 from home shelf",30,"20:00–20:30"),item("mon-math","Math","Math (homework)","30 mins · School math homework",30,"20:30–21:00")]},
+    {id:"tue",day:"Tue",activities:[item("tue-piano","Piano","Piano practice","Choose a favourite tune",60,"16:30–17:30"),item("tue-cards","English","Read word cards together","Word cards · 19:30–19:40",10,"19:30–19:40"),item("tue-book","Reading","Read two books together","30 mins · Book 1 & Book 2 from home shelf",30,"20:00–20:30"),item("tue-math","Math","Math (homework)","30 mins · School math homework",30,"20:30–21:00")]},
+    {id:"wed",day:"Wed",activities:[item("wed-tennis","Tennis","Tennis practice","Forehand & footwork",60,"16:30–17:30"),item("wed-cards","English","Read word cards together","Word cards · 19:30–19:40",10,"19:30–19:40"),item("wed-book","Reading","Read two books together","30 mins · Book 1 & Book 2 from home shelf",30,"20:00–20:30"),item("wed-math","Math","Math (homework)","30 mins · School math homework",30,"20:30–21:00")]},
+    {id:"thu",day:"Thu",activities:[item("thu-cards","English","Read word cards together","Word cards · 19:30–19:40",10,"19:30–19:40"),item("thu-book","Reading","Read two books together","30 mins · Book 1 & Book 2 from home shelf",30,"20:00–20:30"),item("thu-math","Math","Math (homework)","30 mins · School math homework",30,"20:30–21:00")]},
+    {id:"fri",day:"Fri",activities:[item("fri-tennis","Tennis","Tennis practice","Forehand & footwork",60,"16:30–17:30"),item("fri-cards","English","Read word cards together","Word cards · 19:30–19:40",10,"19:30–19:40"),item("fri-book","Reading","Read two books together","30 mins · Book 1 & Book 2 from home shelf",30,"20:00–20:30"),item("fri-math","Math","Math (homework)","30 mins · School math homework",30,"20:30–21:00")]},
     {id:"sat",day:"Sat",activities:[item("sat-book","Reading","Fun & reading · 2 books",saturdayBooks,120,"13:30–15:30"),item("sat-swim","Swimming","Swimming","Weekend swim",90,"16:00–17:30"),item("sat-cards","English","Read word cards together","Word cards · 20:00–20:10",10,"20:00–20:10")]},
     {id:"sun",day:"Sun",activities:[item("sun-cards","English","Read word cards together","Word cards · 20:00–20:10",10,"20:00–20:10")]}
   ];
@@ -1503,8 +2009,58 @@ if (!localStorage.getItem("sk-piano-time-v1")) {
   localStorage.setItem("sk-piano-time-v1", "1");
 }
 
+if (!localStorage.getItem("sk-math-hw-v2")) {
+  try {
+    ["Mon","Tue","Wed","Thu","Fri"].forEach(d => {
+      const p = plan.find(x => x.day === d);
+      if (!p) return;
+      const bk = p.activities.find(a => a.subject === "Reading" || (a.id && a.id.endsWith("-book")));
+      if (bk) {
+        bk.time = "20:00–20:30";
+        bk.duration = 30;
+        bk.detail = "30 mins · Book 1 & Book 2 from home shelf";
+      }
+      if (!p.activities.some(a => a.id && a.id.endsWith("-math"))) {
+        p.activities.push({id: d.toLowerCase()+"-math", subject:"Math", title:"Math (homework)", detail:"30 mins · School math homework", duration:30, time:"20:30–21:00", done:false});
+      }
+    });
+    save("sk-study-plan", plan);
+    localStorage.setItem("sk-math-hw-v2", "1");
+  } catch(e) {}
+}
+
 syncReadingPlanToSchedule();
+if (!localStorage.getItem("sk-clean-films-v1")) {
+  try {
+    let keptEp1 = false;
+    tasks = tasks.filter(t => {
+      const title = t.title || "";
+      if (/Film Ep/i.test(title)) {
+        if (/Film Ep 1\b/i.test(title) && !keptEp1) { keptEp1 = true; return true; }
+        return false;
+      }
+      return true;
+    }).map(t => {
+      if (t.id === "t1" && t.title === "Read a book together") t.title = "Read two books together";
+      if (t.id === "routine-word-cards") t.reminderTime = "19:30";
+      return t;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-clean-films-v1", "1");
+  } catch(e) {}
+}
+
 renderReadingPlan();
+if (!localStorage.getItem("sk-move-films-sun-v1")) {
+  try {
+    const sun = nextWeekdayISO(0);
+    tasks.forEach(t => {
+      if (/Film Ep/i.test(t.title || "")) t.due = sun;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-move-films-sun-v1", "1");
+  } catch(e) {}
+}
 renderAll();
 renderVideos();
 
@@ -1537,8 +2093,9 @@ function testParentReminder() {
 
 function addPresetTask(kind) {
   const presets = {
-    cards: { title: "Time to read word cards (10–20 min)", repeat: "daily", time: "20:00", kind: "English" },
-    "thu-read": { title: "Thursday Reading Night (2 books)", repeat: "weekly", time: "20:00", kind: "Reading" },
+    cards: { title: "Read word cards together (19:30)", repeat: "daily", time: "19:30", kind: "English" },
+    "wkday-read": { title: "Read two books together (30 mins)", repeat: "weekdays", time: "20:00", kind: "Reading" },
+    "math-hw": { title: "Math (homework · 30 mins)", repeat: "weekdays", time: "20:30", kind: "Math" },
     "sat-read": { title: "Saturday Fun & Reading (2 books)", repeat: "weekly", time: "13:30", kind: "Reading" }
   };
   const p = presets[kind];
@@ -1619,7 +2176,17 @@ function toggleTapBook(idx) {
   if (bk) bk.done = !!(cur.b1 && cur.b2);
   save("sk-study-plan", plan);
   renderMyBooks();
-  renderAll();
+  if (!localStorage.getItem("sk-move-films-sun-v1")) {
+  try {
+    const sun = nextWeekdayISO(0);
+    tasks.forEach(t => {
+      if (/Film Ep/i.test(t.title || "")) t.due = sun;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-move-films-sun-v1", "1");
+  } catch(e) {}
+}
+renderAll();
   if (cur.b1 && cur.b2) toast("📚 Both stories read today!");
 }
 
@@ -1639,6 +2206,7 @@ function toggleSampleIdeas() {
   const btn = document.getElementById("rp-toggle-samples-btn");
   if (wrap) wrap.style.display = showSampleIdeas ? "" : "none";
   if (btn) btn.textContent = showSampleIdeas ? "Hide sample ideas" : "Show sample ideas";
+  if (typeof renderSixMonthPlan === "function") renderSixMonthPlan();
 }
 
 function addMyBook() {
@@ -1719,7 +2287,27 @@ function logTodaysBooks() {
   if (b1El) b1El.value = "";
   if (b2El) b2El.value = "";
   renderMyBooks();
-  renderReadingPlan();
+  if (!localStorage.getItem("sk-clean-films-v1")) {
+  try {
+    let keptEp1 = false;
+    tasks = tasks.filter(t => {
+      const title = t.title || "";
+      if (/Film Ep/i.test(title)) {
+        if (/Film Ep 1\b/i.test(title) && !keptEp1) { keptEp1 = true; return true; }
+        return false;
+      }
+      return true;
+    }).map(t => {
+      if (t.id === "t1" && t.title === "Read a book together") t.title = "Read two books together";
+      if (t.id === "routine-word-cards") t.reminderTime = "19:30";
+      return t;
+    });
+    save("sk-tasks", tasks);
+    localStorage.setItem("sk-clean-films-v1", "1");
+  } catch(e) {}
+}
+
+renderReadingPlan();
   renderWorld();
   speakText("Awesome job reading 2 books today, Isabella!");
   toast("✨ Saved today’s 2 books!");
@@ -1769,6 +2357,7 @@ function renderMyBooks() {
   const btn = document.getElementById("rp-toggle-samples-btn");
   if (wrap) wrap.style.display = showSampleIdeas ? "" : "none";
   if (btn) btn.textContent = showSampleIdeas ? "Hide sample ideas" : "Show sample ideas";
+  if (typeof renderSixMonthPlan === "function") renderSixMonthPlan();
 }
 renderMyBooks();
 
@@ -2368,23 +2957,23 @@ function saveCustomEpisode(e) {
   toast("🎬 Added custom episode!");
 }
 
-function nextSaturdayISO() {
+function nextSundayISO() {
   const d = new Date();
-  const diff = (6 - d.getDay() + 7) % 7;
+  const diff = (0 - d.getDay() + 7) % 7;
   d.setDate(d.getDate() + diff);
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
 
-function scheduleEpisodeForSaturday(epId) {
+function scheduleEpisodeForSunday(epId) {
   const ep = getAllVideoEpisodes().find(x => x.id === epId);
   if (!ep) return;
-  const sat = nextSaturdayISO();
+  const sun = nextSundayISO();
   const title = `🎬 Film ${ep.title}`;
-  if (!tasks.some(t => t.title === title && t.due === sat)) {
+  if (!tasks.some(t => t.title === title && t.due === sun)) {
     tasks.push({
       id: crypto.randomUUID(),
       title,
-      due: sat,
+      due: sun,
       repeat: "once",
       kind: "Video",
       done: false,
@@ -2399,11 +2988,12 @@ function scheduleEpisodeForSaturday(epId) {
     renderTasks();
     renderCalendar();
     renderDashboard();
-    toast(`📅 Scheduled for Saturday (${sat})!`);
+    toast(`📅 Scheduled for Sunday (${sun})!`);
   } else {
-    toast("Already scheduled for this Saturday!");
+    toast("Already scheduled for this Sunday!");
   }
 }
+const scheduleEpisodeForSaturday = scheduleEpisodeForSunday;
 
 function renderVideoPlanner() {
   const filterEl = document.getElementById("video-filter-row");
@@ -2461,7 +3051,7 @@ function renderVideoPlanner() {
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap">
           <button type="button" class="btn light small" onclick="openCueCardModal('${active.id}')">🎬 Cue Card</button>
-          <button type="button" class="btn light small" onclick="scheduleEpisodeForSaturday('${active.id}')">📅 Schedule Saturday</button>
+          <button type="button" class="btn light small" onclick="scheduleEpisodeForSunday('${active.id}')">📅 Schedule Sunday</button>
           <button type="button" class="btn ${isFilmed ? "light" : "primary"} small" onclick="markEpisodeFilmed('${active.id}')">${isFilmed ? "✓ Filmed" : "Mark filmed"}</button>
         </div>
       </div>
