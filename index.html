@@ -362,7 +362,7 @@ h1,h2,h3,.brand-copy strong{font-family:"Plus Jakarta Sans","Nunito",-apple-syst
 <section class="welcome"><div><div class="eyebrow" id="date-label">Parent-managed routine · Isabella (Age 6)</div><h1 id="greeting">Today’s Plan</h1><p id="page-subtitle">Manage Isabella’s daily learning, reading, and weekly schedule.</p></div><div class="welcome-action parent-only"><button class="btn primary" id="journey-header-add-lesson">＋ Add lesson</button><button class="btn primary" id="add-task-open">＋ Add task</button><button class="btn primary" id="world-add-task">＋ Add activity</button><button class="btn primary" id="act-header-new" onclick="toggleNewActForm()">＋ New activity</button></div></section>
 
 <section class="view current" id="view-world"><div class="world-welcome"><img class="world-welcome-art" src="assets/isabella-reading.jpg" alt="Isabella reading"><div><div class="eyebrow" id="world-date-label">Parent Planner · Isabella (Age 6)</div><h2>Isabella’s Plan for Today</h2><p>A clear view of school, after-school activities, word cards, and this week’s reading.</p><div id="world-weekly-strip" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"></div></div></div><section class="card world-week-card parent-only"><div class="cardhead"><div><h2>Week at a glance</h2><div class="sub">Select a day to see its plan and schedule</div></div><span class="sub" id="world-week-label">This week</span></div><div class="world-week" id="world-week" aria-label="Choose a day from the weekly plan"></div></section><span id="video-count" class="hidden" aria-hidden="true">0</span><div class="world-grid"><div class="world-left-stack"><section class="card"><div class="cardhead"><div><h2 id="world-day-title">Today’s plan</h2><div class="sub" id="world-plan-summary">Morning → Afternoon → Evening timeline</div></div><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><div class="world-day-switch"><button type="button" id="world-btn-today" class="active" onclick="selectWorldQuickDay(0)">Today</button><button type="button" id="world-btn-tomorrow" onclick="selectWorldQuickDay(1)">Tomorrow</button></div><button type="button" class="btn light small" onclick="toggleWorldQuickAdd()">＋ Add time block</button><button type="button" class="btn primary small" onclick="copyWorldDayPlan()">📋 Copy day plan</button></div></div><form id="world-quick-add" class="world-quick-add hidden" onsubmit="addWorldTimeBlock(event)"><div class="world-quick-row"><input id="wqa-time" value="18:00" placeholder="Time (e.g. 18:00)"><input id="wqa-title" required maxlength="80" placeholder="What’s the plan? (e.g. Practice piano C scale)"><select id="wqa-period"><option value="afternoon">🌤️ Afternoon</option><option value="evening">🌙 Evening</option><option value="morning">🌅 Morning</option></select></div><div style="display:flex;justify-content:flex-end;gap:8px"><button type="button" class="btn light small" onclick="toggleWorldQuickAdd(false)">Cancel</button><button type="submit" class="btn primary small">Add to day</button></div></form><div class="world-tasks" id="world-tasks"></div></section></div><aside class="stack"><section class="card"><div class="cardhead"><div><h2>📚 Weekly Reading</h2><div class="sub">Her own books at home</div></div><button type="button" class="btn light small" data-goto="reading-plan">Open</button></div><div id="world-reading-summary" style="display:grid;gap:8px;font-size:14px"></div></section><section class="card"><div class="cardhead"><div><h2 id="world-tomorrow-title">Tomorrow Preview</h2><div class="sub">Items moved here appear automatically</div></div></div><div id="world-tomorrow-preview" style="display:grid;gap:7px"></div></section></aside></div><div class="world-demo-note">Example plan and learning content · not an assessment of Isabella’s ability.</div></section>
-<section class="view" id="view-calendar"><div class="calendar-layout"><section class="card calendar-card"><div class="cardhead"><div><h2>Isabella’s weekly calendar</h2><div class="sub">School, activities, and reading sessions at a glance</div></div><button class="btn primary small" id="calendar-add">＋ Add activity</button></div><div class="calendar-toolbar"><button class="btn light small" id="calendar-prev">‹ Previous week</button><span class="label blue" id="week-range">This week</span><button class="btn light small" id="calendar-next">Next week ›</button></div><div class="calendar-mode-switch" role="tablist" aria-label="Calendar layout"><button type="button" id="calendar-tab-week" class="active" role="tab" aria-selected="true" aria-controls="calendar-week-panel" data-calendar-mode="week">Week</button><button type="button" id="calendar-tab-month" role="tab" aria-selected="false" aria-controls="calendar-month-panel" data-calendar-mode="month">Month</button><button type="button" id="calendar-tab-agenda" role="tab" aria-selected="false" aria-controls="calendar-agenda-panel" data-calendar-mode="agenda">Agenda</button></div><div id="calendar-week-panel" class="calendar-panel" role="tabpanel" aria-labelledby="calendar-tab-week"><div class="calendar-wrap"><div id="calendar-grid" class="calendar-grid"></div></div></div><div id="calendar-agenda-panel" class="calendar-agenda-panel" role="tabpanel" aria-labelledby="calendar-tab-agenda" hidden><div id="calendar-agenda-list" class="calendar-agenda-list" aria-live="polite"></div></div><div id="calendar-month-panel" class="calendar-panel" role="tabpanel" aria-labelledby="calendar-tab-month" hidden><div id="calendar-month-grid"></div></div></section></div></section>
+<section class="view" id="view-calendar"><div class="calendar-layout"><section class="card calendar-card"><div class="cardhead"><div><h2>Isabella’s weekly calendar</h2><div class="sub">School, activities, and reading sessions at a glance</div></div><button class="btn primary small" id="calendar-add">＋ Add activity</button></div><div class="calendar-toolbar"><button class="btn light small" id="calendar-prev">‹ Previous week</button><div style="display:flex;gap:6px;align-items:center"><span class="label blue" id="week-range">This week</span><button type="button" class="btn light small" id="calendar-today" onclick="weekShift=0;calMonthShift=0;renderCalendar()">Today</button></div><button class="btn light small" id="calendar-next">Next week ›</button></div><div class="calendar-mode-switch" role="tablist" aria-label="Calendar layout"><button type="button" id="calendar-tab-week" class="active" role="tab" aria-selected="true" aria-controls="calendar-week-panel" data-calendar-mode="week">Week</button><button type="button" id="calendar-tab-agenda" role="tab" aria-selected="false" aria-controls="calendar-agenda-panel" data-calendar-mode="agenda">Agenda</button></div><div id="calendar-week-panel" class="calendar-panel" role="tabpanel" aria-labelledby="calendar-tab-week"><div class="calendar-wrap"><div id="calendar-grid" class="calendar-grid"></div></div></div><div id="calendar-agenda-panel" class="calendar-agenda-panel" role="tabpanel" aria-labelledby="calendar-tab-agenda" hidden><div id="calendar-agenda-list" class="calendar-agenda-list" aria-live="polite"></div></div></section></div></section>
 
 <section class="view" id="view-tasks"><div class="columns"><section class="card"><div class="cardhead"><div><h2>Isabella’s tasks</h2><div class="sub">A gentle plan for lessons, routines, and weekend projects</div></div><button class="btn primary small" id="add-task-open2">＋ New task</button></div><div class="task-tabs" role="tablist" aria-label="Task views"><button class="task-tab active" data-task-view="today">Today</button><button class="task-tab" data-task-view="week">This week</button><button class="task-tab" data-task-view="routines">Routines</button></div><div class="stats"><div class="stat purple"><strong id="tasks-open">0</strong><span>Still to do</span></div><div class="stat green"><strong id="tasks-done">0</strong><span>Done today</span></div></div><div class="parent-only" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px"><button type="button" class="task-tool" onclick="addPresetTask('cards')">＋ Daily Word Cards (19:30)</button><button type="button" class="task-tool" onclick="addPresetTask('wkday-read')">＋ Mon–Fri Reading (20:00)</button><button type="button" class="task-tool" onclick="addPresetTask('math-hw')">＋ Math Homework (20:30)</button><button type="button" class="task-tool" onclick="addPresetTask('sat-read')">＋ Saturday Fun &amp; Reading (13:30)</button></div><div id="task-list" class="task-list"></div></section><div class="stack"><section class="card"><div class="cardhead"><div><h2>Flexible activities</h2><div class="sub">Keep favorite activities on the plan</div></div></div><div id="routine-list" class="task-list"></div><div class="privacy-note">Move or skip one date without changing the whole routine.</div></section><section class="card lesson-card"><div class="cardhead"><div class="lesson-badge">🔔</div><span class="label peach">Parent reminders</span></div><h2 class="lesson-title">Friendly reminders</h2><p class="lesson-desc">Choose a reminder when adding a task. Browser notifications are a demo and work only while this page is open; background push needs a notification service.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn light small" id="notify-button">Turn on browser notifications</button><button type="button" class="btn primary small" id="notify-test-btn" onclick="testParentReminder()">🔔 Test reminder</button></div><p class="privacy-note" id="notify-status">Notifications are off. Reminders are for the parent.</p></section></div></div></section>
 
@@ -371,7 +371,7 @@ h1,h2,h3,.brand-copy strong{font-family:"Plus Jakarta Sans","Nunito",-apple-syst
 <section class="view" id="view-activity-schedule"><div class="act-summary-pills" style="margin-bottom:16px"><div id="act-summary-bar" style="display:flex;gap:8px;flex-wrap:wrap"></div></div><form id="act-new-form" class="card hidden" style="max-width:440px;margin-bottom:14px;padding:14px" onsubmit="saveNewActivity(event)"><strong style="font-size:14px;display:block;margin-bottom:8px">Add a new activity</strong><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="act-new-name" required maxlength="40" placeholder="Activity name (e.g. Drawing)" style="flex:1;padding:8px 10px;border:1px solid var(--line);border-radius:9px"><button type="submit" class="btn primary small">Save</button><button type="button" class="btn light small" onclick="toggleNewActForm(false)">Cancel</button></div></form><div class="cardhead" style="margin-bottom:12px"><div><h2 style="margin:0;font-size:18px">Weekly activity plan</h2><div class="sub">Edit a session, add a day, or include an optional note.</div></div><button type="button" class="btn light small" onclick="switchView('calendar')">View calendar</button></div><section class="activity-schedule-card"><div id="activity-schedule-list" class="activity-schedule-list" aria-live="polite"></div></section><section class="card" style="margin-top:16px"><div class="cardhead" style="margin-bottom:12px"><div><h2 style="margin:0">🎒 Before we leave</h2><div class="sub">Optional quick-prep checklists for activity days.</div></div><button type="button" class="btn light small" id="act-edit-prep-btn" onclick="togglePrepEdit()">Edit checklists</button></div><div id="act-prep-grid" class="act-prep-grid"></div><div class="sub" style="margin-top:12px">Checklist items are optional and can be changed to fit your family.</div></section></section>
 
 
-<section class="view" id="view-videos"><div class="columns"><div class="stack"><section class="card"><div class="cardhead"><div><h2>Parent Director · Music &amp; Science Series</h2><div class="sub">Short 2–4 min co-host videos modeled on Music with Isabelle · 15–20 min total</div></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="label blue" id="video-series-progress">0 / 8 filmed</span><button type="button" class="btn light small" onclick="toggleCustomEpForm()">＋ Custom episode</button></div></div><form id="video-custom-form" class="video-custom-form hidden" onsubmit="saveCustomEpisode(event)"><div style="display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:8px"><input id="custom-ep-title" required maxlength="80" placeholder="Episode title (e.g., How My Piano Keys Work)"><select id="custom-ep-cat"><option value="music">🎵 Music</option><option value="science">🔬 Science</option></select></div><input id="custom-ep-props" maxlength="100" placeholder="Props needed (e.g., Piano + stuffed bear)"><input id="custom-ep-cue" maxlength="140" placeholder="Parent off-camera cue (1 question to ask Isabella)"><input id="custom-ep-opener" maxlength="140" placeholder="Isabella’s opening line (optional)"><div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" class="btn light small" onclick="toggleCustomEpForm(false)">Cancel</button><button type="submit" class="btn primary small">Add episode</button></div></form><div class="video-filter-row" id="video-filter-row"></div><div class="video-ep-tabs" id="video-ep-tabs" role="tablist" aria-label="Choose video episode"></div><div id="video-director-detail"></div></section><section class="card"><div class="cardhead"><div><h2>Upload &amp; clip studio</h2><div class="sub">Save finished clips locally on this device and tag them by episode</div></div><span class="label green">Family project</span></div><div class="video-drop" id="drop-zone"><div class="video-icon">🎬</div><strong>Upload a finished video</strong><p>Choose a clip you recorded together, tag its episode, and add notes.</p><button class="btn primary small" id="choose-video">Choose video</button><input id="video-file" class="hidden" type="file" accept="video/*"></div><div id="video-list" class="video-list"></div><div class="privacy-note">Demo storage: finished clips stay in this browser on this device only. They are not sent to a shared family account.</div></section></div><div class="stack"><section class="card"><div class="cardhead"><div><h2>Reference videos (Watch for inspiration)</h2><div class="sub" id="ref-video-sub">Matched to the selected episode</div></div><button type="button" class="btn light small" id="ref-video-toggle" onclick="toggleAllRefVideos()">Show all 7</button></div><div class="ref-video-list" id="ref-video-list"></div></section><section class="card" style="background:#1f2144;color:white;border-color:#1f2144"><div class="cardhead"><div><h2>Video library</h2><div class="sub" style="color:#c6c9e6">Saved family learning clips</div></div><span style="font-size:25px">▶</span></div><p class="text" style="color:#c6c9e6">Build a collection of Isabella’s mini-episodes—music demos, sound experiments, and piano/science clips.</p><strong id="video-library-count">No clips saved yet</strong></section><section class="card"><h2 style="margin-top:0">After filming</h2><p class="text">Watch the clip together right away. Ask Isabella what her favourite part was, celebrate her effort, and mark the episode filmed.</p></section></div></div></section>
+<section class="view" id="view-videos"><div class="columns"><div class="stack"><section class="card"><div class="cardhead"><div><h2>Parent Director · Music &amp; Science Series</h2><div class="sub">Short 5–6 min co-host videos modeled on Music with Isabelle · 50–60 min total</div></div><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="label blue" id="video-series-progress">0 / 8 filmed</span><button type="button" class="btn light small" onclick="toggleCustomEpForm()">＋ Custom episode</button></div></div><form id="video-custom-form" class="video-custom-form hidden" onsubmit="saveCustomEpisode(event)"><div style="display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:8px"><input id="custom-ep-title" required maxlength="80" placeholder="Episode title (e.g., How My Piano Keys Work)"><select id="custom-ep-cat"><option value="music">🎵 Music</option><option value="science">🔬 Science</option></select></div><input id="custom-ep-props" maxlength="100" placeholder="Props needed (e.g., Piano + stuffed bear)"><input id="custom-ep-cue" maxlength="140" placeholder="Parent off-camera cue (1 question to ask Isabella)"><input id="custom-ep-opener" maxlength="140" placeholder="Isabella’s opening line (optional)"><div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" class="btn light small" onclick="toggleCustomEpForm(false)">Cancel</button><button type="submit" class="btn primary small">Add episode</button></div></form><div class="video-filter-row" id="video-filter-row"></div><div class="video-ep-tabs" id="video-ep-tabs" role="tablist" aria-label="Choose video episode"></div><div id="video-director-detail"></div></section><section class="card"><div class="cardhead"><div><h2>Upload &amp; clip studio</h2><div class="sub">Save finished clips locally on this device and tag them by episode</div></div><span class="label green">Family project</span></div><div class="video-drop" id="drop-zone"><div class="video-icon">🎬</div><strong>Upload a finished video</strong><p>Choose a clip you recorded together, tag its episode, and add notes.</p><button class="btn primary small" id="choose-video">Choose video</button><input id="video-file" class="hidden" type="file" accept="video/*"></div><div id="video-list" class="video-list"></div><div class="privacy-note">Demo storage: finished clips stay in this browser on this device only. They are not sent to a shared family account.</div></section></div><div class="stack"><section class="card"><div class="cardhead"><div><h2>Reference videos (Watch for inspiration)</h2><div class="sub" id="ref-video-sub">Matched to the selected episode</div></div><button type="button" class="btn light small" id="ref-video-toggle" onclick="toggleAllRefVideos()">Show all 7</button></div><div class="ref-video-list" id="ref-video-list"></div></section><section class="card" style="background:#1f2144;color:white;border-color:#1f2144"><div class="cardhead"><div><h2>Video library</h2><div class="sub" style="color:#c6c9e6">Saved family learning clips</div></div><span style="font-size:25px">▶</span></div><p class="text" style="color:#c6c9e6">Build a collection of Isabella’s mini-episodes—music demos, sound experiments, and piano/science clips.</p><strong id="video-library-count">No clips saved yet</strong></section><section class="card"><h2 style="margin-top:0">After filming</h2><p class="text">Watch the clip together right away. Ask Isabella what her favourite part was, celebrate her effort, and mark the episode filmed.</p></section></div></div></section>
 
 
 
@@ -557,14 +557,11 @@ if (!localStorage.getItem("sk-move-films-sun-v1")) {
 renderAll();toast(b.checked?'Activity complete—well done Isabella! 🌟':'Activity moved back to the plan')}})}
 let calendarMode='week';let calMonthShift=0;let calYearShift=0;
 function setCalendarMode(mode){
-  calendarMode=['week','month','agenda'].includes(mode)?mode:'week';
+  calendarMode=['week','agenda'].includes(mode)?mode:'week';
   $('#calendar-week-panel').hidden=calendarMode!=='week';
   $('#calendar-agenda-panel').hidden=calendarMode!=='agenda';
-  $('#calendar-month-panel').hidden=calendarMode!=='month';
-  
-  const unit=calendarMode==='month'?'month':'week';
-  if($('#calendar-prev'))$('#calendar-prev').textContent=`‹ Previous ${unit}`;
-  if($('#calendar-next'))$('#calendar-next').textContent=`Next ${unit} ›`;
+  if($('#calendar-prev'))$('#calendar-prev').textContent='‹ Previous week';
+  if($('#calendar-next'))$('#calendar-next').textContent='Next week ›';
   $$('[data-calendar-mode]').forEach(button=>{let selected=button.dataset.calendarMode===calendarMode;button.classList.toggle('active',selected);button.setAttribute('aria-selected',String(selected))});
 }
 function renderMonthAndYear(){
@@ -589,6 +586,7 @@ function renderMonthAndYear(){
         const isToday=isoDate(d)===todayStr;
         const pills=[];
         if(day==='Sat')pills.push({cls:'fun',title:'📚 Fun & reading',time:'13:30–15:30',sub:''});
+        if(day==='Sun')pills.push({cls:'reading',title:'🎬 Weekend project',time:'5–6 min video',sub:''});
         Object.entries(activitySchedules).forEach(([name,items])=>{
           if(name==='School'||name==='Fun and reading')return;
           items.filter(x=>x.day.slice(0,3)===day).forEach(x=>{
@@ -628,14 +626,15 @@ const dayItems=(day,iso)=>{
     if(name==='School'||name==='Fun and reading')return;
     items.filter(x=>x.day.slice(0,3)===day).forEach(x=>{
       const icon=name==='Piano'?'🎹':name==='Tennis'?'🎾':name==='Swimming'?'🏊':'🌟';
-      list.push({cls:'',title:`${icon} ${name}`,time:x.time,sub:''});
+      list.push({cls:'',title:`${icon} ${name}`,time:x.time,go:'activity-schedule'});
     });
   });
   const isWkday=['Mon','Tue','Wed','Thu','Fri'].includes(day);
-  list.push({cls:'reading',title:'🃏 Read word cards together',time:isWkday?'19:30–19:40':'20:00–20:10',sub:'Daily English · 10 min'});
-  if(isWkday)list.push({cls:'reading',title:'📚 Read two books together',time:'20:00–20:30',sub:'30 mins · Book 1 & Book 2 from home shelf'});
-  if(isWkday)list.push({cls:'',title:'🧮 Math (homework)',time:'20:30–21:00',sub:'30 mins · School math homework'});
-  if(day==='Sat')list.unshift({cls:'fun',title:'📚 Fun & reading · 2 books',time:'13:30–15:30',sub:'Book 1 & Book 2 from home shelf'});
+  if(day==='Sat')list.unshift({cls:'fun',title:'📚 Fun & reading',time:'13:30–15:30',go:'reading-plan'});
+  if(day==='Sun')list.push({cls:'reading',title:'🎬 Weekend project',time:'5–6 min video',go:'videos'});
+  list.push({cls:'reading',title:'🃏 Word cards',time:isWkday?'19:30–19:40':'20:00–20:10',go:'lessons'});
+  if(isWkday)list.push({cls:'reading',title:'📚 Read 2 books',time:'20:00–20:30',go:'reading-plan'});
+  if(isWkday)list.push({cls:'',title:'🧮 Math homework',time:'20:30–21:00',go:'world'});
   return list;
 };
 $('#calendar-grid').className='';
@@ -653,7 +652,7 @@ $('#calendar-grid').innerHTML=`
       return `
         <div class="cal-day-card ${isToday?'today':''}">
           <div class="cal-day-head"><strong>${day}</strong><small>${dateLbl}</small></div>
-          ${items.length?items.map(it=>`<div class="cal-day-pill ${it.cls}"><strong>${it.title}</strong>${it.time?`<small>${it.time}</small>`:""}${it.sub?`<small>${it.sub}</small>`:""}</div>`).join(''):`<div class="cal-day-pill rest">🌿 Rest &amp; family time</div>`}
+          ${items.length?items.map(it=>`<div class="cal-day-pill ${it.cls}" style="cursor:pointer" onclick="if('${it.go}'==='activity-schedule')renderActivitySchedule();if('${it.go}'==='lessons')setLessonSubjectView('English');switchView('${it.go}')"><strong>${it.title}</strong>${it.time?`<small>${it.time}</small>`:""}</div>`).join(''):`<div class="cal-day-pill rest">🌿 Rest &amp; family time</div>`}
         </div>
       `;
     }).join('')}
@@ -2367,7 +2366,7 @@ const videoEpisodes = [
     cat: "music",
     label: "Ep 1 · Rhythm",
     title: "Ep 1 · Fast, Slow & Clap-Along Rhythm",
-    duration: "2–3 min",
+    duration: "5–6 mins",
     model: "Music with Meg · Introduction to Tempo! & Learning Rhythm",
     props: "Clapping hands or two wooden spoons",
     cue: "“Can you clap a slow turtle beat, then a fast rabbit beat—and make a rhythm for me to copy?”",
@@ -2394,7 +2393,7 @@ const videoEpisodes = [
     cat: "music",
     label: "Ep 2 · Pitch",
     title: "Ep 2 · High & Low Pitch on the Piano",
-    duration: "2–3 min",
+    duration: "5–6 mins",
     model: "Music with Meg (Easy Pitch Guide)",
     props: "Piano (or voices) + 2 toy animals (bird = high, bear = low)",
     cue: "“Can you play a bird sound? Now a bear sound? Which one is high and which one is low?”",
@@ -2421,7 +2420,7 @@ const videoEpisodes = [
     cat: "music",
     label: "Ep 3 · Dynamics",
     title: "Ep 3 · Loud & Quiet (Forte & Piano)",
-    duration: "2–3 min",
+    duration: "5–6 mins",
     model: "Music with Meg · What Are Dynamics?",
     props: "Piano or clapping hands + Happy Birthday song",
     cue: "“Let’s sing Happy Birthday super quietly like a mouse (piano), then loud like a lion (forte)!”",
@@ -2447,7 +2446,7 @@ const videoEpisodes = [
     cat: "science",
     label: "Ep 4 · Sound Waves",
     title: "Ep 4 · Dancing Rice — See Sound Waves!",
-    duration: "3–4 min",
+    duration: "5–6 mins",
     model: "SciShow Kids · What is Sound? & Music with Michal",
     props: "Empty can + rubber band (or bowl, plastic wrap & rice)",
     cue: "“Look closely at the rubber band or rice—what happens when the vibration stops?”",
@@ -2471,7 +2470,7 @@ const videoEpisodes = [
     cat: "music",
     label: "Ep 5 · Piano Warm-Up",
     title: "Ep 5 · Piano Finger Warm-Up & 5-Note Song",
-    duration: "2–3 min",
+    duration: "5–6 mins",
     model: "Music with Meg · Learn the Note Names! & How to Read Music!",
     props: "Piano + 5-finger C-position sticker/marker",
     cue: "“Can you show us your spider fingers and play your 5-note tune going up and down?”",
@@ -2496,7 +2495,7 @@ const videoEpisodes = [
     cat: "science",
     label: "Ep 6 · Sink or Float",
     title: "Ep 6 · Sink or Float? Pool Science",
-    duration: "3 min",
+    duration: "5–6 mins",
     model: "SciShow Kids (Predict & Test)",
     props: "Clear container 3/4 full of water, stick, metal spoon, plastic spoon, coin (penny)",
     cue: "“Before we drop it in—do you guess it will sink or float? Why?”",
@@ -2520,7 +2519,7 @@ const videoEpisodes = [
     cat: "music",
     label: "Ep 7 · Time Signatures",
     title: "Ep 7 · Time Signatures (3/4 & 4/4)",
-    duration: "2–3 min",
+    duration: "5–6 mins",
     model: "Music with Meg · Introduction to Time Signatures",
     props: "Piano or clapping hands + 3/4 & 4/4 flashcard",
     cue: "“Can you count 1-2-3 for a waltz, then 1-2-3-4 like a march?”",
@@ -2546,7 +2545,7 @@ const videoEpisodes = [
     cat: "music",
     label: "Ep 8 · Rests",
     title: "Ep 8 · Musical Rests (Silence!)",
-    duration: "2–3 min",
+    duration: "5–6 mins",
     model: "Music with Meg · Rhythm Level 3: Rests!",
     props: "Clapping hands or piano + freeze-pose game",
     cue: "“Clap-clap-SHH-clap! Can you freeze on the rest beat?”",
@@ -2571,7 +2570,7 @@ const videoEpisodes = [
     cat: "music",
     label: "Ep 9 · Note Lengths",
     title: "Ep 9 · Long & Short Notes (Minims & Semibreves)",
-    duration: "2–3 min",
+    duration: "5–6 mins",
     model: "Music with Meg · Rhythm Level 2: Minims & Semibreves",
     props: "Piano + 4-count hand/arm stretch",
     cue: "“Can you hold a 4-beat semibreve note, then play quick 1-beat notes?”",
@@ -2597,7 +2596,7 @@ const videoEpisodes = [
     cat: "music",
     label: "Ep 10 · Intervals",
     title: "Ep 10 · Tones, Semitones & Octaves",
-    duration: "2–3 min",
+    duration: "5–6 mins",
     model: "Music with Meg · Basic Intervals",
     props: "Piano keyboard (white + black keys)",
     cue: "“Can you show a baby-step semitone, a big-step tone, and a giant octave jump?”",
@@ -2620,10 +2619,20 @@ const videoEpisodes = [
 
 const referenceVideos = [
   {
+    title: "Introduction to Tempo! | Kids Music Lessons",
+    channel: "Music with Meg",
+    forEp: "Best for Ep 1 · Rhythm",
+    epIds: ["ep1"],
+    tag: "Tempo",
+    tagClass: "blue",
+    tip: "Teaches slow and fast speeds (Adagio, Andante, Allegro) in a kid-friendly way.",
+    url: "https://www.youtube.com/watch?v=W-x7s-mIXPc"
+  },
+  {
     title: "Make Music Come Alive: Easy Pitch Guide for Kids",
     channel: "Music with Meg",
-    forEp: "Best for Ep 2 & Ep 3",
-    epIds: ["ep2", "ep3"],
+    forEp: "Best for Ep 2 · Pitch",
+    epIds: ["ep2"],
     tag: "Direct model",
     tagClass: "blue",
     tip: "Shows 1 clear concept (high vs. low pitch) with warm energy and listen-and-guess prompts.",
@@ -2632,57 +2641,17 @@ const referenceVideos = [
   {
     title: "What Are Dynamics? | The Louds and Quiets of Music",
     channel: "Music with Meg",
-    forEp: "Best for Ep 3 & Ep 7",
-    epIds: ["ep3", "ep7"],
+    forEp: "Best for Ep 3 · Dynamics",
+    epIds: ["ep3"],
     tag: "Music",
     tagClass: "blue",
     tip: "Uses Happy Birthday to demonstrate forte (loud) and piano (quiet) in a playful way.",
     url: "https://www.youtube.com/watch?v=trcJpTErpEo"
   },
   {
-    title: "Introduction to Tempo! | Kids Music Lessons",
-    channel: "Music with Meg",
-    forEp: "Best for Ep 1",
-    epIds: ["ep1"],
-    tag: "Tempo",
-    tagClass: "blue",
-    tip: "Teaches slow and fast speeds (Adagio, Andante, Allegro) in a kid-friendly way.",
-    url: "https://www.youtube.com/watch?v=W-x7s-mIXPc"
-  },
-  {
-    title: "Learning Rhythm: Crotchets and Quavers! | Kids Music Lessons",
-    channel: "Music with Meg",
-    forEp: "Best for Ep 1 & Ep 7",
-    epIds: ["ep1", "ep7"],
-    tag: "Rhythm",
-    tagClass: "blue",
-    tip: "Introduces steady beats and simple clapping rhythms for beginners.",
-    url: "https://www.youtube.com/watch?v=WrEROwDoIcg"
-  },
-  {
-    title: "Learn the Note Names! | Kids Music Lessons",
-    channel: "Music with Meg",
-    forEp: "Best for Ep 5",
-    epIds: ["ep5"],
-    tag: "Notes",
-    tagClass: "blue",
-    tip: "Covers the musical alphabet (A–B–C–D–E–F–G) to pair with 5-note piano warm-ups.",
-    url: "https://www.youtube.com/watch?v=zMCTRFs7Qok"
-  },
-  {
-    title: "How to Read Music! | Kids Music Lessons",
-    channel: "Music with Meg",
-    forEp: "Best for Ep 5",
-    epIds: ["ep5"],
-    tag: "Reading Music",
-    tagClass: "blue",
-    tip: "Shows how notes sit on the stave after learning the note names.",
-    url: "https://www.youtube.com/watch?v=f5ckSujlVTo"
-  },
-  {
     title: "Let’s Make Waves! Sound Wave Science and Music",
     channel: "Music with Michal",
-    forEp: "Best for Ep 4",
+    forEp: "Best for Ep 4 · Sound Waves",
     epIds: ["ep4"],
     tag: "Experiment",
     tagClass: "green",
@@ -2690,49 +2659,19 @@ const referenceVideos = [
     url: "https://www.youtube.com/watch?v=76h1-xxiHwI"
   },
   {
-    title: "Learn Music w/ Mr. Rob (Sweet Beets & Solfege)",
-    channel: "Prodigies Music Lessons",
-    forEp: "Best for Ep 2 & Ep 1",
-    epIds: ["ep2", "ep1"],
-    tag: "Interactive",
-    tagClass: "peach",
-    tip: "Great hand-sign and colored-note cues for quick copycat rhythm games.",
-    url: "https://www.youtube.com/watch?v=qb1n7BDsNo4"
-  },
-  {
-    title: "How to Dictate the Rhythm of Hot Cross Buns",
-    channel: "Hoffman Academy",
-    forEp: "Best for Ep 1",
-    epIds: ["ep1"],
-    tag: "Piano",
-    tagClass: "blue",
-    tip: "Kid-friendly beat & rhythm lesson using quarter notes, rests, and eighth notes.",
-    url: "https://www.youtube.com/watch?v=SqcJGuLcFyQ"
-  },
-  {
-    title: "How to Play Chocolate (5-Finger C Position)",
-    channel: "Hoffman Academy",
-    forEp: "Best for Ep 5",
+    title: "5 Fingers Exercise for Piano | Learn Piano The Easy Way",
+    channel: "Fun-Key Music",
+    forEp: "Best for Ep 5 · Piano Warm-Up",
     epIds: ["ep5"],
     tag: "Piano",
     tagClass: "blue",
-    tip: "Introduces 5-finger C-position warm-up and solfège notes (do-re-mi-fa-so).",
-    url: "https://www.youtube.com/watch?v=LvuXIJXNjtQ"
-  },
-  {
-    title: "What is Sound? | Physics for Kids",
-    channel: "SciShow Kids",
-    forEp: "Best for Ep 4 & Ep 8",
-    epIds: ["ep4", "ep8"],
-    tag: "Science",
-    tagClass: "green",
-    tip: "Model for asking one curious question and answering it in 3 short visual steps.",
-    url: "https://www.youtube.com/watch?v=3-xKZKxXuu0"
+    tip: "Kid-friendly visual 5-finger keyboard warm-up for little hands.",
+    url: "https://www.youtube.com/watch?v=0DAtGXVBH7g"
   },
   {
     title: "Sink or Float?",
     channel: "SciShow Kids",
-    forEp: "Best for Ep 6",
+    forEp: "Best for Ep 6 · Sink or Float",
     epIds: ["ep6"],
     tag: "Science",
     tagClass: "green",
@@ -2742,7 +2681,7 @@ const referenceVideos = [
   {
     title: "Introduction to Time Signatures: 3/4 and 4/4 time!",
     channel: "Music with Meg",
-    forEp: "Best for Ep 7",
+    forEp: "Best for Ep 7 · Time Signatures",
     epIds: ["ep7"],
     tag: "Time Signatures",
     tagClass: "blue",
@@ -2752,7 +2691,7 @@ const referenceVideos = [
   {
     title: "Rhythm Level 3: Rests! | Kids Music Lessons",
     channel: "Music with Meg",
-    forEp: "Best for Ep 20",
+    forEp: "Best for Ep 8 · Rests",
     epIds: ["ep8"],
     tag: "Rests",
     tagClass: "blue",
@@ -2762,7 +2701,7 @@ const referenceVideos = [
   {
     title: "Rhythm Level 2: Minims, Semi-breves & Semi-quavers!",
     channel: "Music with Meg",
-    forEp: "Best for Ep 21",
+    forEp: "Best for Ep 9 · Note Lengths",
     epIds: ["ep9"],
     tag: "Note Lengths",
     tagClass: "blue",
@@ -2772,22 +2711,12 @@ const referenceVideos = [
   {
     title: "Basic Intervals: Tones, Semi-tones and Octaves!",
     channel: "Music with Meg",
-    forEp: "Best for Ep 10",
+    forEp: "Best for Ep 10 · Intervals",
     epIds: ["ep10"],
     tag: "Intervals",
     tagClass: "blue",
     tip: "Shows baby-step semitones, whole tones, and octave jumps on the keyboard.",
     url: "https://www.youtube.com/watch?v=erTX-IYfPnU"
-  },
-  {
-    title: "5 Fingers Exercise for Piano | Learn Piano The Easy Way",
-    channel: "Fun-Key Music",
-    forEp: "Best for Ep 5",
-    epIds: ["ep5"],
-    tag: "Piano",
-    tagClass: "blue",
-    tip: "Kid-friendly visual 5-finger keyboard warm-up for little hands.",
-    url: "https://www.youtube.com/watch?v=0DAtGXVBH7g"
   }
 ];
 
@@ -2936,7 +2865,7 @@ function saveCustomEpisode(e) {
     custom: true,
     label: `Ep ${num} · ${title.slice(0, 16)}${title.length > 16 ? "…" : ""}`,
     title: `Ep ${num} · ${title}`,
-    duration: "2–4 min",
+    duration: "5–6 mins",
     model: "Parent custom episode",
     props,
     cue,
