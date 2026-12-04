@@ -649,7 +649,8 @@ const dayItems=(day,iso)=>{
     items.filter(x=>x.day.slice(0,3)===day).forEach(x=>{
       const icon=name==='Piano'?'🎹':name==='Tennis'?'🎾':name==='Swimming'?'🏊':'🌟';
       const match=(planDay(day).activities||[]).find(a=>a.subject===name||(a.title||'').toLowerCase().includes(name.toLowerCase()));
-      pushEv({cls:'',title:`${icon} ${name}`,time:x.time,go:'activity-schedule',done:!!(match&&match.done)});
+      const schedKey=`${day}|${name}|${x.time}`;
+      pushEv({cls:'',title:`${icon} ${name}`,time:x.time,go:'activity-schedule',done:!!((match&&match.done)||(typeof schedDoneMap!=='undefined'&&schedDoneMap[schedKey]))});
     });
   });
   (planDay(day).activities||[]).forEach(a=>{
@@ -1610,6 +1611,15 @@ function moveWorldActivityToNextDay(actId){
 renderAll();
   toast('Moved to '+nextDay+'!');
 }
+function removeWorldActivity(actId){
+  const p=planDay(days[worldSelectedDay]);
+  const idx=p.activities.findIndex(a=>String(a.id)===String(actId));
+  if(idx===-1)return;
+  p.activities.splice(idx,1);
+  save('sk-study-plan',plan);
+  renderAll();
+  toast('Removed time block');
+}
 function shiftWorldUncheckedToNextDay(){
   const day=days[worldSelectedDay],nextDay=days[(worldSelectedDay+1)%7];
   const p=planDay(day),np=planDay(nextDay);
@@ -1657,6 +1667,7 @@ function worldSlotPeriod(item){
   if(hr>=18)return 'evening';
   return 'afternoon';
 }
+let schedDoneMap=JSON.parse(localStorage.getItem('sk-sched-done')||'{}');
 function buildWorldTimeline(dayIdx){
   const fullDays=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
   const day=days[dayIdx],fullDay=fullDays[dayIdx],p=planDay(day);
@@ -1664,9 +1675,12 @@ function buildWorldTimeline(dayIdx){
   if(dayIdx<5)items.push({id:'school-'+day,period:'morning',time:'08:00–16:00',title:'🏫 School',meta:'Regular school day',done:false,locked:true});
   const existingTitles=p.activities.map(a=>(a.subject+' '+a.title).toLowerCase());
   const sched=worldScheduleFor(fullDay).filter(x=>!['School','Reading','Word cards','English'].includes(x.name)&&!existingTitles.some(t=>t.includes(x.name.toLowerCase())));
-  sched.forEach((x,idx)=>items.push({id:'sched-'+day+'-'+idx,period:worldSlotPeriod(x),time:x.time,title:`${x.icon} ${x.name}`,meta:x.detail||'Scheduled activity',done:false,locked:true}));
+  sched.forEach((x,idx)=>{
+    const schedKey=`${day}|${x.name}|${x.time}`;
+    items.push({id:'sched-'+day+'-'+idx,period:worldSlotPeriod(x),time:x.time,title:`${x.icon} ${x.name}`,meta:x.detail||'Scheduled activity',done:!!schedDoneMap[schedKey],schedKey});
+  });
   p.activities.forEach(a=>{
-    items.push({id:a.id,period:worldSlotPeriod(a),time:a.time||(a.duration?a.duration+' min':'Flexible'),title:a.title,meta:`${a.subject} · ${a.detail||''}`,done:!!a.done,actId:a.id,isBook:a.subject==='Reading'||(a.id&&a.id.endsWith('-book'))});
+    items.push({id:a.id,period:worldSlotPeriod(a),time:a.time||(a.duration?a.duration+' min':'Flexible'),title:a.title,meta:`${a.subject} · ${a.detail||''}`,done:!!a.done,actId:a.id,removable:String(a.id||'').startsWith('wb-')||a.subject==='Plan',isBook:a.subject==='Reading'||(a.id&&a.id.endsWith('-book'))});
   });
   return items.sort((a,b)=>String(a.time).localeCompare(String(b.time)));
 }
@@ -1705,10 +1719,11 @@ function renderWorld(){
   return `<div class="world-period-group"><div class="world-period-label">${lbl}</div><div class="world-slot-list">${items.map(a=>{
    const showTapPills=a.isBook&&worldSelectedDay===todayIndex;
    const bookMeta=showTapPills?(tapCount===2?'✓ Both books read today':`${tapCount} / 2 books read today · Pick from her shelf at home`):a.meta;
-   return `<div class="world-slot ${a.done?'done':''}"><span class="world-slot-time">${esc(a.time)}</span><div><span class="world-slot-title">${esc(a.title)}</span><span class="world-slot-meta">${esc(bookMeta)}</span>${showTapPills?`<div class="tap-books"><button type="button" class="tap-pill ${tapData.b1?'checked':''}" onclick="toggleTapBook(0)">${tapData.b1?'✓ Book 1 Read':'📖 Book 1'}</button><button type="button" class="tap-pill ${tapData.b2?'checked':''}" onclick="toggleTapBook(1)">${tapData.b2?'✓ Book 2 Read':'📖 Book 2'}</button></div>`:''}</div><div class="world-slot-btns">${a.actId?`<button type="button" class="world-move-btn" onclick="moveWorldActivityToNextDay('${esc(a.actId)}')">→ Next day</button>`:''}${a.actId?`<input type="checkbox" data-world-check="${esc(a.actId)}" aria-label="Mark ${esc(a.title)} complete" ${a.done?'checked':''} style="width:18px;height:18px;accent-color:var(--green)">`:''}</div></div>`;
+   return `<div class="world-slot ${a.done?'done':''}"><span class="world-slot-time">${esc(a.time)}</span><div><span class="world-slot-title">${esc(a.title)}</span><span class="world-slot-meta">${esc(bookMeta)}</span>${showTapPills?`<div class="tap-books"><button type="button" class="tap-pill ${tapData.b1?'checked':''}" onclick="toggleTapBook(0)">${tapData.b1?'✓ Book 1 Read':'📖 Book 1'}</button><button type="button" class="tap-pill ${tapData.b2?'checked':''}" onclick="toggleTapBook(1)">${tapData.b2?'✓ Book 2 Read':'📖 Book 2'}</button></div>`:''}</div><div class="world-slot-btns">${a.removable?`<button type="button" class="world-move-btn" onclick="removeWorldActivity('${esc(a.actId)}')" title="Remove block">×</button>`:''}${a.actId?`<button type="button" class="world-move-btn" onclick="moveWorldActivityToNextDay('${esc(a.actId)}')">→ Next day</button>`:''}${a.actId?`<input type="checkbox" data-world-check="${esc(a.actId)}" aria-label="Mark ${esc(a.title)} complete" ${a.done?'checked':''} style="width:18px;height:18px;accent-color:var(--green)">`:''}${a.schedKey?`<input type="checkbox" data-sched-check="${esc(a.schedKey)}" aria-label="Mark ${esc(a.title)} complete" ${a.done?'checked':''} style="width:18px;height:18px;accent-color:var(--green)">`:''}</div></div>`;
   }).join('')}</div></div>`;
  }).join('');
  $$('[data-world-check]').forEach(c=>c.onchange=()=>{const a=p.activities.find(x=>String(x.id)===c.dataset.worldCheck);if(a){a.done=c.checked;if(worldSelectedDay===todayIndex&&(a.subject==='Reading'||(a.id&&a.id.endsWith('-book')))){const iso=todayISO();const cur=getTapBooksForDate(iso);cur.b1=c.checked;cur.b2=c.checked;tapBooksLog[iso]=cur;save('sk-tap-books',tapBooksLog);}save('sk-study-plan',plan);renderAll()}});
+ $$('[data-sched-check]').forEach(c=>c.onchange=()=>{schedDoneMap[c.dataset.schedCheck]=c.checked;if(!c.checked)delete schedDoneMap[c.dataset.schedCheck];save('sk-sched-done',schedDoneMap);renderAll()});
  const nextIdx=(worldSelectedDay+1)%7,nextItems=buildWorldTimeline(nextIdx);
  if($('#world-tomorrow-title'))$('#world-tomorrow-title').textContent=`Next day · ${fullDays[nextIdx]}`;
  if($('#world-tomorrow-preview'))$('#world-tomorrow-preview').innerHTML=nextItems.map(x=>`<div style="padding:8px 10px;border-radius:10px;background:#faf9ff;border:1px solid var(--line);font-size:13px"><strong>${esc(x.time)}</strong> · ${esc(x.title)}</div>`).join('');
@@ -1720,7 +1735,7 @@ function renderWorld(){
  if($('#world-weekly-strip')){
   const wcDone=days.filter(d=>planDay(d).activities.some(a=>a.done&&(a.subject==='English'||(a.id&&a.id.endsWith('-cards'))))).length;
   const actTotal=Object.values(activitySchedules||{}).reduce((s,arr)=>s+(arr?arr.length:0),0);
-  const actDone=days.reduce((s,d)=>s+planDay(d).activities.filter(a=>a.done&&['Piano','Tennis','Swimming'].includes(a.subject)).length,0);
+  const actDone=days.reduce((s,d)=>s+planDay(d).activities.filter(a=>a.done&&['Piano','Tennis','Swimming'].includes(a.subject)).length,0)+Object.values(schedDoneMap||{}).filter(Boolean).length;
   $('#world-weekly-strip').innerHTML=`<span class="label" style="font-size:12px;padding:4px 10px">🃏 Word cards: ${wcDone}/7</span><span class="label green" style="font-size:12px;padding:4px 10px">📚 Books this week: ${wkRead}/12</span><span class="label blue" style="font-size:12px;padding:4px 10px">🎹 Activities: ${actDone}/${actTotal}</span>`;
  }
  const next=p.activities.find(a=>!a.done);if($('#world-next-box'))$('#world-next-box').innerHTML=next?`<div><strong>Up next · ${esc(next.subject)}</strong><p>${esc(next.detail||'Ready when Isabella is.')}</p></div>`:total?'<div><strong>All planned activities complete 🌟</strong><p>There is room for a break or free play.</p></div>':'';
