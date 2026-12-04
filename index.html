@@ -224,7 +224,10 @@ h1,h2,h3,.brand-copy strong{font-family:"Plus Jakarta Sans","Nunito",-apple-syst
 .calendar-agenda-date strong{font-size:13px}
 .calendar-agenda-date small{margin-top:3px;color:var(--muted);font-size:13px}
 .calendar-agenda-events{display:grid;gap:6px}
-.calendar-agenda-event{display:grid;grid-template-columns:75px minmax(0,1fr) auto;gap:9px;align-items:center;padding:8px 10px;border-radius:9px;background:#fafaff}
+.calendar-agenda-event{display:grid;grid-template-columns:108px minmax(0,1fr) auto;gap:10px;align-items:center;padding:7px 10px;border-radius:9px;background:#fafaff}
+.calendar-agenda-event.done,.cal-day-pill.done{background:#edf9f2;border-color:#bfe6cf;color:#24724f}
+.cal-day-pill.done small{color:#3a8b66}
+.calendar-agenda-event>span:first-child{white-space:nowrap;font-size:13px;color:var(--muted);font-weight:600}
 .calendar-agenda-event strong{font-size:14px}
 .calendar-agenda-event small{color:var(--muted);font-size:13px}
 .calendar-agenda-event .label{justify-self:end}
@@ -368,7 +371,7 @@ h1,h2,h3,.brand-copy strong{font-family:"Plus Jakarta Sans","Nunito",-apple-syst
 <section class="welcome"><div><div class="eyebrow" id="date-label">Parent-managed routine · Isabella (Age 6)</div><h1 id="greeting">Today’s Plan</h1><p id="page-subtitle">Manage Isabella’s daily learning, reading, and weekly schedule.</p></div><div class="welcome-action parent-only"><button class="btn primary" id="journey-header-add-lesson">＋ Add lesson</button><button class="btn primary" id="add-task-open">＋ Add task</button><button class="btn light" id="open-study-builder" onclick="openStudyBuilder()">✨ Create Study Plan</button><button class="btn primary" id="world-add-task">＋ Add activity</button><button class="btn primary" id="act-header-new" onclick="toggleNewActForm()">＋ New activity</button></div></section>
 
 <section class="view current" id="view-world"><div class="world-welcome"><img class="world-welcome-art" src="assets/isabella-reading.jpg" alt="Isabella reading"><div><div class="eyebrow" id="world-date-label">Parent Planner · Isabella (Age 6)</div><h2>Isabella’s Plan for Today</h2><p>A clear view of school, after-school activities, word cards, and this week’s reading.</p><div id="world-weekly-strip" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"></div></div></div><section class="card world-week-card parent-only"><div class="cardhead"><div><h2>Week at a glance</h2><div class="sub">Select a day to see its plan and schedule</div></div><span class="sub" id="world-week-label">This week</span></div><div class="world-week" id="world-week" aria-label="Choose a day from the weekly plan"></div></section><span id="video-count" class="hidden" aria-hidden="true">0</span><div class="world-grid"><div class="world-left-stack"><section class="card"><div class="cardhead"><div><h2 id="world-day-title">Today’s plan</h2><div class="sub" id="world-plan-summary">Morning → Afternoon → Evening timeline</div></div><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><div class="world-day-switch"><button type="button" id="world-btn-today" class="active" onclick="selectWorldQuickDay(0)">Today</button><button type="button" id="world-btn-tomorrow" onclick="selectWorldQuickDay(1)">Tomorrow</button></div><button type="button" class="btn light small" onclick="toggleWorldQuickAdd()">＋ Add time block</button><button type="button" class="btn light small" id="world-shift-btn" onclick="shiftWorldUncheckedToNextDay()">⏩ Shift unchecked</button><button type="button" class="btn primary small" onclick="copyWorldDayPlan()">📋 Copy day plan</button></div></div><form id="world-quick-add" class="world-quick-add hidden" onsubmit="addWorldTimeBlock(event)"><div class="world-quick-row"><input id="wqa-time" value="18:00" placeholder="Time (e.g. 18:00)"><input id="wqa-title" required maxlength="80" placeholder="What’s the plan? (e.g. Practice piano C scale)"><select id="wqa-period"><option value="afternoon">🌤️ Afternoon</option><option value="evening">🌙 Evening</option><option value="morning">🌅 Morning</option></select></div><div style="display:flex;justify-content:flex-end;gap:8px"><button type="button" class="btn light small" onclick="toggleWorldQuickAdd(false)">Cancel</button><button type="submit" class="btn primary small">Add to day</button></div></form><div class="world-tasks" id="world-tasks"></div></section></div><aside class="stack"><section class="card"><div class="cardhead"><div><h2>📚 Weekly Reading</h2><div class="sub">Her own books at home</div></div><button type="button" class="btn light small" data-goto="reading-plan">Open</button></div><div id="world-reading-summary" style="display:grid;gap:8px;font-size:14px"></div></section><section class="card"><div class="cardhead"><div><h2 id="world-tomorrow-title">Tomorrow Preview</h2><div class="sub">Items moved here appear automatically</div></div></div><div id="world-tomorrow-preview" style="display:grid;gap:7px"></div></section></aside></div><div class="world-demo-note">Example plan and learning content · not an assessment of Isabella’s ability.</div></section>
-<section class="view" id="view-calendar"><div class="calendar-layout"><section class="card calendar-card"><div class="cardhead"><div><h2>Isabella’s weekly calendar</h2><div class="sub">School, activities, and reading sessions at a glance</div></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn light small" id="calendar-export-ics" onclick="exportWeekToICS()">📅 Export .ics</button><button class="btn primary small" id="calendar-add">＋ Add activity</button></div></div><div class="calendar-toolbar"><button class="btn light small" id="calendar-prev">‹ Previous week</button><div style="display:flex;gap:6px;align-items:center"><span class="label blue" id="week-range">This week</span><button type="button" class="btn light small" id="calendar-today" onclick="weekShift=0;calMonthShift=0;renderCalendar()">Today</button></div><button class="btn light small" id="calendar-next">Next week ›</button></div><div class="calendar-mode-switch" role="tablist" aria-label="Calendar layout"><button type="button" id="calendar-tab-week" class="active" role="tab" aria-selected="true" aria-controls="calendar-week-panel" data-calendar-mode="week">Week</button><button type="button" id="calendar-tab-agenda" role="tab" aria-selected="false" aria-controls="calendar-agenda-panel" data-calendar-mode="agenda">Agenda</button></div><div id="calendar-week-panel" class="calendar-panel" role="tabpanel" aria-labelledby="calendar-tab-week"><div class="calendar-wrap"><div id="calendar-grid" class="calendar-grid"></div></div></div><div id="calendar-agenda-panel" class="calendar-agenda-panel" role="tabpanel" aria-labelledby="calendar-tab-agenda" hidden><div id="calendar-agenda-list" class="calendar-agenda-list" aria-live="polite"></div></div></section></div></section>
+<section class="view" id="view-calendar"><div class="calendar-layout"><section class="card calendar-card"><div class="cardhead"><div><h2 style="margin:0">Isabella’s weekly calendar</h2></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn light small" id="calendar-export-ics" onclick="exportWeekToICS()">📅 Export .ics</button><button class="btn primary small" id="calendar-add">＋ Add activity</button></div></div><div class="calendar-toolbar"><button class="btn light small" id="calendar-prev">‹ Previous week</button><div style="display:flex;gap:6px;align-items:center"><span class="label blue" id="week-range">This week</span><button type="button" class="btn light small" id="calendar-today" onclick="weekShift=0;calMonthShift=0;renderCalendar()">Today</button></div><button class="btn light small" id="calendar-next">Next week ›</button></div><div class="calendar-mode-switch" role="tablist" aria-label="Calendar layout"><button type="button" id="calendar-tab-week" class="active" role="tab" aria-selected="true" aria-controls="calendar-week-panel" data-calendar-mode="week">Week</button><button type="button" id="calendar-tab-agenda" role="tab" aria-selected="false" aria-controls="calendar-agenda-panel" data-calendar-mode="agenda">Agenda</button></div><div id="calendar-week-panel" class="calendar-panel" role="tabpanel" aria-labelledby="calendar-tab-week"><div class="calendar-wrap"><div id="calendar-grid" class="calendar-grid"></div></div></div><div id="calendar-agenda-panel" class="calendar-agenda-panel" role="tabpanel" aria-labelledby="calendar-tab-agenda" hidden><div id="calendar-agenda-list" class="calendar-agenda-list" aria-live="polite"></div></div></section></div></section>
 
 <section class="view" id="view-tasks"><div class="columns"><section class="card"><div class="cardhead"><div><h2>Isabella’s tasks</h2><div class="sub">A gentle plan for lessons, routines, and weekend projects</div></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn light small" id="tasks-shift-tomorrow" onclick="shiftUncheckedTodayToTomorrow()">⏩ Shift unchecked to tomorrow</button><button class="btn primary small" id="add-task-open2">＋ New task</button></div></div><div class="task-tabs" role="tablist" aria-label="Task views"><button class="task-tab active" data-task-view="today">Today</button><button class="task-tab" data-task-view="week">This week</button><button class="task-tab" data-task-view="routines">Routines</button></div><div class="stats"><div class="stat purple"><strong id="tasks-open">0</strong><span>Still to do</span></div><div class="stat green"><strong id="tasks-done">0</strong><span>Done today</span></div></div><div class="parent-only" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px"><button type="button" class="task-tool" onclick="addPresetTask('cards')">＋ Daily Word Cards (19:30)</button><button type="button" class="task-tool" onclick="addPresetTask('wkday-read')">＋ Mon–Fri Reading (20:00)</button><button type="button" class="task-tool" onclick="addPresetTask('math-hw')">＋ Math Homework (20:30)</button><button type="button" class="task-tool" onclick="addPresetTask('sat-read')">＋ Saturday Fun &amp; Reading (13:30)</button></div><div id="task-list" class="task-list"></div></section><div class="stack"><section class="card"><div class="cardhead"><div><h2>Flexible activities</h2><div class="sub">Keep favorite activities on the plan</div></div></div><div id="routine-list" class="task-list"></div><div class="privacy-note">Move or skip one date without changing the whole routine.</div></section><section class="card lesson-card"><div class="cardhead"><div class="lesson-badge">🔔</div><span class="label peach">Parent reminders</span></div><h2 class="lesson-title">Friendly reminders</h2><p class="lesson-desc">Choose a reminder when adding a task. Browser notifications are a demo and work only while this page is open; background push needs a notification service.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn light small" id="notify-button">Turn on browser notifications</button><button type="button" class="btn primary small" id="notify-test-btn" onclick="testParentReminder()">🔔 Test reminder</button></div><p class="privacy-note" id="notify-status">Notifications are off. Reminders are for the parent.</p></section></div></div></section>
 
@@ -637,29 +640,36 @@ const thuBooks=(curWeek?.days?.[0]?.books||[]).map(b=>rpCustomTitles[b.id]||b.ti
 const satBooks=(curWeek?.days?.[1]?.books||[]).map(b=>rpCustomTitles[b.id]||b.title);
 const dayItems=(day,iso)=>{
   const list=[];
+  const seen=new Set();
+  const pushEv=(ev)=>{
+    const k=`${ev.time||''}|${ev.title.replace(/[^\w]+/g,'').toLowerCase()}`;
+    if(seen.has(k))return;
+    seen.add(k);
+    list.push(ev);
+  };
   Object.entries(activitySchedules).forEach(([name,items])=>{
     if(name==='School'||name==='Fun and reading')return;
     items.filter(x=>x.day.slice(0,3)===day).forEach(x=>{
       const icon=name==='Piano'?'🎹':name==='Tennis'?'🎾':name==='Swimming'?'🏊':'🌟';
-      list.push({cls:'',title:`${icon} ${name}`,time:x.time,go:'activity-schedule'});
+      const match=(planDay(day).activities||[]).find(a=>a.subject===name||(a.title||'').toLowerCase().includes(name.toLowerCase()));
+      pushEv({cls:'',title:`${icon} ${name}`,time:x.time,go:'activity-schedule',done:!!(match&&match.done)});
     });
   });
-  const isWkday=['Mon','Tue','Wed','Thu','Fri'].includes(day);
-  if(day==='Sat')list.unshift({cls:'fun',title:'📚 Fun & reading',time:'13:30–15:30',go:'reading-plan'});
-  if(day==='Sun')list.push({cls:'reading',title:'🎬 Weekend project',time:'5–6 min video',go:'videos'});
-  list.push({cls:'reading',title:'🃏 Word cards',time:isWkday?'19:30–19:40':'20:00–20:10',go:'lessons'});
-  if(isWkday)list.push({cls:'reading',title:'📚 Read 2 books',time:'20:00–20:30',go:'reading-plan'});
-  if(isWkday)list.push({cls:'',title:'🧮 Math homework',time:'20:30–21:00',go:'world'});
-  return list;
+  (planDay(day).activities||[]).forEach(a=>{
+    if(['Piano','Tennis','Swimming'].includes(a.subject))return;
+    if(a.subject==='English'||(a.id&&a.id.endsWith('-cards'))) pushEv({cls:'reading',title:'🃏 Word cards',time:a.time||'19:30–19:40',go:'world',done:!!a.done});
+    else if(a.subject==='Reading'||(a.id&&a.id.endsWith('-book'))) pushEv({cls:day==='Sat'?'fun':'reading',title:day==='Sat'?'📚 Fun & reading':'📚 Read 2 books',time:a.time||'20:00–20:30',go:'reading-plan',done:!!a.done});
+    else if(a.subject==='Math'||(a.id&&a.id.endsWith('-math'))) pushEv({cls:'',title:'🧮 Math homework',time:a.time||'20:30–21:00',go:'world',done:!!a.done});
+    else if(a.subject==='Video'||a.id==='sun-video') pushEv({cls:'reading',title:a.title&&a.title.startsWith('🎬')?a.title:'🎬 '+(a.title||'Weekend project'),time:a.time||'10:30–11:30',go:'videos',done:!!a.done});
+    else pushEv({cls:'',title:a.title,time:a.time||'',go:'world',done:!!a.done});
+  });
+  if(day==='Sun'&&!localStorage.getItem('sk-builder-applied')&&!list.some(x=>x.go==='videos')){
+    pushEv({cls:'reading',title:'🎬 Weekend project',time:'10:30–11:30',go:'videos',done:false});
+  }
+  return list.sort((a,b)=>String(a.time||'').localeCompare(String(b.time||'')));
 };
 $('#calendar-grid').className='';
 $('#calendar-grid').innerHTML=`
-  <div class="cal-routine-pills">
-    <span class="cal-routine-pill school">🏫 <span><strong>School</strong> · Monday–Friday · 08:00–16:00</span></span>
-    <span class="cal-routine-pill english">🃏 <span><strong>Word cards</strong> · 19:30 (Mon–Fri) · 20:00 (Sat–Sun)</span></span>
-    <span class="cal-routine-pill reading">📚 <span><strong>Reading</strong> · Mon–Fri 20:00–20:30 · Sat 13:30–15:30</span></span>
-    <span class="cal-routine-pill">🧮 <span><strong>Math (homework)</strong> · Mon–Fri 20:30–21:00</span></span>
-  </div>
   <div class="cal-cards-7">
     ${dates.map((date,i)=>{
       const day=days[i],iso=isoDate(date),isToday=iso===todayStr,items=dayItems(day,iso);
@@ -667,7 +677,7 @@ $('#calendar-grid').innerHTML=`
       return `
         <div class="cal-day-card ${isToday?'today':''}">
           <div class="cal-day-head"><strong>${day}</strong><small>${dateLbl}</small></div>
-          ${items.length?items.map(it=>`<div class="cal-day-pill ${it.cls}" style="cursor:pointer" onclick="if('${it.go}'==='activity-schedule')if (!localStorage.getItem("sk-reset-act-v1")) {
+          ${items.length?items.map(it=>`<div class="cal-day-pill ${it.cls} ${it.done?'done':''}" style="cursor:pointer" onclick="if('${it.go}'==='activity-schedule')if (!localStorage.getItem("sk-reset-act-v1")) {
   try {
     delete activitySchedules["Dancing"];
     delete activitySchedules["dancing"];
@@ -679,7 +689,7 @@ $('#calendar-grid').innerHTML=`
     localStorage.setItem("sk-reset-act-v1", "1");
   } catch(e) {}
 }
-renderActivitySchedule();if('${it.go}'==='lessons')setLessonSubjectView('English');switchView('${it.go}')"><strong>${it.title}</strong>${it.time?`<small>${it.time}</small>`:""}</div>`).join(''):`<div class="cal-day-pill rest">🌿 Rest &amp; family time</div>`}
+renderActivitySchedule();if('${it.go}'==='lessons')setLessonSubjectView('English');switchView('${it.go}')"><strong style="display:flex;justify-content:space-between;align-items:center;gap:4px"><span>${it.title}</span>${it.done?'<span>✓</span>':''}</strong>${it.time?`<small>${it.time}</small>`:""}</div>`).join(''):`<div class="cal-day-pill rest">🌿 Rest &amp; family time</div>`}
         </div>
       `;
     }).join('')}
@@ -688,7 +698,7 @@ renderActivitySchedule();if('${it.go}'==='lessons')setLessonSubjectView('English
 if($('#calendar-agenda-list')){
   $('#calendar-agenda-list').innerHTML=dates.map((date,i)=>{
     const day=days[i],iso=isoDate(date),isToday=iso===todayStr,items=dayItems(day,iso);
-    return `<div class="calendar-agenda-day ${isToday?'today':''}"><div class="calendar-agenda-date"><strong>${day}</strong><small>${date.toLocaleDateString('en',{month:'short',day:'numeric'})}</small></div><div class="calendar-agenda-events">${items.length?items.map(it=>`<div class="calendar-agenda-event"><span>${it.time||'All day'}</span><div><strong>${it.title}</strong>${it.sub?`<small>${it.sub.replace(/<br>/g,' · ')}</small>`:""}</div></div>`).join(''):`<div class="calendar-agenda-empty">🌿 Rest &amp; family time</div>`}</div></div>`;
+    return `<div class="calendar-agenda-day ${isToday?'today':''}"><div class="calendar-agenda-date"><strong>${day}</strong><small>${date.toLocaleDateString('en',{month:'short',day:'numeric'})}</small></div><div class="calendar-agenda-events">${items.length?items.map(it=>`<div class="calendar-agenda-event ${it.done?'done':''}"><span>${it.time||'All day'}</span><div><strong>${it.title}</strong>${it.sub?`<small>${it.sub.replace(/<br>/g,' · ')}</small>`:""}</div>${it.done?'<span class="label green" style="font-size:11px;padding:3px 8px">✓ Done</span>':''}</div>`).join(''):`<div class="calendar-agenda-empty">🌿 Rest &amp; family time</div>`}</div></div>`;
   }).join('');
 }
 }
@@ -1249,9 +1259,11 @@ function saveEditedActSlot(e, name, safe, idx){
   e.preventDefault();
   const day = document.getElementById('act-eday-'+safe+'-'+idx)?.value;
   const time = (document.getElementById('act-etime-'+safe+'-'+idx)?.value || '').trim();
+  const detail = (document.getElementById('act-edetail-'+safe+'-'+idx)?.value || '').trim();
   if (activitySchedules[name]?.[idx] && day && time) {
     activitySchedules[name][idx].day = day;
     activitySchedules[name][idx].time = time;
+    if (detail) activitySchedules[name][idx].detail = detail;
     save('sk-activities', activitySchedules);
     if (!localStorage.getItem("sk-reset-act-v1")) {
   try {
@@ -1459,6 +1471,7 @@ function applyStudyBuilderPlan(){
     return { id: d.toLowerCase(), day: d, activities: acts };
   });
   save('sk-study-plan', plan);
+  localStorage.setItem('sk-builder-applied', '1');
   syncBuilderTasks(o);
   renderAll();
   if (!localStorage.getItem("sk-reset-act-v1")) {
@@ -1503,7 +1516,7 @@ function removeActivitySlot(name,idx){if(!activitySchedules[name])return;activit
   } catch(e) {}
 }
 renderActivitySchedule();renderCalendar();toast("Removed "+name+" session")}
-function renderActivitySchedule(){const icons={Piano:'🎹',Tennis:'🎾',Swimming:'🏊'};const allDays=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];if($('#activity-schedule-title'))$('#activity-schedule-title').textContent='Activities';if($('#activity-schedule-subtitle'))$('#activity-schedule-subtitle').textContent='Piano, tennis, and swimming days and times for Isabella.';const bar=document.getElementById('act-summary-bar');if(bar){let totalHrs=0;const pills=Object.entries(activitySchedules).map(([name,items])=>{const hrs=calcActivityHours(items);totalHrs+=hrs;const shortDays=items.map(x=>x.day.slice(0,3)).join(', ');return `<span class="label" style="background:#fff;border:1px solid var(--line);color:var(--ink);font-size:12px;padding:5px 11px">${icons[name]||'🌟'} ${esc(name)} · ${hrs%1===0?hrs:hrs.toFixed(1)} hrs/wk${shortDays?' ('+esc(shortDays)+')':''}</span>`;}).join('');bar.innerHTML=pills+`<span class="label" style="font-size:12px;padding:5px 11px">Total: ${totalHrs%1===0?totalHrs:totalHrs.toFixed(1)} hrs / week</span>`;}$('#activity-schedule-list').innerHTML=Object.entries(activitySchedules).map(([name,items])=>{const safe=name.replace(/[^a-zA-Z0-9_-]/g,'_');const note=actNotes[name]||'';return `<section class="activity-schedule-group" aria-label="${esc(name)} schedule"><div class="activity-group-heading" style="justify-content:space-between"><div style="display:flex;align-items:center;gap:10px"><span class="activity-group-icon" aria-hidden="true">${icons[name]||'🌟'}</span><div><strong>${esc(name)}</strong><small>${items.length} ${items.length===1?'practice day':'practice days'}</small></div></div><div style="display:flex;gap:6px;align-items:center"><button type="button" class="task-tool parent-only" onclick="addActivitySlot('${esc(name)}')">＋ Add day</button>${!['Piano','Tennis','Swimming'].includes(name)?`<button type="button" class="task-tool parent-only" onclick="removeActivityCategory('${esc(name)}')" title="Remove activity">Remove</button>`:''}</div></div><form id="act-form-${safe}" class="act-inline-form hidden" onsubmit="saveInlineActSlot(event,'${esc(name)}','${safe}')"><select id="act-day-${safe}">${allDays.map(d=>`<option value="${d}">${d}</option>`).join('')}</select><input id="act-time-${safe}" value="16:30–17:30" placeholder="16:30–17:30"><div style="display:flex;gap:6px;justify-content:flex-end"><button type="button" class="btn light small" onclick="addActivitySlot('${esc(name)}')">Cancel</button><button type="submit" class="btn primary small">Save</button></div></form>${items.length?items.map((x,idx)=>`<div class="activity-schedule-row"><span class="activity-schedule-icon" aria-hidden="true">${icons[name]||'🌟'}</span><div><strong>${esc(x.day)}</strong><small>${esc(x.detail)}</small></div><div style="display:grid;justify-items:end;gap:4px"><time class="activity-schedule-time">${esc(x.time)}</time><div style="display:flex;align-items:center;gap:5px"><button type="button" class="task-tool parent-only" onclick="toggleEditActSlot('${safe}',${idx})">Edit</button><button type="button" class="task-tool parent-only" onclick="removeActivitySlot('${esc(name)}',${idx})" title="Remove">×</button></div></div></div><form id="act-edit-${safe}-${idx}" class="act-inline-form hidden" onsubmit="saveEditedActSlot(event,'${esc(name)}','${safe}',${idx})"><select id="act-eday-${safe}-${idx}">${allDays.map(d=>`<option value="${d}" ${d===x.day?'selected':''}>${d}</option>`).join('')}</select><input id="act-etime-${safe}-${idx}" value="${esc(x.time)}"><div style="display:flex;gap:6px;justify-content:flex-end"><button type="button" class="btn light small" onclick="toggleEditActSlot('${safe}',${idx})">Cancel</button><button type="submit" class="btn primary small">Save</button></div></form>`).join(''):'<div class="sub" style="padding:6px 2px">Tap ＋ Add day to pick a day and time.</div>'}<div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)">${note?`<span>${esc(note)}</span> · <button type="button" style="border:0;background:none;color:var(--purple);font-weight:700;padding:0" onclick="toggleActNoteForm('${safe}')">Edit note</button>`:`<span>No note yet · </span><button type="button" style="border:0;background:none;color:var(--purple);font-weight:700;padding:0" onclick="toggleActNoteForm('${safe}')">＋ Add a note</button>`}<form id="act-note-form-${safe}" class="act-inline-form hidden" style="margin-top:6px" onsubmit="saveActNote(event,'${esc(name)}','${safe}')"><input id="act-note-in-${safe}" value="${esc(note)}" maxlength="90" placeholder="Optional note (e.g., Bring music folder)"><div style="display:flex;gap:6px;justify-content:flex-end"><button type="button" class="btn light small" onclick="toggleActNoteForm('${safe}')">Cancel</button><button type="submit" class="btn primary small">Save</button></div></form></div></section>`;}).join('');const prep=document.getElementById('act-prep-grid');if(prep){prep.innerHTML=actPrepData.map(g=>`<div class="act-prep-col"><strong style="font-size:14px">${g.title}</strong>${g.items.map((txt,i)=>`<div style="display:flex;justify-content:space-between;align-items:center;gap:6px"><label><input type="checkbox" ${actPrepState[g.key+'-'+i]?'checked':''} onchange="toggleActPrep('${g.key}',${i})"><span>${esc(txt)}</span></label>${actPrepEditing?`<button type="button" class="task-tool" onclick="removePrepItem('${g.key}',${i})" title="Remove">×</button>`:''}</div>`).join('')}${actPrepEditing?`<form style="display:flex;gap:6px;margin-top:4px" onsubmit="addPrepItem(event,'${g.key}')"><input id="prep-add-${g.key}" placeholder="Add item..." style="flex:1;padding:5px 8px;border:1px solid var(--line);border-radius:7px;font-size:12px"><button type="submit" class="btn primary small" style="padding:4px 8px;font-size:11px">Add</button></form>`:''}</div>`).join('');}}$$('[data-journey-subject]').forEach(b=>b.onclick=()=>{let subject=b.dataset.journeySubject;if(subject==='English'||subject==='Math'){switchView('lessons');setLessonSubjectView(subject);return}if (!localStorage.getItem("sk-reset-act-v1")) {
+function renderActivitySchedule(){const icons={Piano:'🎹',Tennis:'🎾',Swimming:'🏊'};const allDays=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];if($('#activity-schedule-title'))$('#activity-schedule-title').textContent='Activities';if($('#activity-schedule-subtitle'))$('#activity-schedule-subtitle').textContent='Piano, tennis, and swimming days and times for Isabella.';const bar=document.getElementById('act-summary-bar');if(bar){let totalHrs=0;const pills=Object.entries(activitySchedules).map(([name,items])=>{const hrs=calcActivityHours(items);totalHrs+=hrs;const shortDays=items.map(x=>x.day.slice(0,3)).join(', ');return `<span class="label" style="background:#fff;border:1px solid var(--line);color:var(--ink);font-size:12px;padding:5px 11px">${icons[name]||'🌟'} ${esc(name)} · ${hrs%1===0?hrs:hrs.toFixed(1)} hrs/wk${shortDays?' ('+esc(shortDays)+')':''}</span>`;}).join('');bar.innerHTML=pills+`<span class="label" style="font-size:12px;padding:5px 11px">Total: ${totalHrs%1===0?totalHrs:totalHrs.toFixed(1)} hrs / week</span>`;}$('#activity-schedule-list').innerHTML=Object.entries(activitySchedules).map(([name,items])=>{const safe=name.replace(/[^a-zA-Z0-9_-]/g,'_');const note=actNotes[name]||'';return `<section class="activity-schedule-group" aria-label="${esc(name)} schedule"><div class="activity-group-heading" style="justify-content:space-between"><div style="display:flex;align-items:center;gap:10px"><span class="activity-group-icon" aria-hidden="true">${icons[name]||'🌟'}</span><div><strong>${esc(name)}</strong><small>${items.length} ${items.length===1?'practice day':'practice days'}</small></div></div><div style="display:flex;gap:6px;align-items:center"><button type="button" class="task-tool parent-only" onclick="addActivitySlot('${esc(name)}')">＋ Add day</button>${!['Piano','Tennis','Swimming'].includes(name)?`<button type="button" class="task-tool parent-only" onclick="removeActivityCategory('${esc(name)}')" title="Remove activity">Remove</button>`:''}</div></div><form id="act-form-${safe}" class="act-inline-form hidden" onsubmit="saveInlineActSlot(event,'${esc(name)}','${safe}')"><select id="act-day-${safe}">${allDays.map(d=>`<option value="${d}">${d}</option>`).join('')}</select><input id="act-time-${safe}" value="16:30–17:30" placeholder="16:30–17:30"><div style="display:flex;gap:6px;justify-content:flex-end"><button type="button" class="btn light small" onclick="addActivitySlot('${esc(name)}')">Cancel</button><button type="submit" class="btn primary small">Save</button></div></form>${items.length?items.map((x,idx)=>`<div class="activity-schedule-row"><span class="activity-schedule-icon" aria-hidden="true">${icons[name]||'🌟'}</span><div><strong>${esc(x.day)}</strong><small>${esc(x.detail)}</small></div><div style="display:grid;justify-items:end;gap:4px"><time class="activity-schedule-time">${esc(x.time)}</time><div style="display:flex;align-items:center;gap:5px"><button type="button" class="task-tool parent-only" onclick="toggleEditActSlot('${safe}',${idx})">Edit</button><button type="button" class="task-tool parent-only" onclick="removeActivitySlot('${esc(name)}',${idx})" title="Remove">×</button></div></div></div><form id="act-edit-${safe}-${idx}" class="act-inline-form hidden" onsubmit="saveEditedActSlot(event,'${esc(name)}','${safe}',${idx})"><select id="act-eday-${safe}-${idx}">${allDays.map(d=>`<option value="${d}" ${d===x.day?'selected':''}>${d}</option>`).join('')}</select><input id="act-etime-${safe}-${idx}" value="${esc(x.time)}"><input id="act-edetail-${safe}-${idx}" value="${esc(x.detail)}" maxlength="80" placeholder="Session note (e.g., Piano lesson)"><div style="display:flex;gap:6px;justify-content:flex-end"><button type="button" class="btn light small" onclick="toggleEditActSlot('${safe}',${idx})">Cancel</button><button type="submit" class="btn primary small">Save</button></div></form>`).join(''):'<div class="sub" style="padding:6px 2px">Tap ＋ Add day to pick a day and time.</div>'}<div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)">${note?`<span>${esc(note)}</span> · <button type="button" style="border:0;background:none;color:var(--purple);font-weight:700;padding:0" onclick="toggleActNoteForm('${safe}')">Edit note</button>`:`<span>No note yet · </span><button type="button" style="border:0;background:none;color:var(--purple);font-weight:700;padding:0" onclick="toggleActNoteForm('${safe}')">＋ Add a note</button>`}<form id="act-note-form-${safe}" class="act-inline-form hidden" style="margin-top:6px" onsubmit="saveActNote(event,'${esc(name)}','${safe}')"><input id="act-note-in-${safe}" value="${esc(note)}" maxlength="90" placeholder="Optional note (e.g., Bring music folder)"><div style="display:flex;gap:6px;justify-content:flex-end"><button type="button" class="btn light small" onclick="toggleActNoteForm('${safe}')">Cancel</button><button type="submit" class="btn primary small">Save</button></div></form></div></section>`;}).join('');const prep=document.getElementById('act-prep-grid');if(prep){prep.innerHTML=actPrepData.map(g=>`<div class="act-prep-col"><strong style="font-size:14px">${g.title}</strong>${g.items.map((txt,i)=>`<div style="display:flex;justify-content:space-between;align-items:center;gap:6px"><label><input type="checkbox" ${actPrepState[g.key+'-'+i]?'checked':''} onchange="toggleActPrep('${g.key}',${i})"><span>${esc(txt)}</span></label>${actPrepEditing?`<button type="button" class="task-tool" onclick="removePrepItem('${g.key}',${i})" title="Remove">×</button>`:''}</div>`).join('')}${actPrepEditing?`<form style="display:flex;gap:6px;margin-top:4px" onsubmit="addPrepItem(event,'${g.key}')"><input id="prep-add-${g.key}" placeholder="Add item..." style="flex:1;padding:5px 8px;border:1px solid var(--line);border-radius:7px;font-size:12px"><button type="submit" class="btn primary small" style="padding:4px 8px;font-size:11px">Add</button></form>`:''}</div>`).join('');}}$$('[data-journey-subject]').forEach(b=>b.onclick=()=>{let subject=b.dataset.journeySubject;if(subject==='English'||subject==='Math'){switchView('lessons');setLessonSubjectView(subject);return}if (!localStorage.getItem("sk-reset-act-v1")) {
   try {
     delete activitySchedules["Dancing"];
     delete activitySchedules["dancing"];
@@ -2293,7 +2306,29 @@ function syncWordCardStepsUI() {
 syncWordCardStepsUI();
 
 
-if (!localStorage.getItem("sk-plan-sync-v6")) {
+if (!localStorage.getItem("sk-plan-sync-v8")) {
+  const hasMath = Array.isArray(plan) && plan.some(d => (d.activities || []).some(a => a.subject === "Math"));
+  if (!hasMath) {
+    ["Mon","Tue","Wed","Thu","Fri"].forEach(dayName => {
+      const dObj = planDay(dayName);
+      if (dObj && Array.isArray(dObj.activities)) {
+        dObj.activities.push({
+          id: dayName.toLowerCase() + "-math",
+          subject: "Math",
+          title: "Math (homework)",
+          detail: "30 mins · School math homework",
+          duration: 30,
+          time: "20:30–21:00",
+          done: false
+        });
+      }
+    });
+    save("sk-study-plan", plan);
+    if (typeof renderAll === "function") renderAll();
+  }
+  localStorage.setItem("sk-plan-sync-v8", "1");
+}
+if (!localStorage.getItem("sk-plan-sync-v7") && !localStorage.getItem("sk-builder-applied")) {
   const oldActivities = new Map(plan.flatMap(d => d.activities || []).map(a => [a.id, a]));
   const weeks = (typeof getWeeksForMonth === "function") ? getWeeksForMonth(activeRpMonth) : [];
   const wIdx = Math.min(3, Math.floor((new Date().getDate() - 1) / 7));
@@ -2318,7 +2353,8 @@ if (!localStorage.getItem("sk-plan-sync-v6")) {
   ];
   plan.forEach(d => d.activities.push(...preserved(d.day)));
   save("sk-study-plan", plan);
-  localStorage.setItem("sk-plan-sync-v6", "1");
+  localStorage.setItem("sk-plan-sync-v7", "1");
+  if (typeof renderCalendar === "function") renderCalendar();
 }
 
 
@@ -3328,29 +3364,35 @@ function scheduleEpisodeForSunday(epId) {
   if (!ep) return;
   const sun = nextSundayISO();
   const title = `🎬 Film ${ep.title}`;
-  if (!tasks.some(t => t.title === title && t.due === sun)) {
-    tasks.push({
-      id: crypto.randomUUID(),
-      title,
-      due: sun,
-      repeat: "once",
-      kind: "Video",
-      done: false,
-      doneDates: [],
-      skippedDates: [],
-      overrides: [],
-      reminder: "on-day",
-      reminderTime: "10:30",
-      steps: ep.steps.map(s => ({ text: s, done: false }))
-    });
-    save("sk-tasks", tasks);
-    renderTasks();
-    renderCalendar();
-    renderDashboard();
-    toast(`📅 Scheduled for Sunday (${sun})!`);
-  } else {
-    toast("Already scheduled for this Sunday!");
+  let sunPlan = plan.find(d => d.day === "Sun");
+  if (!sunPlan) {
+    sunPlan = { id: "sun", day: "Sun", activities: [] };
+    plan.push(sunPlan);
   }
+  const existing = (sunPlan.activities || []).find(a => a.id === "sun-video" || a.subject === "Video");
+  if (existing && existing.title === title) {
+    toast("Already scheduled for this Sunday!");
+    return;
+  }
+  if (existing) {
+    existing.title = title;
+    existing.detail = `5–6 min co-host filming · ${ep.props}`;
+    existing.time = existing.time || "10:30–11:30";
+    existing.done = false;
+  } else {
+    sunPlan.activities.unshift({
+      id: "sun-video",
+      subject: "Video",
+      title,
+      detail: `5–6 min co-host filming · ${ep.props}`,
+      duration: 60,
+      time: "10:30–11:30",
+      done: false
+    });
+  }
+  save("sk-study-plan", plan);
+  renderAll();
+  toast(`📅 Scheduled for Sunday (${sun})!`);
 }
 const scheduleEpisodeForSaturday = scheduleEpisodeForSunday;
 
